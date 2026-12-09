@@ -437,7 +437,7 @@ python3 tools/validate_upgrade.py
 Expected current state:
 
 ```text
-pytest:                 401 passed
+pytest:                 618 passed, 1 skipped
 test_suite --strict:    201 passed, 0 failed, 0 skipped
 skill_lint:             56/56
 schema_check:           7 validated, 0 errors
