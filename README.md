@@ -124,6 +124,7 @@ Only opencode is the reference implementation. Claude Code is the second-best-su
 - [Architecture limits](docs/ARCHITECTURE_LIMITS.md) — context, worker slots, model cost.
 - [Proof and coverage](docs/PROOF_AND_COVERAGE.md) — oracles, evidence, replay, firewall.
 - [Runtime and memory](docs/RUNTIME_AND_MEMORY.md) — pacing, traces, lessons, outcome cards.
+- [Private workspaces](docs/PRIVATE_WORKSPACES.md) — keep engagement data and credentials out of the public repo.
 - [REA default](docs/REA_DEFAULT.md) — JavaScript, browser and bundle analysis.
 - [Site documentation](https://heymemukul.github.io/bughunter-site/docs.html) — hosted overview.
 
@@ -136,6 +137,8 @@ Bughunter is for **authorized security testing only**. Test systems you own or h
 The framework enforces scope at the tool layer. It does not grant authorization. The operator remains responsible for their actions and for complying with program policy and local law.
 
 Read [`license.html`](https://heymemukul.github.io/bughunter-site/license.html) and [`SECURITY.md`](SECURITY.md).
+
+Working on a live engagement? Keep target data in a private workspace. See [`docs/PRIVATE_WORKSPACES.md`](docs/PRIVATE_WORKSPACES.md) and enable the pre-commit guard with `git config core.hooksPath .githooks`.
 
 ---
 

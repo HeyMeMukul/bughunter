@@ -48,6 +48,16 @@ If you changed a skill, add or update its tests and the negative-result rules. I
 - Markdown: short sections, real commands, no placeholder claims.
 - Commits: one logical change per commit, present tense, explain the why.
 
+## Working with target data
+
+Never commit engagement artifacts to this repository. That includes `engagement/`, `state.json`, `target_prompt.md`, `results/`, task files, credentials, cookies, client names and unredacted evidence.
+
+- Keep live engagements in a private clone or fork.
+- Enable the local guard: `git config core.hooksPath .githooks`.
+- Read [`docs/PRIVATE_WORKSPACES.md`](docs/PRIVATE_WORKSPACES.md).
+
+If a secret reaches a commit, rotate it and rewrite history. Deleting it in a later commit is not enough.
+
 ## Pull request checklist
 
 - [ ] The change is scoped and described.
