@@ -4,8 +4,6 @@
 
 [![tests](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml/badge.svg)](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml) [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![site](https://img.shields.io/badge/site-live-blue)](https://heymemukul.github.io/bughunter-site/)
 
-[![test](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml/badge.svg)](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml) [![license](https://img.shields.io/badge/license-MIT-2a2a26)](LICENSE)
-
 **Bughunter runs a coding agent as a two-role security testing team** — a Lead that plans, a Worker that runs one bounded task, and a file on disk for every step between them. It is for someone who already holds written authorization for a program and wants the finding to survive triage, not a longer list of maybes.
 
 <img src="docs/shot-hero.jpg" alt="Cropped capture of the project site: the headline SECURITY TESTING OPERATOR in lime and cream over a charcoal grid, with a circular phase dial at right showing phases Recon, Spider, Map, Test, Validate, Report and Chain" width="720">
