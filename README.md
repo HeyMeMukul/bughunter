@@ -10,6 +10,10 @@
 
 <sub>The site at 1440 wide, dial parked on phase 0. There is no UI in the framework itself — this is the pitch. Everything below is the procedure the code actually enforces.</sub>
 
+## Contents
+
+- [Why the roles are split](#why-the-roles-are-split) · [How a run moves](#how-a-run-moves) · [Six phases](#six-phases-one-state-file) · [Measured numbers](#measured-numbers) · [Run it](#run-it) · [What this is not](#what-this-is-not) · [Gates](#what-the-gates-enforce) · [Limits](#limits) — 60-second version: **Lead plans, Worker executes one task, Python decides what counts. Clone, `./install.sh`, `./setup.sh --init`, `opencode`, `/prompt`.**
+
 ## Why the roles are split
 
 Single-agent testing kept failing the same three ways: raw HTTP ate the context window, scope drifted until something out of bounds got probed, and a 40-byte length difference became a finding because the model sounded sure.
