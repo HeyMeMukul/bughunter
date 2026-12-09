@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "retrieved_at": "2026-11-06",
+  "policy_note": "Tier C secondary sources. They supply discovery leads and hypotheses, never authorization, proof, severity, or a live test plan. Derived statements only; no full-text redistribution. Re-pin deliberately and re-run all gates.",
+  "sources": [
+    {
+      "id": "aabb",
+      "repo": "daffainfo/AllAboutBugBounty",
+      "commit": "0a16c9d981a270ba20730ad36475ed7ce7ceb79e",
+      "pinned_at": "2026-11-06",
+      "tier": "C",
+      "default_claim_type": "learning-resource",
+      "license": "none-found",
+      "license_or_terms_checked": false,
+      "terms_note": "No repository license file found. Store short derived statements, source URL, and commit only; do not redistribute full text.",
+      "link_rules": [
+        { "section": "References", "type": "learning-resource" },
+        { "section": "Tools", "type": "tool-resource" }
+      ]
+    },
+    {
+      "id": "beginner-resources",
+      "repo": "nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters",
+      "commit": "13f606505c4e7b5128ab7de1f514915e41d66d11",
+      "pinned_at": "2026-11-06",
+      "tier": "C",
+      "default_claim_type": "learning-resource",
+      "license": "none-found",
+      "license_or_terms_checked": false,
+      "terms_note": "No repository license file found. Store short derived statements, source URL, and commit only; do not redistribute full text.",
+      "link_rules": [
+        { "path": "assets/tools.md", "type": "tool-resource" },
+        { "path": "assets/labs.md", "type": "learning-resource" }
+      ]
+    },
+    {
+      "id": "awesome-programs",
+      "repo": "djadmin/awesome-bug-bounty",
+      "commit": "d63f5f44b41cc2dae0872fa50e211140838e2c87",
+      "pinned_at": "2026-11-06",
+      "tier": "C",
+      "default_claim_type": "learning-resource",
+      "license": "CC0-1.0",
+      "license_or_terms_checked": true,
+      "terms_note": "CC0-1.0 repository license. Program entries are discovery leads only and may be stale; never authorization.",
+      "link_rules": [
+        { "section": "Available Programs", "type": "program-directory" },
+        { "section": "Aggregators", "type": "learning-resource" }
+      ]
+    },
+    {
+      "id": "awesome-tools",
+      "repo": "vavkamil/awesome-bugbounty-tools",
+      "commit": "41b1b9b3ea6f47398d2d073ae5c392d7c9ac0f33",
+      "pinned_at": "2026-11-06",
+      "tier": "C",
+      "default_claim_type": "tool-resource",
+      "license": "CC0-1.0",
+      "license_or_terms_checked": true,
+      "terms_note": "CC0-1.0 repository license. Tool listing is not a capability or safety review.",
+      "link_rules": [
+        { "section": "Contents", "type": "learning-resource" },
+        { "section": "License", "type": "learning-resource" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+rules:
+  - id: framework.python.eval-sink
+    languages: [python]
+    message: Dynamic code evaluation sink
+    severity: WARNING
+    metadata:
+      category: security
+      confidence: LOW
+    pattern: eval(...)

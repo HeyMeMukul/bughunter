@@ -1,0 +1,19 @@
+{
+  "lab_id": "synthetic-business-logic-01",
+  "technique_key": "business-logic",
+  "check_type": "state-transition",
+  "description": "Synthetic replay proving a business-logic oracle requires a state change in the positive control and no change in the negative control.",
+  "match_tokens": ["state", "balance", "quantity", "negative"],
+  "min_matches": 2,
+  "positive_control": {
+    "request": "POST /cart/checkout with a negative quantity",
+    "before": {"balance": 100, "quantity": 1},
+    "after": {"balance": 120, "quantity": 1}
+  },
+  "negative_control": {
+    "request": "POST /cart/checkout with a valid quantity",
+    "before": {"balance": 100, "quantity": 1},
+    "after": {"balance": 100, "quantity": 1}
+  },
+  "oracle_scope": "synthetic-replay"
+}

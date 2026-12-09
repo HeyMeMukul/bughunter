@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bughunter.local/schemas/test-result.schema.json",
+  "title": "Typed Worker Test Result",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "result_id",
+    "task_id",
+    "hypothesis_id",
+    "phase",
+    "target_asset",
+    "scope_hash",
+    "session_checked",
+    "request_count",
+    "request_cap",
+    "security_property",
+    "proof_oracle",
+    "oracle_result",
+    "verdict",
+    "evidence_refs"
+  ],
+  "properties": {
+    "result_id": { "type": "string", "pattern": "^RESULT-[0-9]{3,}$" },
+    "task_id": { "type": "string", "pattern": "^(TASK|task)-[0-9]{3,}$" },
+    "hypothesis_id": { "type": "string", "pattern": "^HYP-(?:[A-Z]+-)?[0-9]{3,}$" },
+    "finding_id": { "type": "string", "pattern": "^FIND-[0-9]{3,}$" },
+    "phase": { "type": "integer", "enum": [3, 4] },
+    "target_asset": { "type": "string", "pattern": "^https?://" },
+    "scope_hash": { "type": "string", "minLength": 8 },
+    "session_checked": { "type": "boolean" },
+    "request_count": { "type": "integer", "minimum": 0 },
+    "request_cap": { "type": "integer", "minimum": 1 },
+    "max_data_records": { "type": "integer", "minimum": 0 },
+    "baseline_request": { "type": "string" },
+    "test_request": { "type": "string" },
+    "security_property": { "type": "string", "minLength": 4 },
+    "proof_oracle": { "type": "string", "minLength": 2 },
+    "oracle_result": {
+      "type": "object",
+      "required": ["passed"],
+      "properties": {
+        "passed": { "type": "boolean" },
+        "reason": { "type": "string" },
+        "capability_proven": { "type": "boolean" },
+        "impact_proven": { "type": "boolean" }
+      }
+    },
+    "verdict": { "type": "string", "enum": ["CONFIRMED", "NEGATIVE", "INCONCLUSIVE"] },
+    "negative_criteria": { "type": "array", "items": { "type": "string" } },
+    "inconclusive_reason": { "type": "string" },
+    "evidence_refs": { "type": "array", "items": { "type": "string" } },
+    "rea_status": { "type": "string", "enum": ["used", "degraded", "not_applicable"] },
+    "rea_evidence": { "type": "array", "items": { "type": "string", "pattern": "^ev_[0-9a-f]{64}$" } },
+    "rea_degradation": { "type": "string" },
+    "impact_floor": { "type": "string", "enum": ["info", "low", "medium", "high", "critical"] },
+    "impact_demonstrated": { "type": "string", "enum": ["info", "low", "medium", "high", "critical"] },
+    "clean_replay_passed": { "type": "boolean" },
+    "scope_decision": { "type": "string" },
+    "novelty_decision": { "type": "string" },
+    "redaction_passed": { "type": "boolean" },
+    "notes": { "type": "string" },
+    "coverage_entries": {
+      "type": "array",
+      "maxItems": 200,
+      "description": "One entry per (surface, risk class) examined. A NEGATIVE verdict requires at least one no_issue_found entry with evidence.",
+      "items": {
+        "type": "object",
+        "required": ["surface", "risk_area", "outcome"],
+        "properties": {
+          "asset_id": { "type": "string", "maxLength": 64 },
+          "surface": { "type": "string", "maxLength": 200 },
+          "risk_area": { "type": "string", "maxLength": 64 },
+          "outcome": {
+            "type": "string",
+            "enum": ["reported", "no_issue_found", "ruled_out", "not_applicable", "needs_follow_up"]
+          },
+          "evidence": { "type": "string", "maxLength": 500 },
+          "reason": { "type": "string", "maxLength": 500 }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "verdict": { "const": "CONFIRMED" } } },
+      "then": {
+        "properties": {
+          "oracle_result": { "properties": { "passed": { "const": true } } },
+          "evidence_refs": { "minItems": 1 }
+        },
+        "required": ["evidence_refs"]
+      }
+    },
+    {
+      "if": { "properties": { "verdict": { "const": "NEGATIVE" } } },
+      "then": { "required": ["negative_criteria"] }
+    },
+    {
+      "if": { "properties": { "verdict": { "const": "INCONCLUSIVE" } } },
+      "then": { "required": ["inconclusive_reason"] }
+    }
+  ]
+}

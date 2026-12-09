@@ -1,0 +1,2802 @@
+{
+  "http://amzn.to/2cVOIrE": {
+    "checked_at": "2026-11-06T07:21:38Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/gp/product/1118958500/ref=as_li_tl?ie=UTF8&tag=bugcrowd-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1118958500&linkId=249a44a5688c8aadc866e9a61cfcd34f",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://amzn.to/2d9yo7m": {
+    "checked_at": "2026-11-06T07:21:38Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/gp/product/159327601X/ref=as_li_tl?ie=UTF8&tag=bugcrowd-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=159327601X&linkId=6eddc699cc57876f90f8b39dc4a44bfc",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://breakingmesh.blogspot.in/": {
+    "checked_at": "2026-11-06T07:21:38Z",
+    "decision": "pass",
+    "final_url": "http://breakingmesh.blogspot.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://c0rni3sm.blogspot.in/": {
+    "checked_at": "2026-11-06T07:21:39Z",
+    "decision": "pass",
+    "final_url": "https://blog.yappare.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://exploit.co.il/blog": {
+    "checked_at": "2026-11-06T07:21:39Z",
+    "decision": "skip",
+    "final_url": "http://exploit.co.il/blog",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "http://h1.nobbd.de/": {
+    "checked_at": "2026-11-06T07:21:44Z",
+    "decision": "skip",
+    "final_url": "http://h1.nobbd.de/",
+    "http_status": 500,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-500"
+  },
+  "http://labs.detectify.com/": {
+    "checked_at": "2026-11-06T07:21:38Z",
+    "decision": "pass",
+    "final_url": "https://labs.detectify.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg": {
+    "checked_at": "2026-11-06T07:21:38Z",
+    "decision": "pass",
+    "final_url": "https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://panchocosil.blogspot.in/": {
+    "checked_at": "2026-11-06T07:21:39Z",
+    "decision": "fail",
+    "final_url": "http://panchocosil.blogspot.in/",
+    "http_status": 404,
+    "reason": "ORACLE-RESOURCE-DEAD-404"
+  },
+  "http://phrack.com/issues/68/7.html": {
+    "checked_at": "2026-11-06T07:21:45Z",
+    "decision": "pass",
+    "final_url": "https://phrack.org/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://prompt.ml/0": {
+    "checked_at": "2026-11-06T07:21:51Z",
+    "decision": "skip",
+    "final_url": "http://prompt.ml/0",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "http://pwndizzle.blogspot.in/": {
+    "checked_at": "2026-11-06T07:21:40Z",
+    "decision": "pass",
+    "final_url": "http://pwndizzle.blogspot.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://respectxss.blogspot.in/": {
+    "checked_at": "2026-11-06T07:21:39Z",
+    "decision": "pass",
+    "final_url": "http://respectxss.blogspot.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://sakurity.com/blog": {
+    "checked_at": "2026-11-06T07:21:40Z",
+    "decision": "pass",
+    "final_url": "http://sakurity.com/blog",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://sasi2103.blogspot.co.il/": {
+    "checked_at": "2026-11-06T07:21:40Z",
+    "decision": "pass",
+    "final_url": "http://sasi2103.blogspot.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://sqlmap.org/": {
+    "checked_at": "2026-11-06T07:21:41Z",
+    "decision": "pass",
+    "final_url": "https://sqlmap.org/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://ssqt.co/mQfH8zl": {
+    "checked_at": "2026-11-06T07:21:40Z",
+    "decision": "fail",
+    "final_url": "http://ssqt.co/mQfH8zl",
+    "http_status": 404,
+    "reason": "ORACLE-RESOURCE-DEAD-404"
+  },
+  "http://stephensclafani.com/": {
+    "checked_at": "2026-11-06T07:21:40Z",
+    "decision": "skip",
+    "final_url": "http://stephensclafani.com/",
+    "http_status": 403,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-403"
+  },
+  "http://wiki.c3l.lu/doku.php?id=projects%3Aentr0py_encore": {
+    "checked_at": "2026-11-06T07:21:42Z",
+    "decision": "pass",
+    "final_url": "https://wiki.c3l.lu/doku.php?id=projects%3Aentr0py_encore",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://www.allysonomalley.com/": {
+    "checked_at": "2026-11-06T07:21:46Z",
+    "decision": "pass",
+    "final_url": "https://www.allysonomalley.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://www.alphr.com/features/378577/q-a-the-life-of-a-bug-bounty-hunter": {
+    "checked_at": "2026-11-06T07:21:42Z",
+    "decision": "pass",
+    "final_url": "https://www.alphr.com/features/378577/q-a-the-life-of-a-bug-bounty-hunter/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://www.coderbounty.com/": {
+    "checked_at": "2026-11-06T07:21:48Z",
+    "decision": "fail",
+    "final_url": "http://www.coderbounty.com/",
+    "http_status": 404,
+    "reason": "ORACLE-RESOURCE-DEAD-404"
+  },
+  "http://www.dvwa.co.uk/": {
+    "checked_at": "2026-11-06T07:21:41Z",
+    "decision": "skip",
+    "final_url": "http://www.dvwa.co.uk/",
+    "http_status": 403,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-403"
+  },
+  "http://www.fossfactory.org/": {
+    "checked_at": "2026-11-06T07:21:43Z",
+    "decision": "pass",
+    "final_url": "https://fossfactory.org/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://www.phrack.org/": {
+    "checked_at": "2026-11-06T07:21:43Z",
+    "decision": "pass",
+    "final_url": "https://phrack.org/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://www.pwnsecurity.net/": {
+    "checked_at": "2026-11-06T07:21:44Z",
+    "decision": "pass",
+    "final_url": "https://pwnsecurity.net/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://www.secinfinity.net/": {
+    "checked_at": "2026-11-06T07:21:44Z",
+    "decision": "pass",
+    "final_url": "http://www.secinfinity.net/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://www.securitylearn.net/about": {
+    "checked_at": "2026-11-06T07:21:48Z",
+    "decision": "skip",
+    "final_url": "http://www.securitylearn.net/about",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "http://www.websecresearch.com/": {
+    "checked_at": "2026-11-06T07:21:46Z",
+    "decision": "pass",
+    "final_url": "https://www.websecresearch.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "http://www.websecuritylog.com/": {
+    "checked_at": "2026-11-06T07:21:54Z",
+    "decision": "pass",
+    "final_url": "https://omutogelwow.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://0xatul.github.io/posts/2020/02/external-xml-entity-via-file-upload-svg": {
+    "checked_at": "2026-11-06T07:21:46Z",
+    "decision": "fail",
+    "final_url": "https://0xatul.github.io/posts/2020/02/external-xml-entity-via-file-upload-svg",
+    "http_status": 404,
+    "reason": "ORACLE-RESOURCE-DEAD-404"
+  },
+  "https://ajxchapman.github.io/": {
+    "checked_at": "2026-11-06T07:21:46Z",
+    "decision": "pass",
+    "final_url": "http://blog.ajxchapman.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://alf.nu/alert1": {
+    "checked_at": "2026-11-06T07:21:49Z",
+    "decision": "pass",
+    "final_url": "https://alf.nu/alert1",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3F3M1Dw": {
+    "checked_at": "2026-11-06T07:21:47Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Hacking-APIs-Application-Programming-Interfaces/dp/1718502443?crid=1S0RAU4A3ZD9Z&keywords=Hacking+APIs&qid=1678214719&s=books&sprefix=hacking+apis,stripbooks,148&sr=1-1&linkCode=sl1&tag=nahamsec-20&linkId=cf2c87f74debb3d50113de016bd6e731&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3F4MqG9": {
+    "checked_at": "2026-11-06T07:21:47Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Operator-Handbook-Team-OSINT-Reference/dp/B085RR67H5?crid=LBI1SV9M3I47&keywords=Operator+Handbook:+Red+Team+%2B+OSINT+%2B+Blue+Team+Reference&qid=1678215335&sprefix=the+ghidra+book,aps,146&sr=8-1&linkCode=sl1&tag=nahamsec-20&linkId=a7c8233c011530c61910e58c0f8866a8&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3F5H9xT": {
+    "checked_at": "2026-11-06T07:21:47Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Web-Application-Hackers-Handbook-Exploiting/dp/1118026470?crid=1LFITBWWXZ3CR&keywords=The+Web+Application+Hacker's+Handbook:+Finding+and+Exploiting+Security+Flaws&qid=1678214538&sprefix=the+web+application+hacker's+handbook+finding+and+exploiting+security+flaws,aps,182&sr=8-1&linkCode=sl1&tag=nahamsec-20&linkId=0fb70d89089000f1dc3dd4a1632ebab8&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3IZXVj2": {
+    "checked_at": "2026-11-06T07:21:47Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/RTFM-Red-Team-Field-Manual/dp/1075091837?crid=50OXP7V106QM&keywords=RTFM:+Red+Team+Field+Manual+v2&qid=1678214506&sprefix=rtfm+red+team+field+manual+v2,aps,183&sr=8-1&linkCode=sl1&tag=nahamsec-20&linkId=a1fc5c6c53a46fd53a036f7a9eea5727&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3JgSnC9": {
+    "checked_at": "2026-11-06T07:21:47Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Python-One-Liners-Concise-Eloquent-Professional/dp/1718500505?crid=2DT8WSOIR7I9I&keywords=Python+One-Liners&qid=1678214773&sprefix=automate+the+boring+stuff+with+python,+2nd+edition,aps,146&sr=8-1&linkCode=sl1&tag=nahamsec-20&linkId=a475046f2bcd5c191b36136da24fdcf2&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3L5q76S": {
+    "checked_at": "2026-11-06T07:21:48Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Automate-Boring-Stuff-Python-2nd/dp/1593279922?crid=IHQIT4Z96TAB&keywords=Automate+the+Boring+Stuff+with+Python,+2nd+Edition&qid=1678214752&sprefix=automate+the+boring+stuff+with+python,+2nd+edition,aps,127&sr=8-1&linkCode=sl1&tag=nahamsec-20&linkId=38d3ff10b8668946dfff1f34ed12a4d9&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3T3a4Zd": {
+    "checked_at": "2026-11-06T07:21:48Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Black-Hat-Python-2nd-Programming/dp/1718501129?crid=16Y50SYNVPR7T&keywords=Black+Hat+Python&qid=1678214593&s=books&sprefix=black+hat+python,stripbooks,174&sr=1-1&linkCode=sl1&tag=nahamsec-20&linkId=6beb9e6403827691e67c4bfa93f8f3d4&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3YpeOJH": {
+    "checked_at": "2026-11-06T07:21:48Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Black-Hat-GraphQL-Attacking-Generation/dp/1718502842?crid=69SQTH3NTK49&keywords=Black+Hat+GraphQL&qid=1678214792&sprefix=black+hat+graphql,aps,150&sr=8-3&linkCode=sl1&tag=nahamsec-20&linkId=26c595842938540962e67d817a751e44&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3ZLqc3F": {
+    "checked_at": "2026-11-06T07:21:48Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Real-World-Bug-Hunting-Field-Hacking/dp/1593278616?crid=2VRSMTQU5VQ8L&keywords=Real-World+Bug+Hunting&qid=1678214736&s=books&sprefix=real-world+bug+hunting,stripbooks,144&sr=1-1&linkCode=sl1&tag=nahamsec-20&linkId=88d894f72a7209dd0cc16f927c6920f0&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3Zq362M": {
+    "checked_at": "2026-11-06T07:21:49Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Metasploit-Penetration-Testers-David-Kennedy/dp/159327288X?crid=CIWHFVWRKYJG&keywords=Metasploit&qid=1678214676&s=books&sprefix=metasploit,stripbooks,144&sr=1-1&linkCode=sl1&tag=nahamsec-20&linkId=255f7f39947c95ada9e53cc2e77f8590&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3Zsi2O1": {
+    "checked_at": "2026-11-06T07:21:49Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/s?k=practical+Malware+Analysis&crid=37K1QDAHHF51B&sprefix=practical+malware+analysis,aps,167&linkCode=sl2&tag=nahamsec-20&linkId=3e474c14870f4da8e7492e440afe0e01&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3ZudIxA": {
+    "checked_at": "2026-11-06T07:21:50Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/JavaScript-hackers-Learn-think-hacker/dp/B0BRD9B3GS?crid=3DLZQN0VYWGVN&keywords=JavaScript+for+hackers+-+Learn+to+think+like+a+hacker&qid=1678214841&sprefix=javascript+for+hackers+-+learn+to+think+like+a+hacker,aps,159&sr=8-1&linkCode=sl1&tag=nahamsec-20&linkId=c537b87f961e08283302463a0a9e732f&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3kPhItI": {
+    "checked_at": "2026-11-06T07:21:49Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Practical-Social-Engineering-Joe-Gray/dp/171850098X?crid=1LI9X6G40DO21&keywords=Practical+Social+Engineering&qid=1678214871&sprefix=practical+social+engineering,aps,307&sr=8-1&linkCode=sl1&tag=nahamsec-20&linkId=c89ad68df7ec4869aa549c4197d5892e&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3l1a8fn": {
+    "checked_at": "2026-11-06T07:21:49Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Bug-Bounty-Bootcamp-Reporting-Vulnerabilities/dp/1718501544?crid=3QCFTBBS1H0L8&keywords=Bug+Bounty+Bootcamp&qid=1678214577&s=books&sprefix=,stripbooks,178&sr=1-1&linkCode=sl1&tag=nahamsec-20&linkId=9536d3c02d318d13a8764276497d77cc&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3mvzh2f": {
+    "checked_at": "2026-11-06T07:21:49Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Black-Hat-Go-Programming-Pentesters/dp/1593278659?crid=4LX2O2W5PRY6&keywords=Black+Hat+Go&qid=1678214812&sprefix=black+hat+go,aps,148&sr=8-2&linkCode=sl1&tag=nahamsec-20&linkId=3ab9be6fe5981cdd39f5d84794d86faa&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3mwdDLt": {
+    "checked_at": "2026-11-06T07:21:49Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Hacker-Playbook-Practical-Penetration-Testing/dp/1980901759?&linkCode=sl1&tag=nahamsec-20&linkId=46de691a33e7c87313834afb082ad0d1&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3mweg7N": {
+    "checked_at": "2026-11-06T07:21:50Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Penetration-Testing-Hands-Introduction-Hacking/dp/1593275641?crid=1H703E910SGDI&keywords=Penetration+Testing&qid=1678214659&s=books&sprefix=penetration+testing,stripbooks,146&sr=1-4&linkCode=sl1&tag=nahamsec-20&linkId=4246db4ebbb588cfa5e471f33ec6d114&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3yh0KHN": {
+    "checked_at": "2026-11-06T07:21:50Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Ghidra-Book-Definitive-Guide/dp/1718501021?crid=1SXQ7AL4CEEQB&keywords=The+Ghidra+Book&qid=1678215319&sprefix=the+hacker+playbook+3+practical+guide+to+penetration+testing,aps,152&sr=8-1&linkCode=sl1&tag=nahamsec-20&linkId=5f27e2ac7651b377fad9e4c52883ed2d&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/3yhgv14": {
+    "checked_at": "2026-11-06T07:21:50Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Tangled-Web-Securing-Modern-Applications/dp/1593273886?crid=11NO0VKZKRGXE&keywords=The+Tangled+Web:+A+Guide+to+Securing+Modern+Web+Applications]&qid=1678214695&s=books&sprefix=the+tangled+web+a+guide+to+securing+modern+web+applications+,stripbooks,148&sr=1-1&linkCode=sl1&tag=nahamsec-20&linkId=3e4f494457148590a400dae40f8393ed&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/41TLu12": {
+    "checked_at": "2026-11-06T07:21:50Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Ethical-Hacking-Hands-Introduction-Breaking/dp/1718501870?crid=2AU2NO3D10DFW&keywords=-+[Ethical+Hacking]()+by+Daniel+G.+Graham&qid=1678214623&s=books&sprefix=ethical+hacking+by+daniel+g.+graham,stripbooks,140&sr=1-1&linkCode=sl1&tag=nahamsec-20&linkId=e0ec1fc35803687cacb6b525f3e590c7&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://amzn.to/41VOPga": {
+    "checked_at": "2026-11-06T07:21:50Z",
+    "decision": "pass",
+    "final_url": "https://www.amazon.com/Foundations-Information-Security-Straightforward-Introduction-ebook/dp/B07Q189TCM?crid=1BNXOU2ZK8ESM&keywords=Foundations+of+Information+Security&qid=1678214642&s=books&sprefix=foundations+of+information+security,stripbooks,163&sr=1-1&linkCode=sl1&tag=nahamsec-20&linkId=591fb24185584ddb23c289910131de66&language=en_US&ref_=as_li_ss_tl",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://anugrahsr.github.io/posts/10-Password-reset-flaws": {
+    "checked_at": "2026-11-06T07:21:50Z",
+    "decision": "pass",
+    "final_url": "https://anugrahsr.github.io/posts/10-Password-reset-flaws/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://app.hackinghub.io/hubs/nahamsec-bug-bounty-course": {
+    "checked_at": "2026-11-06T07:21:51Z",
+    "decision": "pass",
+    "final_url": "https://app.hackinghub.io/hubs/nahamsec-bug-bounty-course",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://application.security/free-application-security-training/server-side-request-forgery-in-capital-one": {
+    "checked_at": "2026-11-06T07:21:50Z",
+    "decision": "pass",
+    "final_url": "https://application.security/free-application-security-training/server-side-request-forgery-in-capital-one",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://bhavukjain.com/blog/2020/05/30/zeroday-signin-with-apple": {
+    "checked_at": "2026-11-06T07:21:52Z",
+    "decision": "pass",
+    "final_url": "https://bhavukjain.com/blog/2020/05/30/zeroday-signin-with-apple/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.assetnote.io/2021/01/13/blind-ssrf-chains": {
+    "checked_at": "2026-11-06T07:21:57Z",
+    "decision": "pass",
+    "final_url": "https://blog.assetnote.io/2021/01/13/blind-ssrf-chains/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.balthazar-rouberol.com/discovering-the-terminal": {
+    "checked_at": "2026-11-06T07:21:51Z",
+    "decision": "pass",
+    "final_url": "https://blog.balthazar-rouberol.com/discovering-the-terminal",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.balthazar-rouberol.com/text-processing-in-the-shell": {
+    "checked_at": "2026-11-06T07:21:51Z",
+    "decision": "pass",
+    "final_url": "https://blog.balthazar-rouberol.com/text-processing-in-the-shell",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.bentkowski.info/2018/09/another-xss-in-google-colaboratory.html": {
+    "checked_at": "2026-11-06T07:21:51Z",
+    "decision": "pass",
+    "final_url": "https://blog.bentkowski.info/2018/09/another-xss-in-google-colaboratory.html",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.cm2.pw/articles/on-site-request-forgery": {
+    "checked_at": "2026-11-06T07:21:51Z",
+    "decision": "skip",
+    "final_url": "https://blog.cm2.pw/articles/on-site-request-forgery",
+    "http_status": 521,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-521"
+  },
+  "https://blog.darabi.me/2020/06/image-removal-vulnerability-on-facebook.html": {
+    "checked_at": "2026-11-06T07:21:52Z",
+    "decision": "pass",
+    "final_url": "https://www.darabi.me/2020/06/image-removal-vulnerability-on-facebook.html",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.deesee.xyz/": {
+    "checked_at": "2026-11-06T07:21:52Z",
+    "decision": "pass",
+    "final_url": "https://blog.deesee.xyz/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.detectify.com/": {
+    "checked_at": "2026-11-06T07:21:52Z",
+    "decision": "pass",
+    "final_url": "https://blog.detectify.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.detectify.com/2019/09/19/alyssa-herrera-pulse-corporate-networks-ssl-vpn": {
+    "checked_at": "2026-11-06T07:21:52Z",
+    "decision": "pass",
+    "final_url": "https://blog.detectify.com/industry-insights/cve-2019-11510-developing-exploitable-payload-file-disclosure-pulse-secure-connect/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.detectify.com/2020/11/10/common-nginx-misconfigurations": {
+    "checked_at": "2026-11-06T07:21:52Z",
+    "decision": "pass",
+    "final_url": "https://blog.detectify.com/industry-insights/common-nginx-misconfigurations-that-leave-your-web-server-ope-to-attack/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.innerht.ml/twitter-crlf-injection": {
+    "checked_at": "2026-11-06T07:22:08Z",
+    "decision": "skip",
+    "final_url": "https://blog.innerht.ml/twitter-crlf-injection",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://blog.intigriti.com/hackademy/idor": {
+    "checked_at": "2026-11-06T07:21:53Z",
+    "decision": "pass",
+    "final_url": "https://www.intigriti.com/researchers/hackademy/idor",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.netspi.com/how-to-hack-database-links-in-sql-server": {
+    "checked_at": "2026-11-06T07:21:55Z",
+    "decision": "pass",
+    "final_url": "https://www.netspi.com/blog/technical-blog/network-pentesting/how-to-hack-database-links-in-sql-server/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.orange.tw/": {
+    "checked_at": "2026-11-06T07:21:53Z",
+    "decision": "pass",
+    "final_url": "https://blog.orange.tw/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.orange.tw/2019/01/hacking-jenkins-part-1-play-with-dynamic-routing.html": {
+    "checked_at": "2026-11-06T07:21:53Z",
+    "decision": "pass",
+    "final_url": "https://blog.orange.tw/2019/01/hacking-jenkins-part-1-play-with-dynamic-routing.html",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.pentesteracademy.com/hunting-for-mass-assignment-56ed73095eda": {
+    "checked_at": "2026-11-06T07:23:00Z",
+    "decision": "skip",
+    "final_url": "https://blog.pentesteracademy.com/hunting-for-mass-assignment-56ed73095eda",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://blog.thinkst.com/p/canarytokensorg-quick-free-detection.html": {
+    "checked_at": "2026-11-06T07:21:55Z",
+    "decision": "pass",
+    "final_url": "https://blog.thinkst.com/p/canarytokensorg-quick-free-detection.html",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://blog.usejournal.com/graphql-bug-to-steal-anyones-address-fc34f0374417": {
+    "checked_at": "2026-11-06T07:21:53Z",
+    "decision": "skip",
+    "final_url": "https://blog.usejournal.com/graphql-bug-to-steal-anyones-address-fc34f0374417",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://blog.yeswehack.com/2019/10/08/gitgraber-a-tool-to-monitor-github-in-real-time-to-find-sensitive-data": {
+    "checked_at": "2026-11-06T07:21:55Z",
+    "decision": "pass",
+    "final_url": "https://www.yeswehack.com/blog",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://book.hacktricks.xyz/": {
+    "checked_at": "2026-11-06T07:21:55Z",
+    "decision": "pass",
+    "final_url": "https://hacktricks.wiki/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://book.hacktricks.xyz/pentesting-web/nosql-injection": {
+    "checked_at": "2026-11-06T07:21:55Z",
+    "decision": "pass",
+    "final_url": "https://hacktricks.wiki/pentesting-web/nosql-injection.html",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://book.hacktricks.xyz/pentesting/pentesting-web": {
+    "checked_at": "2026-11-06T07:21:55Z",
+    "decision": "skip",
+    "final_url": "https://book.hacktricks.xyz/pentesting/pentesting-web",
+    "http_status": 403,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-403"
+  },
+  "https://bountyfactory.io/": {
+    "checked_at": "2026-11-06T07:21:56Z",
+    "decision": "pass",
+    "final_url": "https://www.yeswehack.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://bountyhq.secapps.com/": {
+    "checked_at": "2026-11-06T07:21:55Z",
+    "decision": "skip",
+    "final_url": "https://bountyhq.secapps.com/",
+    "http_status": 530,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-530"
+  },
+  "https://bountyhub.dev/": {
+    "checked_at": "2026-11-06T07:21:57Z",
+    "decision": "pass",
+    "final_url": "https://www.bountyhub.dev/en",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://brutelogic.com.br/": {
+    "checked_at": "2026-11-06T07:21:57Z",
+    "decision": "skip",
+    "final_url": "https://brutelogic.com.br/",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://brutelogic.com.br/blog/about": {
+    "checked_at": "2026-11-06T07:21:57Z",
+    "decision": "skip",
+    "final_url": "https://brutelogic.com.br/blog/about",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://brutelogic.com.br/blog/the-7-main-xss-cases-everyone-should-know": {
+    "checked_at": "2026-11-06T07:21:57Z",
+    "decision": "skip",
+    "final_url": "https://brutelogic.com.br/blog/the-7-main-xss-cases-everyone-should-know",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://buer.haus/": {
+    "checked_at": "2026-11-06T07:21:58Z",
+    "decision": "pass",
+    "final_url": "https://buer.haus/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://buer.haus/2019/10/18/a-tale-of-exploitation-in-spreadsheet-file-conversions": {
+    "checked_at": "2026-11-06T07:21:59Z",
+    "decision": "pass",
+    "final_url": "https://buer.haus/2019/10/18/a-tale-of-exploitation-in-spreadsheet-file-conversions/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://bugbounty.jp/": {
+    "checked_at": "2026-11-06T07:21:58Z",
+    "decision": "pass",
+    "final_url": "https://bugbounty.jp/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://bugcrowd.com/": {
+    "checked_at": "2026-11-06T07:21:58Z",
+    "decision": "pass",
+    "final_url": "https://www.bugcrowd.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://bugcrowd.com/crowdstream": {
+    "checked_at": "2026-11-06T07:21:59Z",
+    "decision": "pass",
+    "final_url": "https://bugcrowd.com/crowdstream",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://bugs.xdavidhu.me/google/2021/01/11/stealing-your-private-videos-one-frame-at-a-time": {
+    "checked_at": "2026-11-06T07:21:58Z",
+    "decision": "pass",
+    "final_url": "https://bugs.xdavidhu.me/google/2021/01/11/stealing-your-private-videos-one-frame-at-a-time/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://builtwith.com/": {
+    "checked_at": "2026-11-06T07:21:58Z",
+    "decision": "pass",
+    "final_url": "https://builtwith.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://bxmbn.medium.com/how-i-test-for-web-cache-vulnerabilities-tips-and-tricks-9b138da08ff9": {
+    "checked_at": "2026-11-06T07:21:58Z",
+    "decision": "skip",
+    "final_url": "https://bxmbn.medium.com/how-i-test-for-web-cache-vulnerabilities-tips-and-tricks-9b138da08ff9",
+    "http_status": 403,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-403"
+  },
+  "https://caido.io/": {
+    "checked_at": "2026-11-06T07:21:59Z",
+    "decision": "pass",
+    "final_url": "https://www.caido.io/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://canarytokens.org/": {
+    "checked_at": "2026-11-06T07:21:59Z",
+    "decision": "pass",
+    "final_url": "https://canarytokens.org/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://censys.io/": {
+    "checked_at": "2026-11-06T07:21:59Z",
+    "decision": "pass",
+    "final_url": "https://censys.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://censys.io/company": {
+    "checked_at": "2026-11-06T07:22:00Z",
+    "decision": "pass",
+    "final_url": "https://censys.com/company",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://cheatsheetseries.owasp.org/cheatsheets/XSS_Filter_Evasion_Cheat_Sheet.html": {
+    "checked_at": "2026-11-06T07:21:59Z",
+    "decision": "pass",
+    "final_url": "https://cheatsheetseries.owasp.org/cheatsheets/XSS_Filter_Evasion_Cheat_Sheet.html",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://chrome.google.com/webstore/detail/check-my-links/ojkcdipcgfaekbeaelaapakgnjflfglf/related": {
+    "checked_at": "2026-11-06T07:22:00Z",
+    "decision": "pass",
+    "final_url": "https://chromewebstore.google.com/detail/empty-title/ojkcdipcgfaekbeaelaapakgnjflfglf",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://cobalt.io/": {
+    "checked_at": "2026-11-06T07:21:59Z",
+    "decision": "pass",
+    "final_url": "https://www.cobalt.io/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://code.tutsplus.com/tutorials/an-introduction-to-learning-and-using-dns-records--cms-24704": {
+    "checked_at": "2026-11-06T07:22:00Z",
+    "decision": "pass",
+    "final_url": "https://code.tutsplus.com/c/cloud-hosting/s/hosting",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://codebriefly.com/how-to-setup-apache-php-mysql-on-windows-10": {
+    "checked_at": "2026-11-06T07:22:09Z",
+    "decision": "pass",
+    "final_url": "https://codebriefly.com/how-to-setup-apache-php-mysql-on-windows-10/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://codelatte.id/labs/xss": {
+    "checked_at": "2026-11-06T07:22:01Z",
+    "decision": "pass",
+    "final_url": "https://xss-labs.serialchiller.dev/xss/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://commotionwireless.net/docs/cck/networking/learn-networking-basics": {
+    "checked_at": "2026-11-06T07:22:23Z",
+    "decision": "skip",
+    "final_url": "https://commotionwireless.net/docs/cck/networking/learn-networking-basics",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://competent-goldberg-e5eefe.netlify.app/": {
+    "checked_at": "2026-11-06T07:22:01Z",
+    "decision": "pass",
+    "final_url": "https://competent-goldberg-e5eefe.netlify.app/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://cpdos.org/": {
+    "checked_at": "2026-11-06T07:22:02Z",
+    "decision": "pass",
+    "final_url": "https://cpdos.org/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://crt.sh/": {
+    "checked_at": "2026-11-06T07:22:01Z",
+    "decision": "pass",
+    "final_url": "https://crt.sh/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://cs.detectify.com/": {
+    "checked_at": "2026-11-06T07:22:03Z",
+    "decision": "pass",
+    "final_url": "https://detectify.com/crowdsource/ethical-hacking-with-crowdsource",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://ctfchallenge.co.uk/": {
+    "checked_at": "2026-11-06T07:22:02Z",
+    "decision": "skip",
+    "final_url": "https://ctfchallenge.co.uk/",
+    "http_status": 403,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-403"
+  },
+  "https://daffa.tech/lottapixel3.jpg": {
+    "checked_at": "2026-11-06T07:22:03Z",
+    "decision": "fail",
+    "final_url": "https://daffa.tech/lottapixel3.jpg",
+    "http_status": 404,
+    "reason": "ORACLE-RESOURCE-DEAD-404"
+  },
+  "https://darknetdiaries.com/": {
+    "checked_at": "2026-11-06T07:22:02Z",
+    "decision": "pass",
+    "final_url": "https://darknetdiaries.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://darknetdiaries.com/episode/60": {
+    "checked_at": "2026-11-06T07:22:03Z",
+    "decision": "pass",
+    "final_url": "https://darknetdiaries.com/episode/60/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://discord.gg/": {
+    "checked_at": "2026-11-06T07:22:03Z",
+    "decision": "pass",
+    "final_url": "https://discord.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://discord.gg/9jZxjQ5": {
+    "checked_at": "2026-11-06T07:22:04Z",
+    "decision": "pass",
+    "final_url": "https://discord.com/invite/9jZxjQ5",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://discord.gg/FrRJ3Z8": {
+    "checked_at": "2026-11-06T07:22:03Z",
+    "decision": "pass",
+    "final_url": "https://discord.com/invite/FrRJ3Z8",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://discord.gg/KsAEejZ": {
+    "checked_at": "2026-11-06T07:22:04Z",
+    "decision": "pass",
+    "final_url": "https://discord.com/invite/KsAEejZ",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://discord.gg/WrCTm8h": {
+    "checked_at": "2026-11-06T07:22:04Z",
+    "decision": "pass",
+    "final_url": "https://discord.com/invite/WrCTm8h",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://discord.gg/d6dENAq": {
+    "checked_at": "2026-11-06T07:22:04Z",
+    "decision": "pass",
+    "final_url": "https://discord.com/invite/d6dENAq",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://discord.gg/rdQcSk7a": {
+    "checked_at": "2026-11-06T07:22:04Z",
+    "decision": "pass",
+    "final_url": "https://discord.com/invite/rdQcSk7a",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://drive.google.com/file/d/0B0KLoHg_gR_XQnV4RVhlNl96MHM/view?resourcekey=0-NV7cTUTB48bltMEddlULLg": {
+    "checked_at": "2026-11-06T07:22:04Z",
+    "decision": "pass",
+    "final_url": "https://drive.google.com/file/d/0B0KLoHg_gR_XQnV4RVhlNl96MHM/view?resourcekey=0-NV7cTUTB48bltMEddlULLg",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://ec.haxx.se/": {
+    "checked_at": "2026-11-06T07:22:05Z",
+    "decision": "pass",
+    "final_url": "https://ec.haxx.se/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://edoverflow.com/": {
+    "checked_at": "2026-11-06T07:22:05Z",
+    "decision": "pass",
+    "final_url": "https://edoverflow.com/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://edoverflow.com/2017/broken-link-hijacking": {
+    "checked_at": "2026-11-06T07:22:09Z",
+    "decision": "pass",
+    "final_url": "https://edoverflow.com/2017/broken-link-hijacking/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://eng.getwisdom.io/hacking-github-with-unicode-dotless-i": {
+    "checked_at": "2026-11-06T07:22:21Z",
+    "decision": "skip",
+    "final_url": "https://eng.getwisdom.io/hacking-github-with-unicode-dotless-i",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://excess-xss.com/": {
+    "checked_at": "2026-11-06T07:22:09Z",
+    "decision": "pass",
+    "final_url": "https://excess-xss.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://exercism.io/": {
+    "checked_at": "2026-11-06T07:22:10Z",
+    "decision": "pass",
+    "final_url": "https://exercism.org/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://explainshell.com/": {
+    "checked_at": "2026-11-06T07:22:09Z",
+    "decision": "pass",
+    "final_url": "https://explainshell.com/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://failednuke.info/2020/recon-create-a-methodology-and-start-your-subdomain-enumeration": {
+    "checked_at": "2026-11-06T07:22:09Z",
+    "decision": "skip",
+    "final_url": "https://failednuke.info/2020/recon-create-a-methodology-and-start-your-subdomain-enumeration",
+    "http_status": 0,
+    "reason": "ORACLE-NETWORK-UNAVAILABLE"
+  },
+  "https://flaviocopes.com/http-curl": {
+    "checked_at": "2026-11-06T07:22:10Z",
+    "decision": "pass",
+    "final_url": "https://flaviocopes.com/http-curl/",
+    "http_status": 200,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://forum.bugcrowd.com/t/researcher-resources-how-to-become-a-bug-bounty-hunter/1102": {
+    "checked_at": "2026-11-06T07:22:12Z",
+    "decision": "pass",
+    "final_url": "https://www.bugcrowd.com/hackers/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://freedomsponsors.org/": {
+    "checked_at": "2026-11-06T07:22:12Z",
+    "decision": "skip",
+    "final_url": "https://freedomsponsors.org/",
+    "http_status": 521,
+    "reason": "ORACLE-AMBIGUOUS-STATUS-521"
+  },
+  "https://gchq.github.io/CyberChef": {
+    "checked_at": "2026-11-06T07:22:10Z",
+    "decision": "pass",
+    "final_url": "https://gchq.github.io/CyberChef/",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://ghidra-sre.org/": {
+    "checked_at": "2026-11-06T07:22:11Z",
+    "decision": "pass",
+    "final_url": "https://github.com/NationalSecurityAgency/ghidra",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/003random/getJS": {
+    "checked_at": "2026-11-06T07:22:10Z",
+    "decision": "pass",
+    "final_url": "https://github.com/003random/getJS",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/0ang3el/aem-hacker": {
+    "checked_at": "2026-11-06T07:22:11Z",
+    "decision": "pass",
+    "final_url": "https://github.com/0ang3el/aem-hacker",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/0xInfection/Awesome-WAF": {
+    "checked_at": "2026-11-06T07:22:11Z",
+    "decision": "pass",
+    "final_url": "https://github.com/0xInfection/Awesome-WAF",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/0xInfection/XSRFProbe": {
+    "checked_at": "2026-11-06T07:22:11Z",
+    "decision": "pass",
+    "final_url": "https://github.com/0xInfection/XSRFProbe",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/0xbharath/censys-enumeration": {
+    "checked_at": "2026-11-06T07:22:11Z",
+    "decision": "pass",
+    "final_url": "https://github.com/0xbharath/censys-enumeration",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/0xbug/SQLiScanner": {
+    "checked_at": "2026-11-06T07:22:12Z",
+    "decision": "pass",
+    "final_url": "https://github.com/0xbug/SQLiScanner",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/0xsha/CloudBrute": {
+    "checked_at": "2026-11-06T07:22:12Z",
+    "decision": "pass",
+    "final_url": "https://github.com/0xsha/CloudBrute",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/0xsha/GoLinkFinder": {
+    "checked_at": "2026-11-06T07:22:12Z",
+    "decision": "pass",
+    "final_url": "https://github.com/0xsha/GoLinkFinder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/0xspade/s3cario": {
+    "checked_at": "2026-11-06T07:22:13Z",
+    "decision": "pass",
+    "final_url": "https://github.com/0xspade/s3cario",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/1N3/BlackWidow": {
+    "checked_at": "2026-11-06T07:22:12Z",
+    "decision": "pass",
+    "final_url": "https://github.com/1N3/BlackWidow",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/1N3/BruteX": {
+    "checked_at": "2026-11-06T07:22:13Z",
+    "decision": "pass",
+    "final_url": "https://github.com/1N3/BruteX",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/1N3/Findsploit": {
+    "checked_at": "2026-11-06T07:22:13Z",
+    "decision": "pass",
+    "final_url": "https://github.com/1N3/Findsploit",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/1N3/IntruderPayloads": {
+    "checked_at": "2026-11-06T07:22:13Z",
+    "decision": "pass",
+    "final_url": "https://github.com/1N3/IntruderPayloads",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/1N3/Sn1per": {
+    "checked_at": "2026-11-06T07:22:13Z",
+    "decision": "pass",
+    "final_url": "https://github.com/1N3/Sn1per",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/3nock/sub3suite": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/3nock/OTE",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ASCIT31/Dark-Moon": {
+    "checked_at": "2026-11-06T07:22:13Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ASCIT31/Dark-Moon",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/AlecBlance/S3BucketList": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/AlecBlance/S3BucketList",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/AlephNullSK/dnsgen": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/AlephNullSK/dnsgen",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Arachni/arachni": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Arachni/arachni",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/AsaiKen/dom-based-xss-finder": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/AsaiKen/dom-based-xss-finder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Awarexone/Agentic-Bug-Hunter": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Awarexone/Agentic-Bug-Hunter",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/B3nac": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/B3nac",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/B3nac/Android-Reports-and-Resources": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/B3nac/Android-Reports-and-Resources",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BishopFox/GadgetProbe": {
+    "checked_at": "2026-11-06T07:22:14Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BishopFox/GadgetProbe",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BishopFox/GitGot": {
+    "checked_at": "2026-11-06T07:22:15Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BishopFox/GitGot",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BishopFox/dufflebag": {
+    "checked_at": "2026-11-06T07:22:15Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BishopFox/dufflebag",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BishopFox/eyeballer": {
+    "checked_at": "2026-11-06T07:22:15Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BishopFox/eyeballer",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BishopFox/h2csmuggler": {
+    "checked_at": "2026-11-06T07:22:15Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BishopFox/h2csmuggler",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BishopFox/jsluice": {
+    "checked_at": "2026-11-06T07:22:15Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BishopFox/jsluice",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BitTheByte/BitBlinder": {
+    "checked_at": "2026-11-06T07:22:16Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BitTheByte/BitBlinder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BitTheByte/Eagle": {
+    "checked_at": "2026-11-06T07:22:16Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BitTheByte/Eagle",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Bo0oM/ParamPamPam": {
+    "checked_at": "2026-11-06T07:22:16Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Bo0oM/ParamPamPam",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Bo0oM/fuzz.txt": {
+    "checked_at": "2026-11-06T07:22:16Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Bo0oM/fuzz.txt",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BountyStrike/Injectus": {
+    "checked_at": "2026-11-06T07:22:16Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dubs3c/Injectus",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/BuffaloWill/oxml_xxe": {
+    "checked_at": "2026-11-06T07:22:16Z",
+    "decision": "pass",
+    "final_url": "https://github.com/BuffaloWill/oxml_xxe",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/C-Sto/recursebuster": {
+    "checked_at": "2026-11-06T07:22:16Z",
+    "decision": "pass",
+    "final_url": "https://github.com/C-Sto/recursebuster",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Charlie-belmer/nosqli": {
+    "checked_at": "2026-11-06T07:22:16Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Charlie-belmer/nosqli",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/D35m0nd142/LFISuite": {
+    "checked_at": "2026-11-06T07:22:17Z",
+    "decision": "pass",
+    "final_url": "https://github.com/D35m0nd142/LFISuite",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Damian89/extended-ssrf-search": {
+    "checked_at": "2026-11-06T07:22:17Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Damian89/extended-ssrf-search",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Damian89/extended-xss-search": {
+    "checked_at": "2026-11-06T07:22:17Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Damian89/extended-xss-search",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/DanMcInerney/xsscrapy": {
+    "checked_at": "2026-11-06T07:22:17Z",
+    "decision": "pass",
+    "final_url": "https://github.com/DanMcInerney/xsscrapy",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Den1al/JSShell": {
+    "checked_at": "2026-11-06T07:22:17Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Den1al/JSShell",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/DenisPodgurskii/pentestkit": {
+    "checked_at": "2026-11-06T07:22:17Z",
+    "decision": "pass",
+    "final_url": "https://github.com/DenisPodgurskii/pentestkit",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Dionach/CMSmap": {
+    "checked_at": "2026-11-06T07:22:18Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Dionach/CMSmap",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/EdOverflow/bugbounty-cheatsheet": {
+    "checked_at": "2026-11-06T07:22:18Z",
+    "decision": "pass",
+    "final_url": "https://github.com/EdOverflow/bugbounty-cheatsheet",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/bugbountyplatforms.md": {
+    "checked_at": "2026-11-06T07:22:18Z",
+    "decision": "pass",
+    "final_url": "https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/bugbountyplatforms.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/crlf.md": {
+    "checked_at": "2026-11-06T07:22:18Z",
+    "decision": "pass",
+    "final_url": "https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/crlf.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/EdOverflow/can-i-take-over-xyz": {
+    "checked_at": "2026-11-06T07:22:18Z",
+    "decision": "pass",
+    "final_url": "https://github.com/EdOverflow/can-i-take-over-xyz",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/EnableSecurity/wafw00f": {
+    "checked_at": "2026-11-06T07:22:19Z",
+    "decision": "pass",
+    "final_url": "https://github.com/EnableSecurity/wafw00f",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/FSecureLABS/dref": {
+    "checked_at": "2026-11-06T07:22:19Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ReversecLabs/dref",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Findomain/Findomain": {
+    "checked_at": "2026-11-06T07:22:18Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Findomain/Findomain",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/FortyNorthSecurity/EyeWitness": {
+    "checked_at": "2026-11-06T07:22:19Z",
+    "decision": "pass",
+    "final_url": "https://github.com/RedSiege/EyeWitness",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Fuzzapi/fuzzapi": {
+    "checked_at": "2026-11-06T07:22:19Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Fuzzapi/fuzzapi",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/GerbenJavado/LinkFinder": {
+    "checked_at": "2026-11-06T07:22:19Z",
+    "decision": "pass",
+    "final_url": "https://github.com/GerbenJavado/LinkFinder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/GoSecure/dtd-finder": {
+    "checked_at": "2026-11-06T07:22:19Z",
+    "decision": "pass",
+    "final_url": "https://github.com/GoSecure/dtd-finder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/GreyDGL/PentestGPT": {
+    "checked_at": "2026-11-06T07:22:19Z",
+    "decision": "pass",
+    "final_url": "https://github.com/GreyDGL/PentestGPT",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/IAmStoxe/urlgrab": {
+    "checked_at": "2026-11-06T07:22:19Z",
+    "decision": "pass",
+    "final_url": "https://github.com/IAmStoxe/urlgrab",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Ice3man543/SubOver": {
+    "checked_at": "2026-11-06T07:22:20Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Ice3man543/SubOver",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ImAyrix/cut-cdn": {
+    "checked_at": "2026-11-06T07:22:20Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ImAyrix/cut-cdn",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/InitRoot/BurpJSLinkFinder": {
+    "checked_at": "2026-11-06T07:22:20Z",
+    "decision": "pass",
+    "final_url": "https://github.com/InitRoot/BurpJSLinkFinder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/InitRoot/BurpSQLTruncSanner": {
+    "checked_at": "2026-11-06T07:22:20Z",
+    "decision": "pass",
+    "final_url": "https://github.com/InitRoot/BurpSQLTruncSanner",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/InsiderPhD/hackerone-reports": {
+    "checked_at": "2026-11-06T07:22:20Z",
+    "decision": "pass",
+    "final_url": "https://github.com/InsiderPhD/hackerone-reports",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ItsIgnacioPortal/Hacker-Scoper": {
+    "checked_at": "2026-11-06T07:22:20Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ItsIgnacioPortal/Hacker-Scoper",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/JR0ch17/S3Cruze": {
+    "checked_at": "2026-11-06T07:22:21Z",
+    "decision": "pass",
+    "final_url": "https://github.com/JR0ch17/S3Cruze",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/JacobReynolds/ssrfDetector": {
+    "checked_at": "2026-11-06T07:22:21Z",
+    "decision": "pass",
+    "final_url": "https://github.com/JacobReynolds/ssrfDetector",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Jewel591/xssmap": {
+    "checked_at": "2026-11-06T07:22:21Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Jewel591/xssmap",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/JordyZomer/autoSubTakeover": {
+    "checked_at": "2026-11-06T07:22:21Z",
+    "decision": "pass",
+    "final_url": "https://github.com/JordyZomer/autoSubTakeover",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Josue87/gotator": {
+    "checked_at": "2026-11-06T07:22:21Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Josue87/gotator",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/KINGSABRI/jwtear": {
+    "checked_at": "2026-11-06T07:22:21Z",
+    "decision": "pass",
+    "final_url": "https://github.com/KINGSABRI/jwtear",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/KathanP19/HowToHunt": {
+    "checked_at": "2026-11-06T07:22:21Z",
+    "decision": "pass",
+    "final_url": "https://github.com/KathanP19/HowToHunt",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/KathanP19/gaussrf": {
+    "checked_at": "2026-11-06T07:22:22Z",
+    "decision": "pass",
+    "final_url": "https://github.com/KathanP19/gaussrf",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Keramas/mssqli-duet": {
+    "checked_at": "2026-11-06T07:22:22Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Keramas/mssqli-duet",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/KeygraphHQ/shannon": {
+    "checked_at": "2026-11-06T07:22:22Z",
+    "decision": "pass",
+    "final_url": "https://github.com/KeygraphHQ/shannon",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/LewisArdern/bXSS": {
+    "checked_at": "2026-11-06T07:22:22Z",
+    "decision": "pass",
+    "final_url": "https://github.com/LewisArdern/bXSS",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/LordNeoStark/tugarecon": {
+    "checked_at": "2026-11-06T07:22:22Z",
+    "decision": "pass",
+    "final_url": "https://github.com/skynet0x01/tugarecon",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/MichaelStott/CRLF-Injection-Scanner": {
+    "checked_at": "2026-11-06T07:22:22Z",
+    "decision": "pass",
+    "final_url": "https://github.com/MichaelStott/CRLF-Injection-Scanner",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/MobSF/Mobile-Security-Framework-MobSF": {
+    "checked_at": "2026-11-06T07:22:22Z",
+    "decision": "pass",
+    "final_url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Naategh/dom-red": {
+    "checked_at": "2026-11-06T07:22:22Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Naategh/dom-red",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Nefcore/CRLFsuite": {
+    "checked_at": "2026-11-06T07:22:23Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Raghavd3v/CRLFsuite",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/NetSPI/ESC": {
+    "checked_at": "2026-11-06T07:22:23Z",
+    "decision": "pass",
+    "final_url": "https://github.com/NetSPI/ESC",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Netflix-Skunkworks/sleepy-puppy": {
+    "checked_at": "2026-11-06T07:22:23Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Netflix-Skunkworks/sleepy-puppy",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/OJ/gobuster": {
+    "checked_at": "2026-11-06T07:22:23Z",
+    "decision": "pass",
+    "final_url": "https://github.com/OJ/gobuster",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/OWASP/Amass": {
+    "checked_at": "2026-11-06T07:22:23Z",
+    "decision": "pass",
+    "final_url": "https://github.com/owasp-amass/amass",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/OWASP/joomscan": {
+    "checked_at": "2026-11-06T07:22:23Z",
+    "decision": "pass",
+    "final_url": "https://github.com/OWASP/joomscan",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/PentHertz/RF-Swift": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/PentHertz/RF-Swift",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/PentestPad/subzy": {
+    "checked_at": "2026-11-06T07:22:23Z",
+    "decision": "pass",
+    "final_url": "https://github.com/PentestPad/subzy",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/PortSwigger/backslash-powered-scanner": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/PortSwigger/backslash-powered-scanner",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/PortSwigger/http-request-smuggler": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/PortSwigger/http-request-smuggler",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/PortSwigger/param-miner": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/PortSwigger/param-miner",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/PortSwigger/turbo-intruder": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/PortSwigger/turbo-intruder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Quitten/Autorize": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Quitten/Autorize",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/RUB-NDS/CORStest": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/RUB-NDS/CORStest",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/RandomRobbieBF/grafana-ssrf": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/RandomRobbieBF/grafana-ssrf",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Raz0r/aemscan": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Raz0r/aemscan",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/RetireJS/retire.js": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/RetireJS/retire.js",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Revenant40/2tearsinabucket": {
+    "checked_at": "2026-11-06T07:22:24Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Revenant40/2tearsinabucket",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/RevoltSecurities/Subdominator": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/RevoltSecurities/Subdominator",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/RichardLitt/knowledge/blob/master/github/amending-a-commit-guide.md": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/RichardLitt/knowledge/blob/master/github/amending-a-commit-guide.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/RustScan/RustScan": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/bee-san/RustScan",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Screetsec/Sudomy": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Screetsec/Sudomy",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Sh1Yo/x8": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Sh1Yo/x8",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/SharonBrizinov/s3viewer": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/SharonBrizinov/s3viewer",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Shivangx01b/CorsMe": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Shivangx01b/CorsMe",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Skyscanner/whispers": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Skyscanner/whispers",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Sn1r/Forbidden-Buster": {
+    "checked_at": "2026-11-06T07:22:25Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Sn1r/Forbidden-Buster",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/SpiderMate/B-XSSRF": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/SpiderMate/B-XSSRF",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/TaurusOmar/crt.sh": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/TaurusOmar/crt.sh",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Team-Firebugs/Burp-LFI-tests": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Team-Firebugs/Burp-LFI-tests",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/TheHackerDev/race-the-web": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/TheHackerDev/race-the-web",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Tib3rius/AutoRecon": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/AutoRecon/AutoRecon",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/TypeError/domained": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/TypeError/domained",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/UnkL4b/GitMiner": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/UnkL4b/GitMiner",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Viralmaniar/BigBountyRecon": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Viralmaniar/BigBountyRecon",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Viralmaniar/MurMurHash": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Viralmaniar/MurMurHash",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/Yelp/detect-secrets": {
+    "checked_at": "2026-11-06T07:22:26Z",
+    "decision": "pass",
+    "final_url": "https://github.com/Yelp/detect-secrets",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ZephrFish/BugBountyTemplates/blob/master/Blank.md": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ZephrFish/BugBountyTemplates/blob/main/Blank.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/aboul3la/Sublist3r": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/aboul3la/Sublist3r",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/abuvanth/kicks3": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/abuvanth/kicks3",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/adamyordan/cve-2019-1003000-jenkins-rce-poc": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/adamyordan/cve-2019-1003000-jenkins-rce-poc",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/alufers/mitmproxy2swagger": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/alufers/mitmproxy2swagger",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ambionics/phpggc": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ambionics/phpggc",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ameenmaali/qsfuzz": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ameenmaali/qsfuzz",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/americanexpress/earlybird": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/americanexpress/earlybird",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/andreiverse/vaf": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/andreiverse/vaf",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ankane/s3tk": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ankane/s3tk",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/anshumanbh/brutesubs": {
+    "checked_at": "2026-11-06T07:22:27Z",
+    "decision": "pass",
+    "final_url": "https://github.com/anshumanbh/brutesubs",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/anshumanbh/git-all-secrets": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/anshumanbh/git-all-secrets",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/anshumanbh/tko-subs": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/anshumanbh/tko-subs",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/anshumanpattnaik/http-request-smuggling": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/anshumanpattnaik/http-request-smuggling",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/appsecco/bugcrowd-levelup-subdomain-enumeration": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/appsecco/bugcrowd-levelup-subdomain-enumeration",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/arbazkiraak/LinksDumper": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/arbazkiraak/LinksDumper",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/arkadiyt/bounty-targets-data": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/arkadiyt/bounty-targets-data",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/arthaud/git-dumper": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/arthaud/git-dumper",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ashishb/android-security-awesome": {
+    "checked_at": "2026-11-06T07:22:28Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ashishb/android-security-awesome",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/assetnote/kiterunner": {
+    "checked_at": "2026-11-06T07:22:29Z",
+    "decision": "pass",
+    "final_url": "https://github.com/assetnote/kiterunner",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/assetnote/nowafpls": {
+    "checked_at": "2026-11-06T07:22:29Z",
+    "decision": "pass",
+    "final_url": "https://github.com/assetnote/nowafpls",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/assetnote/surf": {
+    "checked_at": "2026-11-06T07:22:29Z",
+    "decision": "pass",
+    "final_url": "https://github.com/assetnote/surf",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/awslabs/git-secrets": {
+    "checked_at": "2026-11-06T07:22:29Z",
+    "decision": "pass",
+    "final_url": "https://github.com/awslabs/git-secrets",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/bayotop/off-by-slash": {
+    "checked_at": "2026-11-06T07:22:29Z",
+    "decision": "pass",
+    "final_url": "https://github.com/bayotop/off-by-slash",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/beurtschipper/Depix": {
+    "checked_at": "2026-11-06T07:22:29Z",
+    "decision": "pass",
+    "final_url": "https://github.com/spipm/Depixelization_poc",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/blackarrowsec/mssqlproxy": {
+    "checked_at": "2026-11-06T07:22:29Z",
+    "decision": "pass",
+    "final_url": "https://github.com/blackarrowsec/mssqlproxy",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/blackcrw/wprecon": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/rangelx64/wprecon",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/blacklanternsecurity/bbot": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/blacklanternsecurity/bbot",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/blechschmidt/massdns": {
+    "checked_at": "2026-11-06T07:22:29Z",
+    "decision": "pass",
+    "final_url": "https://github.com/blechschmidt/massdns",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/bountyyfi/lonkero": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/bountyyfi/lonkero",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/brannondorsey/dns-rebind-toolkit": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/brannondorsey/dns-rebind-toolkit",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/brannondorsey/whonow": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/brannondorsey/whonow",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/breenmachine/httpscreenshot": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/breenmachine/httpscreenshot",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/brendan-rius/c-jwt-cracker": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/brendan-rius/c-jwt-cracker",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/bugbountyforum/XSS-Radar": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/bugbountyforum/XSS-Radar",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/bugcrowd/bugcrowd_university/blob/master/An_introduction_to_Burp_Suite/Bugcrowd%20University%20-%20Burp%20Suite%20Introduction.pdf": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/bugcrowd/bugcrowd_university/blob/master/An_introduction_to_Burp_Suite/Bugcrowd%20University%20-%20Burp%20Suite%20Introduction.pdf",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/byt3bl33d3r/WitnessMe": {
+    "checked_at": "2026-11-06T07:22:30Z",
+    "decision": "pass",
+    "final_url": "https://github.com/byt3bl33d3r/WitnessMe",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/byt3hx/jsleak": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/byt3hx/jsleak",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/chrispetrou/FDsploit": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/chrispetrou/FDsploit",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/christophetd/censys-subdomain-finder": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/christophetd/censys-subdomain-finder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/claymation/python-builtwith": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/claymation/python-builtwith",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/clickswave/crossfyre-toolchain": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/clickswave/crossfyre-toolchain",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/cloudflare/flan": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/cloudflare/flan",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/codewatchorg/Burp-AnonymousCloud": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/codewatchorg/Burp-AnonymousCloud",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/codingo/NoSQLMap": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/codingo/NoSQLMap",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/codingo/VHostScan": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/codingo/VHostScan",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/commixproject/commix": {
+    "checked_at": "2026-11-06T07:22:31Z",
+    "decision": "pass",
+    "final_url": "https://github.com/commixproject/commix",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/compsec-snu/razzer": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/compsec-snu/razzer",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/cr0hn/festin": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/cr0hn/festin",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/cve-search/git-vuln-finder": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/cve-search/git-vuln-finder",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/cybercdh/cnames": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/cybercdh/cnames",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/cybercdh/dirlstr": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/cybercdh/dirlstr",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/cyc10n3/WPSpider": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/cyc10n3/WPSpider",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/cyinnove/corser": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/cyinnove/corser",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/d3mondev/puredns": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/d3mondev/puredns",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/d4rckh/vaf": {
+    "checked_at": "2026-11-06T07:22:32Z",
+    "decision": "pass",
+    "final_url": "https://github.com/andreiverse/vaf",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daeken/httprebind": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daeken/httprebind",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Arbitrary%20File%20Upload.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Arbitrary%20File%20Upload.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%202FA.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%202FA.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20403.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20403.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20429.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20429.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20Captcha.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20Captcha.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/CRLF%20Injection.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/CRLF%20Injection.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Checklist/Forgot%20Password.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Checklist/Forgot%20Password.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Cross%20Site%20Request%20Forgery.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Cross%20Site%20Request%20Forgery.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Cross%20Site%20Scripting.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Cross%20Site%20Scripting.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Denial%20Of%20Service.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Denial%20Of%20Service.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Exposed%20Source%20Code.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Exposed%20Source%20Code.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Host%20Header%20Injection.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Host%20Header%20Injection.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Insecure%20Direct%20Object%20References.md": {
+    "checked_at": "2026-11-06T07:22:33Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Insecure%20Direct%20Object%20References.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Local%20File%20Inclusion.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Local%20File%20Inclusion.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Mass%20Assignment.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Mass%20Assignment.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Account%20Takeover.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Account%20Takeover.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Broken%20Link%20Hijacking.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Broken%20Link%20Hijacking.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Business%20Logic%20Errors.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Business%20Logic%20Errors.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Default%20Credentials.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Default%20Credentials.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Email%20Spoofing.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Email%20Spoofing.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/JWT%20Vulnerabilities.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/JWT%20Vulnerabilities.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Tabnabbing.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Misc/Tabnabbing.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/NoSQL%20Injection.md": {
+    "checked_at": "2026-11-06T07:22:34Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/NoSQL%20Injection.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/OAuth%20Misconfiguration.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/OAuth%20Misconfiguration.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Open%20Redirect.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Open%20Redirect.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Github%20Dorks.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Github%20Dorks.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Google%20Dorks.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Google%20Dorks.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Scope.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Scope.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Shodan%20Dorks.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Shodan%20Dorks.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reflected%20File%20Download.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reflected%20File%20Download.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Remote%20File%20Inclusion.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Remote%20File%20Inclusion.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/SQL%20Injection.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/SQL%20Injection.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Server%20Side%20Include%20Injection.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Server%20Side%20Include%20Injection.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Server%20Side%20Request%20Forgery.md": {
+    "checked_at": "2026-11-06T07:22:35Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Server%20Side%20Request%20Forgery.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Apache%20HTTP%20Server.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Apache%20HTTP%20Server.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Confluence.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Confluence.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Grafana.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Grafana.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/HAProxy.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/HAProxy.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Jenkins.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Jenkins.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Jira.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Jira.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Joomla.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Joomla.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Laravel.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Laravel.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Moodle.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Moodle.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Nginx.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Nginx.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/WordPress.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/WordPress.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Zend.md": {
+    "checked_at": "2026-11-06T07:22:37Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Technologies/Zend.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Web%20Cache%20Deception.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Web%20Cache%20Deception.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Web%20Cache%20Poisoning.md": {
+    "checked_at": "2026-11-06T07:22:36Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/AllAboutBugBounty/blob/master/Web%20Cache%20Poisoning.md",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/Key-Checker": {
+    "checked_at": "2026-11-06T07:22:37Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/Key-Checker",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/all-about-apikey": {
+    "checked_at": "2026-11-06T07:22:37Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/all-about-apikey",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/daffainfo/bypass-403": {
+    "checked_at": "2026-11-06T07:22:37Z",
+    "decision": "pass",
+    "final_url": "https://github.com/daffainfo/bypass-403",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dafthack/CloudPentestCheatsheets": {
+    "checked_at": "2026-11-06T07:22:37Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dafthack/CloudPentestCheatsheets",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/danielmiessler/SecLists": {
+    "checked_at": "2026-11-06T07:22:37Z",
+    "decision": "pass",
+    "final_url": "https://github.com/danielmiessler/SecLists",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dariusztytko/jwt-key-id-injector": {
+    "checked_at": "2026-11-06T07:22:37Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dariusztytko/jwt-key-id-injector",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/defparam/smuggler": {
+    "checked_at": "2026-11-06T07:22:37Z",
+    "decision": "pass",
+    "final_url": "https://github.com/defparam/smuggler",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/defparam/tiscripts": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/defparam/tiscripts",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/den4uk": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/den4uk",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/den4uk/andriller": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/den4uk/andriller",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/devanshbatham/OpenRedireX": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/devanshbatham/OpenRedireX",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/devanshbatham/ParamSpider": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/devanshbatham/ParamSpider",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/devploit/nomore403": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/devploit/nomore403",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/digination/dirbuster-ng": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/digination/dirbuster-ng",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/digininja/GitHunter": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/digininja/GitHunter",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/djadmin": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/djadmin",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dolevf/graphql-cop": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dolevf/graphql-cop",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dolevf/graphw00f": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dolevf/graphw00f",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/doyensec/inql": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/doyensec/inql",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dstotijn/hetty": {
+    "checked_at": "2026-11-06T07:22:38Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dstotijn/hetty",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/duo-labs/secret-bridge": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/duo-labs/secret-bridge",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dwisiswant0/crlfuzz": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dwisiswant0/crlfuzz",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dwisiswant0/findom-xss": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dwisiswant0/findom-xss",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dxa4481/XSSOauthPersistence": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/dxa4481/XSSOauthPersistence",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/dxa4481/truffleHog": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/trufflesecurity/trufflehog",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/edoardottt/cariddi": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/edoardottt/cariddi",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/edoardottt/csprecon": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/edoardottt/csprecon",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/edoardottt/scilla": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/edoardottt/scilla",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/elddy/NimScan": {
+    "checked_at": "2026-11-06T07:22:39Z",
+    "decision": "pass",
+    "final_url": "https://github.com/elddy/NimScan",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/enjoiz/XXEinjector": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/enjoiz/XXEinjector",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/epi052/feroxbuster": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/epi052/feroxbuster",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/epinna/tplmap": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/epinna/tplmap",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/epsylon/xsser": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/epsylon/xsser",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/eth0izzle/shhgit": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/eth0izzle/shhgit",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/evilcos/xssor2": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/evilcos/xssor2",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/evilsocket/dirsearch": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/evilsocket/dirsearch",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/fcavallarin/domdig": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/fcavallarin/domdig",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/feder-cr/invisible_playwright": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/feder-cr/invisible_playwright",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/ffuf/ffuf": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/ffuf/ffuf",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/fgeek/pyfiscan": {
+    "checked_at": "2026-11-06T07:22:40Z",
+    "decision": "pass",
+    "final_url": "https://github.com/fgeek/pyfiscan",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/fleetcaptain/Turbolist3r": {
+    "checked_at": "2026-11-06T07:22:44Z",
+    "decision": "pass",
+    "final_url": "https://github.com/fleetcaptain/Turbolist3r",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/foxyproxy/browser-extension": {
+    "checked_at": "2026-11-06T07:22:44Z",
+    "decision": "pass",
+    "final_url": "https://github.com/foxyproxy/browser-extension",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/fransr/bountyplz": {
+    "checked_at": "2026-11-06T07:22:44Z",
+    "decision": "pass",
+    "final_url": "https://github.com/fransr/bountyplz",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/fransr/postMessage-tracker": {
+    "checked_at": "2026-11-06T07:22:44Z",
+    "decision": "pass",
+    "final_url": "https://github.com/fransr/postMessage-tracker",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/fredsted": {
+    "checked_at": "2026-11-06T07:22:44Z",
+    "decision": "pass",
+    "final_url": "https://github.com/fredsted",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  },
+  "https://github.com/frohoff/ysoserial": {
+    "checked_at": "2026-11-06T07:22:44Z",
+    "decision": "pass",
+    "final_url": "https://github.com/frohoff/ysoserial",
+    "http_status": 206,
+    "reason": "ORACLE-RESOURCE-EXISTS"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "session": {
+    "fresh": true,
+    "age_seconds": 20,
+    "account_role": "attacker"
+  },
+  "scope": {
+    "in_scope": true,
+    "decision_id": "scope-5b3fa9a6bdd2a7c1"
+  },
+  "replay": {
+    "status": 200,
+    "marker_expected": "victim-invoice-8842",
+    "marker_actual": "{\"marker\":\"victim-invoice-8842\"}",
+    "login_redirect": false,
+    "rate_limited": false,
+    "waf_blocked": false,
+    "body": "victim-invoice-8842"
+  },
+  "oracle": {
+    "passed": true
+  },
+  "request_count": 3,
+  "request_cap": 30,
+  "state_change": {
+    "required": false,
+    "revert_ok": true
+  }
+}

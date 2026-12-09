@@ -1,0 +1,86 @@
+{
+  "belief_policy": {
+    "discovery-lead": "Directory or resource entry; never authorization, program status, or capability proof.",
+    "supported-hypothesis": "Source-attested only; must be labelled and tested before belief.",
+    "verified-fact": "A deterministic oracle passed; scope is recorded and never implies live exploitability."
+  },
+  "by_source": {
+    "aabb": 193,
+    "awesome-programs": 375,
+    "awesome-tools": 409,
+    "beginner-resources": 675
+  },
+  "by_state": {
+    "discovery-lead": 1149,
+    "rejected": 70,
+    "supported-hypothesis": 60,
+    "verified-fact": 373
+  },
+  "by_type": {
+    "learning-resource": 787,
+    "program-directory": 307,
+    "technique-context": 56,
+    "technique-signal": 4,
+    "tool-resource": 498
+  },
+  "candidate_count": 1652,
+  "gate_versions": {
+    "extractor": "1.0.0",
+    "novelty": "1.0.0",
+    "policy": "1.0.0",
+    "promoter": "1.0.0",
+    "proof_oracle": "1.0.0"
+  },
+  "generated_at": "2026-12-05T09:06:07Z",
+  "live_plan": {
+    "allowed": false,
+    "missing": [
+      "scope_hash",
+      "authorized_assets",
+      "operator_approved"
+    ],
+    "note": "Live testing requires an operator-approved engagement profile with a scope hash and explicit assets."
+  },
+  "novelty_index": {
+    "curated_paragraphs": 47,
+    "disclosed_records": 477,
+    "indexed_entries": 524,
+    "promoted_claims": 0
+  },
+  "policy_profile": "default-strict",
+  "promoted_count": 1582,
+  "promoted_sha256": "ef6e83a3635facd378bdefd5947ffe92123a18794b544b2cd35b089cde462138",
+  "rejected_count": 70,
+  "review_count": 0,
+  "review_decisions": 0,
+  "schema_version": "1.0.0",
+  "source_manifest_sha256": "0a34b8133a20e96c962301ce18a632007503ddf4f1f698cc0b791042e85bde80",
+  "source_manifests": [
+    {
+      "source_id": "aabb",
+      "status": "ok",
+      "tree_sha256": "e9ee7b796c2081336c8567d6714d12ab15ee4259fe9a600f592c4183b93919a3"
+    },
+    {
+      "source_id": "beginner-resources",
+      "status": "ok",
+      "tree_sha256": "2e80b72a3d4d911116187a56ccb8bacfdd71b7f2e9caf9f9adbfaa10995f8a87"
+    },
+    {
+      "source_id": "awesome-programs",
+      "status": "ok",
+      "tree_sha256": "661f6ef391664f2b17a90a49c39f4a320d96d10ce471c6593af8cf1c47439c35"
+    },
+    {
+      "source_id": "awesome-tools",
+      "status": "ok",
+      "tree_sha256": "329e15d0d98fde666be337501ab4d9fd1a4e53e9f369646072d4298486b92a31"
+    }
+  ],
+  "source_pins": {
+    "aabb": "0a16c9d981a270ba20730ad36475ed7ce7ceb79e",
+    "awesome-programs": "d63f5f44b41cc2dae0872fa50e211140838e2c87",
+    "awesome-tools": "41b1b9b3ea6f47398d2d073ae5c392d7c9ac0f33",
+    "beginner-resources": "13f606505c4e7b5128ab7de1f514915e41d66d11"
+  }
+}

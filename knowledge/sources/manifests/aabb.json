@@ -1,0 +1,274 @@
+{
+  "commit": "0a16c9d981a270ba20730ad36475ed7ce7ceb79e",
+  "file_count": 52,
+  "files": [
+    {
+      "bytes": 2035,
+      "path": "Arbitrary File Upload.md",
+      "sha256": "263ef9a0fd6afd8e4f557e64d91150a5e30f6f00a2a0cb2f90edb547fce96891"
+    },
+    {
+      "bytes": 1557,
+      "path": "Bypass/Bypass 2FA.md",
+      "sha256": "6e67e9e3369be57af4b8a866f0444cd62b97f9dbf73f301da03e8cc6572b6f5f"
+    },
+    {
+      "bytes": 1271,
+      "path": "Bypass/Bypass 403.md",
+      "sha256": "591a474b3d82fe2e4af9ffd3ad18dbfe0535dd14ec5253e9118fc774927ca279"
+    },
+    {
+      "bytes": 1493,
+      "path": "Bypass/Bypass 429.md",
+      "sha256": "41e9b1aa8d10a4678a4bd97c1b0ea9b5f7d5838086d03f8c1f965a2b89c98aec"
+    },
+    {
+      "bytes": 1534,
+      "path": "Bypass/Bypass Captcha.md",
+      "sha256": "131aad475f76cdb4fa810ab403c72c8d23d67f51727665dbd5417cf9936a93e7"
+    },
+    {
+      "bytes": 1019,
+      "path": "CRLF Injection.md",
+      "sha256": "2d09012a5e35b69e1899ea6c690298b7f37ce520a66d28c593dcc87d29fe252f"
+    },
+    {
+      "bytes": 913,
+      "path": "CVEs/2021/CVE-2021-36873.md",
+      "sha256": "afe000ba30fefb9c876cda07e56c49f44984a1ac3871d1ccb2dc0652f74db41a"
+    },
+    {
+      "bytes": 2071,
+      "path": "Checklist/Forgot Password.md",
+      "sha256": "944715af01af8907571e865041b2bb5246f934a4a8d274c39454c662bdb988d4"
+    },
+    {
+      "bytes": 5352,
+      "path": "Cross Site Request Forgery.md",
+      "sha256": "75a0f84fb457004608466aa77db8fe801d8a09116c5b0fa4d0c90d80205ec169"
+    },
+    {
+      "bytes": 10146,
+      "path": "Cross Site Scripting.md",
+      "sha256": "96d43fa81a9c598e4c366e6f4acf5a30d812f7945bd1e0f14023457cc633ad0f"
+    },
+    {
+      "bytes": 5639,
+      "path": "Denial Of Service.md",
+      "sha256": "9be03c3b1155c7446fb856a632f168a63cd9e9525c90e486ad372624e37ab734"
+    },
+    {
+      "bytes": 1648,
+      "path": "Exposed Source Code.md",
+      "sha256": "a2790b892aae96fa8121007e33323f47c32d2fead1a4c7a2ba661bafa3d7b145"
+    },
+    {
+      "bytes": 1509,
+      "path": "Host Header Injection.md",
+      "sha256": "7c2b636737f9bc81a052813ff0e9a09baea3c69641ee3e59bf2d4ccafd74287f"
+    },
+    {
+      "bytes": 3416,
+      "path": "Insecure Direct Object References.md",
+      "sha256": "81a12918ad3fd9ae80cd4d1a8e73b70fbeb9443147bc71a79e9ba7396d6ef90f"
+    },
+    {
+      "bytes": 2719,
+      "path": "Local File Inclusion.md",
+      "sha256": "df17f7d45cdb618713fbe1526a293c3e2db442adf00987c018649d912b90f13e"
+    },
+    {
+      "bytes": 808,
+      "path": "Mass Assignment.md",
+      "sha256": "f3b54e7d87fa491528eeb711df2059f72acf47840542ac0b5ff02fc6d42bf895"
+    },
+    {
+      "bytes": 2144,
+      "path": "Misc/Account Takeover.md",
+      "sha256": "638b1a847b9f8b2ba7333853de40b0265d3a7bf28618e5240e36101fff968de4"
+    },
+    {
+      "bytes": 895,
+      "path": "Misc/Broken Link Hijacking.md",
+      "sha256": "b5929fb6e41dfafe3ed3aad99e09e16b1f36a57ac587c4e32b6877058ecf35de"
+    },
+    {
+      "bytes": 4221,
+      "path": "Misc/Business Logic Errors.md",
+      "sha256": "b2d57e51414e5f35cc9343d89ed55a7f4cd722b5f92f6182b50d2d6996745430"
+    },
+    {
+      "bytes": 914,
+      "path": "Misc/Default Credentials.md",
+      "sha256": "f0e4914d6fd832ab8c324133183f2e1d4b272d47bccd688d6df3bb913f08c6fb"
+    },
+    {
+      "bytes": 815,
+      "path": "Misc/Email Spoofing.md",
+      "sha256": "5e0ea5dd058c82ab2b895fb5fadb32e514049a38484fb85067918c11b5162636"
+    },
+    {
+      "bytes": 920,
+      "path": "Misc/Exposed API keys.md",
+      "sha256": "9d5c1284b7384aece712a17f9cbd8e4e9dc1c84be3e29b9f1a29bffcfccee208"
+    },
+    {
+      "bytes": 862,
+      "path": "Misc/JWT Vulnerabilities.md",
+      "sha256": "53fe820fea788ac6338a6df002099fc5b36381841d02dec6eab0f53ec287dd78"
+    },
+    {
+      "bytes": 969,
+      "path": "Misc/Tabnabbing.md",
+      "sha256": "ebf53ca01fce5e0b396ac9b561cea887291dc4bbe1a912dd9eb11292159c2e04"
+    },
+    {
+      "bytes": 3863,
+      "path": "NoSQL Injection.md",
+      "sha256": "a0c392dcf0baad546c57d402c13c32b25e9159ddf342dc918a0490dda4762dcf"
+    },
+    {
+      "bytes": 2242,
+      "path": "OAuth Misconfiguration.md",
+      "sha256": "5a4fc4cf9d17c48f85f0e8b620d05cb4c3f3780a7751fc5cf6eca6ea62962672"
+    },
+    {
+      "bytes": 2754,
+      "path": "On Site Request Forgery.md",
+      "sha256": "f018831b2d2c554182020049dafe7e3506f0649d285eedd4da2a845c78dc9bc7"
+    },
+    {
+      "bytes": 2223,
+      "path": "Open Redirect.md",
+      "sha256": "29aefe1efed667f8c96feca6ad1b085f295df56aa6ba96ff2390ce44eb5324e8"
+    },
+    {
+      "bytes": 6259,
+      "path": "README.md",
+      "sha256": "1828bd9f056bfae0a83d1248097c9312d9baf95cd79a8318285262936639cf71"
+    },
+    {
+      "bytes": 32299,
+      "path": "Reconnaissance/Github Dorks.md",
+      "sha256": "73067bda454530ad496123d36f18dd42e32dc1f4b598f1c19c1c314f92180cda"
+    },
+    {
+      "bytes": 1237,
+      "path": "Reconnaissance/Google Dorks.md",
+      "sha256": "1e2968143d5fbc7fbb1d5f58715859603ac0b25bd31f6a2a3f96a9bc909db812"
+    },
+    {
+      "bytes": 2598,
+      "path": "Reconnaissance/Scope.md",
+      "sha256": "e4ef76df50d1cd2d2c0c0b815b77f39c94973c5c7fe21a1c7995e2d7568ea171"
+    },
+    {
+      "bytes": 11944,
+      "path": "Reconnaissance/Shodan Dorks.md",
+      "sha256": "ab1bf3e7a6f33331c413d54ec9dab1c3c9465910d91fdab15095ac08568873c1"
+    },
+    {
+      "bytes": 1547,
+      "path": "Reflected File Download.md",
+      "sha256": "a37284ad643dda02279a53266080f74e501150900e25fc976c2f9c892da2b5d2"
+    },
+    {
+      "bytes": 782,
+      "path": "Remote File Inclusion.md",
+      "sha256": "24c5f6ee94bf2c1fae309e6941b4c054952ae78dcc9e925aec143236914e2096"
+    },
+    {
+      "bytes": 5800,
+      "path": "SQL Injection.md",
+      "sha256": "3154cb6d18e0a9864c2f227824c9d3feb7d43e6891e3179572bc5e804836bad9"
+    },
+    {
+      "bytes": 807,
+      "path": "Server Side Include Injection.md",
+      "sha256": "3240e69c1bbf509af2462cf3f47c17cd66897585c95f9fc3208f63c610b5671f"
+    },
+    {
+      "bytes": 1687,
+      "path": "Server Side Request Forgery.md",
+      "sha256": "a955cafe334a08d2f84da180f14bbdb137653b58a5e89366ff4feb0573757706"
+    },
+    {
+      "bytes": 1528,
+      "path": "Technologies/Apache HTTP Server.md",
+      "sha256": "14cea3427cacbbac8141b1629657f5a8ad0bfd33014e2a77939058c27f9dd17a"
+    },
+    {
+      "bytes": 1190,
+      "path": "Technologies/Confluence.md",
+      "sha256": "94dc99ea6649b05118d1e1f88750b59de8ab608a5006c25d44ff58d220c466dc"
+    },
+    {
+      "bytes": 2481,
+      "path": "Technologies/Grafana.md",
+      "sha256": "8931369277d947df68a30519ca2f912cb6aa28ab9549ab2cc0a6947b489f660e"
+    },
+    {
+      "bytes": 700,
+      "path": "Technologies/HAProxy.md",
+      "sha256": "5e1f71917400bb87d8570e1c5db78d670f1a68a37d7ea2a7b1c80eda46b9c213"
+    },
+    {
+      "bytes": 2745,
+      "path": "Technologies/Jenkins.md",
+      "sha256": "b65513d7496dced17568ccc7f6aa8b18aa3b969ea0340279b8a6df7f44f41480"
+    },
+    {
+      "bytes": 2907,
+      "path": "Technologies/Jira.md",
+      "sha256": "8f704cc2102f3e418ceafe8c10eddb9e990a478c53507a480b9505eec1ae88ae"
+    },
+    {
+      "bytes": 1253,
+      "path": "Technologies/Joomla.md",
+      "sha256": "441b701b5d5f1e9cd34460705ed08e18be4eb462927562e7e95162ff6eaa7608"
+    },
+    {
+      "bytes": 1908,
+      "path": "Technologies/Laravel.md",
+      "sha256": "1c6231338cd8a1376ee28b009bc8d3293b99cb3d0fe6d14e14324678038bd592"
+    },
+    {
+      "bytes": 701,
+      "path": "Technologies/Moodle.md",
+      "sha256": "bb2ec8d0a747d0a924083b57104ad4533ac698bab4fd5273bf771bc828a1bc2c"
+    },
+    {
+      "bytes": 2035,
+      "path": "Technologies/Nginx.md",
+      "sha256": "0dbdbb5b3f6b2236d093ae2e0c1129c796c59072d5cbae36e51c16c525c92e61"
+    },
+    {
+      "bytes": 2740,
+      "path": "Technologies/WordPress.md",
+      "sha256": "4bc7f22a5e9a601dac309db605bcc5b2a544602b93e7e9cdd98c133401a338c1"
+    },
+    {
+      "bytes": 257,
+      "path": "Technologies/Zend.md",
+      "sha256": "cd1864ad9d2c6e48486db4defc51e4a70ed347cfe655f2b1c2f4137625a1fe2f"
+    },
+    {
+      "bytes": 1316,
+      "path": "Web Cache Deception.md",
+      "sha256": "e9299100c0b00f32a1254d1ba1023e9d9668cae8626853f5132e554ddf863d98"
+    },
+    {
+      "bytes": 3195,
+      "path": "Web Cache Poisoning.md",
+      "sha256": "3e194e2b7b2ee4a88702c468ed5527ecebe0158ba456171b97a8915d8093bbc1"
+    }
+  ],
+  "license_files": [],
+  "license_or_terms_checked": false,
+  "repository": "daffainfo/AllAboutBugBounty",
+  "retrieved_at": "2026-11-06",
+  "schema_version": "1.0.0",
+  "source_id": "aabb",
+  "terms_note": "No repository license file found. Store short derived statements, source URL, and commit only; do not redistribute full text.",
+  "tree_sha256": "e9ee7b796c2081336c8567d6714d12ab15ee4259fe9a600f592c4183b93919a3"
+}

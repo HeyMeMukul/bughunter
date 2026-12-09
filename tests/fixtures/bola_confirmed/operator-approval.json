@@ -1,0 +1,14 @@
+{
+  "approval_id": "APR-FIXTURE",
+  "finding_id": "FIND-001",
+  "action": "submit_report",
+  "status": "approved",
+  "reason": "Fixture submission approved after gate review.",
+  "expected_side_effect": "Submit one report to the program.",
+  "stop_condition": "Stop if the report differs from the reviewed evidence.",
+  "reversal_plan": "Withdraw the report if a gate failure is discovered.",
+  "requested_at": "2026-11-06T00:00:00Z",
+  "reviewer": "operator",
+  "approved_at": "2026-11-06T00:01:00Z",
+  "note": "Approved for fixture tests only."
+}

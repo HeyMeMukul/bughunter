@@ -1,0 +1,28 @@
+id: exposed-phpinfo
+
+info:
+  name: Exposed phpinfo()
+  author: bugbounty-framework
+  severity: medium
+  description: |
+    A phpinfo() page is publicly readable. It discloses PHP configuration,
+    loaded modules, filesystem paths, and sometimes environment variables.
+  tags: exposure,php,info
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/phpinfo.php"
+      - "{{BaseURL}}/info.php"
+      - "{{BaseURL}}/test.php"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: word
+        part: body
+        words:
+          - "PHP Version"
+          - "phpinfo()"
+        condition: and

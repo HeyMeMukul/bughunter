@@ -1,0 +1,69 @@
+{
+  "oracle": "bola_cross_account_data_match",
+  "version": "1.0.0",
+  "passed": true,
+  "reason": "cross-account object access proven with ownership and non-existent controls",
+  "classification": "CROSS_ACCOUNT_OBJECT_READ",
+  "capability_proven": true,
+  "impact_proven": true,
+  "partial": false,
+  "checks": [
+    {
+      "check": "attacker_session_valid",
+      "passed": true,
+      "detail": "valid attacker session required"
+    },
+    {
+      "check": "victim_controlled",
+      "passed": true,
+      "detail": "victim object must be a controlled test account"
+    },
+    {
+      "check": "own_object_accessible",
+      "passed": true,
+      "detail": "attacker must prove the API works for their own object"
+    },
+    {
+      "check": "victim_object_accessible",
+      "passed": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "victim_marker_present",
+      "passed": true,
+      "detail": "victim-specific marker missing from response"
+    },
+    {
+      "check": "owner_mismatch",
+      "passed": true,
+      "detail": "object ownership was not established"
+    },
+    {
+      "check": "nonexistent_control",
+      "passed": true,
+      "detail": "nonexistent-object control missing"
+    },
+    {
+      "check": "data_minimized",
+      "passed": true,
+      "detail": "only one controlled victim record may be read"
+    },
+    {
+      "check": "no_real_user_data",
+      "passed": true,
+      "detail": "real-user data must stop the test"
+    }
+  ],
+  "evidence_refs": [],
+  "stop_conditions": [
+    "Stop after one controlled victim record is read.",
+    "Stop immediately on real-user data, credentials, or financial/medical data.",
+    "Do not enumerate identifiers to estimate scale."
+  ],
+  "invalid_patterns": [
+    "HTTP 200 alone",
+    "sequential IDs alone",
+    "different response length alone"
+  ],
+  "details": {}
+}

@@ -1,0 +1,19 @@
+{
+  "lab_id": "synthetic-open-redirect-01",
+  "technique_key": "open-redirect",
+  "check_type": "redirect",
+  "description": "Synthetic replay proving a redirect oracle distinguishes an external Location target from a same-origin control.",
+  "match_tokens": ["redirect", "location", "external"],
+  "min_matches": 2,
+  "positive_control": {
+    "request": "GET /go?next=https://example.invalid/ HTTP/1.1",
+    "status": 302,
+    "headers": {"Location": "https://example.invalid/"}
+  },
+  "negative_control": {
+    "request": "GET /go?next=/home HTTP/1.1",
+    "status": 302,
+    "headers": {"Location": "/home"}
+  },
+  "oracle_scope": "synthetic-replay"
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bughunter.local/schemas/program-profile.schema.json",
+  "title": "Program Profile",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "program",
+    "policy_fetched_at",
+    "in_scope",
+    "out_of_scope",
+    "known_issue_urls",
+    "known_patterns",
+    "accepted_patterns",
+    "rejected_patterns",
+    "triage_preferences",
+    "rate_limits",
+    "required_headers"
+  ],
+  "properties": {
+    "program": { "type": "string", "minLength": 1 },
+    "policy_fetched_at": { "type": "string", "minLength": 10 },
+    "policy_url": { "type": "string" },
+    "in_scope": { "type": "array", "items": { "type": "string" } },
+    "out_of_scope": { "type": "array", "items": { "type": "string" } },
+    "path_exclusions": { "type": "array", "items": { "type": "string" } },
+    "api_version_exclusions": { "type": "array", "items": { "type": "string" } },
+    "excluded_vulnerability_types": { "type": "array", "items": { "type": "string" } },
+    "third_party_assets": { "type": "array", "items": { "type": "string" } },
+    "wildcard_scopes": { "type": "array", "items": { "type": "string" } },
+    "wildcard_acknowledged": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          { "type": "string", "minLength": 1 },
+          {
+            "type": "object",
+            "required": ["pattern"],
+            "properties": {
+              "pattern": { "type": "string", "minLength": 1 },
+              "acknowledged_by": { "type": "string" },
+              "acknowledged_at": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        ]
+      }
+    },
+    "minimum_severity": { "type": "string" },
+    "known_issue_urls": { "type": "array", "items": { "type": "string" } },
+    "known_patterns": { "type": "array", "items": { "type": "string" } },
+    "accepted_patterns": { "type": "array", "items": { "type": "string" } },
+    "rejected_patterns": { "type": "array", "items": { "type": "string" } },
+    "triage_preferences": { "type": "array", "items": { "type": "string" } },
+    "rate_limits": { "type": "object" },
+    "required_headers": { "type": "array", "items": { "type": "string" } },
+    "outcomes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["outcome", "vulnerability_type", "reason"],
+        "properties": {
+          "outcome": { "type": "string", "enum": ["resolved", "triaged", "informative", "duplicate", "na", "spam", "self_closed"] },
+          "vulnerability_type": { "type": "string" },
+          "root_cause_fingerprint": { "type": "string" },
+          "reason": { "type": "string" },
+          "preventive_gate": { "type": "string" }
+        }
+      }
+    }
+  }
+}

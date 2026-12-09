@@ -1,0 +1,19 @@
+{
+  "lab_id": "synthetic-ssrf-01",
+  "technique_key": "ssrf",
+  "check_type": "oob",
+  "description": "Synthetic replay proving an SSRF oracle requires a recorded out-of-band callback with a no-callback control.",
+  "match_tokens": ["metadata", "internal", "callback"],
+  "min_matches": 2,
+  "positive_control": {
+    "request": "GET /fetch?url=https://callback.invalid/token with an approved test harness",
+    "status": 200,
+    "callback_received": true
+  },
+  "negative_control": {
+    "request": "GET /fetch?url=https://example.invalid/ with an approved test harness",
+    "status": 200,
+    "callback_received": false
+  },
+  "oracle_scope": "synthetic-replay"
+}

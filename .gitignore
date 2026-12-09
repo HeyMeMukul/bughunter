@@ -1,0 +1,46 @@
+# Credentials & secrets — NEVER commit
+engagement/.creds.sh
+*.creds.sh
+.env
+.env.*
+*.key
+*.pem
+!*.pem.template
+!.template
+
+# Engagement data (target-specific, may contain sensitive artifacts)
+engagement/
+state.json
+target_prompt.md
+
+# Temp / OS files
+*.log
+.DS_Store
+.cache/
+__pycache__/
+*.pyc
+
+# OpenCode local state
+.opencode/
+node_modules/
+
+# Obscura pinned binary and downloads (install with tools/obscura.py)
+tools/obscura/bin/
+tools/obscura/downloads/
+tools/obscura/version.json
+
+# Program archives and per-engagement workspaces — never publish
+engagements/
+tasks/task-*
+results/
+target_prompt.generated.md
+.state.lock
+.playwright-mcp/
+
+# Local state backups — never publish
+state.json.bak
+dist/
+.mcp.json
+.claude/settings.local.json
+.aider.chat.history.md
+.aider.tags.cache

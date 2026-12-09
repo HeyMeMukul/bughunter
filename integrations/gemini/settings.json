@@ -1,0 +1,54 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.86",
+        "--caps",
+        "core,pdf,vision,devtools,storage,network",
+        "--viewport-size",
+        "1280x900"
+      ]
+    },
+    "obscura": {
+      "command": "python3",
+      "args": ["tools/obscura.py", "mcp", "--stealth"]
+    },
+    "burp": {
+      "url": "http://127.0.0.1:9876/sse"
+    },
+    "github": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm",
+        "-e", "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server:v2.3.0",
+        "stdio",
+        "--read-only",
+        "--toolsets", "repos,code_security"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
+      }
+    },
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search@0.6.2"],
+      "env": {
+        "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+      }
+    },
+    "hackerone": {
+      "command": "python3",
+      "args": ["tools/mcp/hackerone_mcp.py"]
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory@2.2.1"]
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking@2.2.0"]
+    }
+  }
+}

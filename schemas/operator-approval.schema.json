@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bughunter.local/schemas/operator-approval.schema.json",
+  "title": "Operator Approval",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["approval_id", "finding_id", "action", "status", "reason", "expected_side_effect", "stop_condition", "reversal_plan", "requested_at"],
+  "properties": {
+    "approval_id": { "type": "string", "pattern": "^APR-[A-Za-z0-9-]+$" },
+    "finding_id": { "type": "string", "pattern": "^(FIND-[0-9]{3,}|task-[0-9]{3,})$" },
+    "action": {
+      "type": "string",
+      "enum": ["victim_account_use", "state_changing_test", "payment_or_recovery_flow", "internal_service_probe", "sensitive_data_handling", "credential_validation", "oob_callback", "submit_report", "override_gate"]
+    },
+    "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+    "reason": { "type": "string", "minLength": 5 },
+    "expected_side_effect": { "type": "string", "minLength": 5 },
+    "stop_condition": { "type": "string", "minLength": 5 },
+    "reversal_plan": { "type": "string", "minLength": 5 },
+    "requested_at": { "type": "string" },
+    "reviewer": { "type": "string" },
+    "approved_at": { "type": "string" },
+    "note": { "type": "string" }
+  }
+}

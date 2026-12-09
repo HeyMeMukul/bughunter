@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bughunter.local/schemas/pre-submission-rules.schema.json",
+  "title": "Pre-Submission Review Rules",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["program", "policy_version", "accepted_classes"],
+  "properties": {
+    "program": { "type": "string", "minLength": 1 },
+    "policy_version": { "type": "string", "minLength": 4 },
+    "policy_url": { "type": "string" },
+    "accepted_classes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "rejected_classes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "required_sections": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "notes": { "type": "array", "items": { "type": "string" } },
+    "scope_notes": { "type": "array", "items": { "type": "string" } },
+    "risk_notes": { "type": "array", "items": { "type": "string" } },
+    "chaining_conditions": { "type": "array", "items": { "type": "string" } }
+  }
+}

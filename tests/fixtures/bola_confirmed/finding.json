@@ -1,0 +1,128 @@
+{
+  "asset": {
+    "asset_type": "api",
+    "host": "api.example.com",
+    "scope_evidence": "scope.json",
+    "scope_match": true,
+    "url": "https://api.example.com/v1/invoices/8842"
+  },
+  "capability": {
+    "attacker_action": "read another tenant's invoice by changing the invoice identifier",
+    "attacker_prerequisites": [
+      "normal_user_account"
+    ],
+    "capability_proven": true,
+    "victim_interaction": false,
+    "victim_required": true
+  },
+  "classification": {
+    "cwe": "CWE-639",
+    "primary_type": "BOLA",
+    "remediation": "Enforce object ownership and tenant authorization server-side for every invoice read.",
+    "root_cause_id": "authz.object.invoice.read.missing_tenant_check"
+  },
+  "evidence": {
+    "clean_replay_passed": true,
+    "clean_replay_path": "replay-result.json",
+    "evidence_hash": "2bf696b0ef24185d24424804e54a05ad59e68bb296afb9521cf75e2ce6261c83",
+    "manifest_path": "evidence/manifest.json",
+    "oracle_result_path": "oracle-result.json",
+    "proof_oracle": "bola_cross_account_data_match",
+    "raw_files": [
+      "evidence/request-001.raw",
+      "evidence/response-001.raw",
+      "oracle-result.json",
+      "replay-result.json"
+    ],
+    "replay_script": ""
+  },
+  "finding_id": "FIND-001",
+  "hypothesis_id": "HYP-007",
+  "impact": {
+    "actual_behavior": "The invoice returned 200 with the victim marker.",
+    "affected_scope": "one controlled victim invoice",
+    "ceiling": "high",
+    "claimed_severity": "medium",
+    "coverage_measurement": "One controlled victim account and one invoice were tested.",
+    "demonstrated_category": "PII_ACCESS",
+    "demonstrated_severity": "medium",
+    "expected_behavior": "The invoice should return 403 for a different tenant.",
+    "extrapolation_basis": "Sequential identifiers observed; no mass enumeration performed.",
+    "floor": "medium",
+    "impact_proven": true,
+    "not_claimed": [
+      "mass data exposure",
+      "all tenants affected"
+    ]
+  },
+  "lifecycle": {
+    "created_at": "2026-11-06T00:00:00Z",
+    "state": "CLEAN_REPLAY_PASSED",
+    "state_reason": "all gates passed",
+    "updated_at": "2026-11-06T00:05:00Z"
+  },
+  "novelty_review": {
+    "dossier_path": "novelty",
+    "hacktivity_search": "novelty/hacktivity-search.md",
+    "known_issue_search": "novelty/known-issues.md",
+    "rationale": "No same-root-cause candidate in the supplied searches.",
+    "reviewed_at": "2026-11-06T00:05:00Z",
+    "reviewer": "alice",
+    "same_fix_check": "passed",
+    "same_root_cause_check": "passed",
+    "status": "passed"
+  },
+  "program": "example",
+  "program_policy_version": "2026-11-06T00:00:00Z",
+  "proof": {
+    "confidence_rationale": "The captured response contains the victim marker and owner field, and the BOLA oracle passed.",
+    "counterevidence": "Own-tenant and nonexistent-invoice controls returned as expected; no mass enumeration was performed.",
+    "evidence_version": 1,
+    "poe_level": 3,
+    "quote_check": {
+      "checked": 1,
+      "checked_at": "2026-11-25T10:21:16Z",
+      "matched": 1,
+      "passed": true,
+      "skipped": 0,
+      "sources": [
+        "request-001.raw",
+        "response-001.raw"
+      ],
+      "unmatched": []
+    },
+    "quotes": [
+      {
+        "purpose": "victim marker in the cross-tenant response",
+        "source": "response-001.raw",
+        "text": "\"marker\":\"victim-invoice-8842\""
+      }
+    ],
+    "report_evidence_version": 1,
+    "verification_note": "Cross-tenant read reproduced with a controlled victim invoice.",
+    "verification_status": "verified"
+  },
+  "report": {
+    "one_root_cause": true,
+    "operator_approval_path": "operator-approval.json",
+    "placeholder_free": true,
+    "report_path": "report.md",
+    "reproduction_complete": true,
+    "reproduction_steps": [
+      "Authenticate as the attacker account.",
+      "Request the attacker's own invoice and record the 200 response.",
+      "Request the controlled victim invoice 8842 with the attacker session.",
+      "Observe the victim marker in the 200 response."
+    ],
+    "submission_ready": true
+  },
+  "scope_review": {
+    "excluded_feature_check": "passed",
+    "in_scope": true,
+    "policy_fetched_at": "2026-11-06T00:00:00Z",
+    "scope_decision_id": "scope-5b3fa9a6bdd2a7c1",
+    "scope_evidence": "scope.json",
+    "third_party_dependency": false
+  },
+  "state_history": []
+}

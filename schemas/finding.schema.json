@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bughunter.local/schemas/finding.schema.json",
+  "title": "Canonical Finding",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "finding_id",
+    "hypothesis_id",
+    "program",
+    "program_policy_version",
+    "asset",
+    "classification",
+    "lifecycle",
+    "evidence",
+    "capability",
+    "impact",
+    "scope_review",
+    "novelty_review",
+    "report"
+  ],
+  "properties": {
+    "finding_id": { "type": "string", "pattern": "^FIND-[0-9]{3,}$" },
+    "hypothesis_id": { "type": "string", "pattern": "^HYP-[0-9]{3,}$" },
+    "program": { "type": "string", "minLength": 1 },
+    "program_policy_version": { "type": "string", "minLength": 10 },
+    "asset": {
+      "type": "object",
+      "required": ["host", "url", "asset_type", "scope_match"],
+      "properties": {
+        "host": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https?://" },
+        "asset_type": { "type": "string", "enum": ["web", "api", "mobile", "graphql", "websocket", "other"] },
+        "scope_match": { "type": "boolean" },
+        "scope_evidence": { "type": "string" }
+      }
+    },
+    "classification": {
+      "type": "object",
+      "required": ["primary_type", "root_cause_id"],
+      "properties": {
+        "primary_type": { "type": "string", "minLength": 2 },
+        "cwe": { "type": "string" },
+        "root_cause_id": { "type": "string", "minLength": 8 }
+      }
+    },
+    "lifecycle": {
+      "type": "object",
+      "required": ["state", "created_at", "updated_at"],
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": [
+            "OBSERVED_ANOMALY",
+            "HYPOTHESIS",
+            "VULNERABILITY_PROOF_REQUIRED",
+            "INCONCLUSIVE",
+            "NEGATIVE",
+            "CAPABILITY_CONFIRMED",
+            "IMPACT_DEMONSTRATED",
+            "SCOPE_VERIFIED",
+            "NOVELTY_REVIEWED",
+            "CLEAN_REPLAY_PASSED",
+            "SUBMISSION_READY",
+            "SUBMITTED"
+          ]
+        },
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "state_reason": { "type": "string" },
+        "blocked_reason": { "type": "string" }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["proof_oracle", "raw_files", "clean_replay_passed"],
+      "properties": {
+        "proof_oracle": { "type": "string" },
+        "oracle_result_path": { "type": "string" },
+        "raw_files": { "type": "array", "items": { "type": "string" } },
+        "replay_script": { "type": "string" },
+        "evidence_hash": { "type": "string" },
+        "manifest_path": { "type": "string" },
+        "clean_replay_passed": { "type": "boolean" },
+        "clean_replay_path": { "type": "string" }
+      }
+    },
+    "capability": {
+      "type": "object",
+      "required": ["attacker_prerequisites", "attacker_action", "capability_proven"],
+      "properties": {
+        "attacker_prerequisites": { "type": "array", "items": { "type": "string" } },
+        "attacker_action": { "type": "string", "minLength": 5 },
+        "victim_required": { "type": "boolean" },
+        "victim_interaction": { "type": "boolean" },
+        "capability_proven": { "type": "boolean" }
+      }
+    },
+    "impact": {
+      "type": "object",
+      "required": ["floor", "ceiling", "demonstrated_category", "impact_proven"],
+      "properties": {
+        "floor": { "$ref": "#/$defs/severity" },
+        "ceiling": { "$ref": "#/$defs/severity" },
+        "demonstrated_severity": { "$ref": "#/$defs/severity" },
+        "claimed_severity": { "$ref": "#/$defs/severity" },
+        "demonstrated_category": { "type": "string", "minLength": 2 },
+        "affected_scope": { "type": "string", "minLength": 2 },
+        "impact_proven": { "type": "boolean" },
+        "extrapolation_basis": { "type": "string" },
+        "not_claimed": { "type": "array", "items": { "type": "string" } },
+        "expected_behavior": { "type": "string" },
+        "actual_behavior": { "type": "string" },
+        "coverage_measurement": { "type": "string" },
+        "remediation": { "type": "string" }
+      }
+    },
+    "proof": {
+      "type": "object",
+      "description": "Machine-checked proof strength. Required from CAPABILITY_CONFIRMED onward.",
+      "required": ["poe_level", "verification_status"],
+      "properties": {
+        "poe_level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4,
+          "description": "0=claim only, 1=observed anomaly, 2=capability confirmed, 3=impact demonstrated, 4=end-to-end chain with clean replay."
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": ["verified", "unverified", "blocked", "not_assessed", "false_positive"]
+        },
+        "verification_note": { "type": "string" },
+        "counterevidence": { "type": "string" },
+        "confidence_rationale": { "type": "string" },
+        "evidence_version": { "type": "integer", "minimum": 0 },
+        "report_evidence_version": { "type": "integer", "minimum": 0 },
+        "quotes": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "required": ["text", "source"],
+            "properties": {
+              "text": { "type": "string", "minLength": 12 },
+              "source": { "type": "string" },
+              "purpose": { "type": "string" }
+            }
+          }
+        },
+        "quote_check": {
+          "type": "object",
+          "properties": {
+            "passed": { "type": "boolean" },
+            "checked": { "type": "integer", "minimum": 0 },
+            "matched": { "type": "integer", "minimum": 0 },
+            "skipped": { "type": "integer", "minimum": 0 },
+            "unmatched": { "type": "array", "items": { "type": "string" } },
+            "sources": { "type": "array", "items": { "type": "string" } },
+            "checked_at": { "type": "string", "format": "date-time" }
+          }
+        }
+      }
+    },
+    "scope_review": {
+      "type": "object",
+      "required": ["in_scope"],
+      "properties": {
+        "in_scope": { "type": "boolean" },
+        "scope_decision_id": { "type": "string" },
+        "scope_evidence": { "type": "string" },
+        "excluded_feature_check": { "type": "string" },
+        "third_party_dependency": { "type": "boolean" },
+        "policy_fetched_at": { "type": "string" },
+        "decision_reasons": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "novelty_review": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": { "type": "string", "enum": ["unresolved", "passed", "duplicate", "failed"] },
+        "dossier_path": { "type": "string" },
+        "known_issue_search": { "type": "string" },
+        "hacktivity_search": { "type": "string" },
+        "same_root_cause_check": { "type": "string" },
+        "same_fix_check": { "type": "string" },
+        "reviewer": { "type": "string" },
+        "reviewed_at": { "type": "string" },
+        "rationale": { "type": "string" }
+      }
+    },
+    "report": {
+      "type": "object",
+      "required": ["placeholder_free", "one_root_cause", "reproduction_complete", "submission_ready"],
+      "properties": {
+        "placeholder_free": { "type": "boolean" },
+        "one_root_cause": { "type": "boolean" },
+        "reproduction_complete": { "type": "boolean" },
+        "submission_ready": { "type": "boolean" },
+        "report_path": { "type": "string" },
+        "report_hash": { "type": "string" },
+        "operator_approval_path": { "type": "string" },
+        "reproduction_steps": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "state_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "at", "actor"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "at": { "type": "string" },
+          "actor": { "type": "string" },
+          "reason": { "type": "string" },
+          "evidence": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "severity": { "type": "string", "enum": ["info", "low", "medium", "high", "critical"] }
+  }
+}

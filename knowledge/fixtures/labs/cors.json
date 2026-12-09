@@ -1,0 +1,25 @@
+{
+  "lab_id": "synthetic-cors-01",
+  "technique_key": "cors",
+  "check_type": "cors",
+  "description": "Synthetic replay proving a CORS oracle distinguishes reflected-origin plus credentials from a non-reflected control.",
+  "match_tokens": ["access-control-allow-origin", "credentials", "origin"],
+  "min_matches": 2,
+  "origin": "https://origin.invalid",
+  "positive_control": {
+    "request": "GET /api/me with Origin: https://origin.invalid",
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": "https://origin.invalid",
+      "Access-Control-Allow-Credentials": "true"
+    }
+  },
+  "negative_control": {
+    "request": "GET /api/me with Origin: https://origin.invalid",
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": "https://app.invalid"
+    }
+  },
+  "oracle_scope": "synthetic-replay"
+}

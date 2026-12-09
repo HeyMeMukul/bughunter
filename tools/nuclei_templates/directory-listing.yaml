@@ -1,0 +1,33 @@
+id: directory-listing-enabled
+
+info:
+  name: Directory listing enabled
+  author: bugbounty-framework
+  severity: low
+  description: |
+    A directory listing exposes files that are not linked from the application.
+    Review backups, sourcemaps, and configuration files before reporting.
+  tags: exposure,listing,misconfig
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/uploads/"
+      - "{{BaseURL}}/backup/"
+      - "{{BaseURL}}/backups/"
+      - "{{BaseURL}}/files/"
+      - "{{BaseURL}}/downloads/"
+      - "{{BaseURL}}/static/"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: regex
+        part: body
+        regex:
+          - "(?i)<title>\\s*Index of /"
+      - type: word
+        part: body
+        words:
+          - "Parent Directory"

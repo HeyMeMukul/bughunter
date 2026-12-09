@@ -1,0 +1,38 @@
+id: exposed-spring-actuator-env
+
+info:
+  name: Exposed Spring Boot Actuator environment
+  author: bugbounty-framework
+  severity: high
+  description: |
+    Spring Boot Actuator endpoints are exposed. /actuator/env can reveal
+    datasource credentials and secret properties; /actuator/configprops and
+    /actuator/mappings expose configuration and route data.
+  tags: exposure,spring,actuator,misconfig
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/actuator/env"
+      - "{{BaseURL}}/actuator/configprops"
+      - "{{BaseURL}}/actuator/mappings"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: word
+        part: body
+        words:
+          - "propertySources"
+          - "activeProfiles"
+          - "contexts"
+          - "mappings"
+        condition: or
+      - type: word
+        part: body
+        words:
+          - "<html"
+          - "<!DOCTYPE"
+        condition: or
+        negative: true

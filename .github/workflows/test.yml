@@ -1,0 +1,42 @@
+name: test
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Unit and fixture tests
+        run: python3 -m pytest -q
+      - name: Pipeline coverage gate
+        run: |
+          python3 -m coverage erase
+          python3 -m coverage run --rcfile=.coveragerc -m pytest -q \
+            tests/test_end_to_end_lab.py \
+            tests/test_scope_bypass.py \
+            tests/test_prompt_injection_fixtures.py \
+            tests/test_scope_guard.py \
+            tests/test_target_prompt_builder.py \
+            tests/test_oracles.py \
+            tests/test_oracle_fixtures.py
+          python3 -m coverage report
+      - name: Compile Python
+        run: python3 -m compileall -q tools
+      - name: Shell syntax
+        run: |
+          set -e
+          bash -n setup.sh
+          find tools -name '*.sh' -print0 | xargs -0 -n1 bash -n
+      - name: Schema validation
+        run: python3 tools/schema_check.py
+      - name: Knowledge gate regression
+        run: python3 tools/kb/cli.py verify --json

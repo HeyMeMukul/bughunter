@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "session_fresh",
+      "passed": true,
+      "detail": "a new authenticated session is required"
+    },
+    {
+      "check": "session_recent",
+      "passed": true,
+      "detail": "age=20, max=900"
+    },
+    {
+      "check": "scope_bound",
+      "passed": true,
+      "detail": "scope decision missing"
+    },
+    {
+      "check": "not_login_redirect",
+      "passed": true,
+      "detail": "replay landed on a login/session page"
+    },
+    {
+      "check": "not_rate_limited",
+      "passed": true,
+      "detail": "rate limit caused the result"
+    },
+    {
+      "check": "not_waf_blocked",
+      "passed": true,
+      "detail": "WAF/interstitial caused the result"
+    },
+    {
+      "check": "marker_present",
+      "passed": true,
+      "detail": "expected proof marker not reproduced"
+    },
+    {
+      "check": "status_not_auth_failure",
+      "passed": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "body_not_login",
+      "passed": true,
+      "detail": "response looks like a login page"
+    },
+    {
+      "check": "body_not_waf",
+      "passed": true,
+      "detail": "response looks like a WAF/interstitial page"
+    },
+    {
+      "check": "oracle_passed",
+      "passed": true,
+      "detail": "proof oracle did not pass on replay"
+    },
+    {
+      "check": "request_budget",
+      "passed": true,
+      "detail": "request_count=3, cap=30"
+    }
+  ],
+  "reason": "clean replay passed"
+}

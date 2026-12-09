@@ -1,0 +1,17 @@
+{
+  "in_scope": true,
+  "host": "api.example.com",
+  "url": "https://api.example.com/v1/invoices/8842",
+  "vulnerability_type": "BOLA",
+  "program": "example",
+  "policy_fetched_at": "2026-11-06T00:00:00Z",
+  "matched_rules": [
+    {
+      "scope": "in",
+      "rule": "api.example.com"
+    }
+  ],
+  "reasons": [],
+  "checked_at": "2026-11-06T13:44:35Z",
+  "decision_id": "scope-5b3fa9a6bdd2a7c1"
+}

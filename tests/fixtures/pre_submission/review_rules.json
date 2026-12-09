@@ -1,0 +1,38 @@
+{
+  "program": "example",
+  "policy_version": "2026-11-06T00:00:00Z",
+  "policy_url": "https://example.com/security",
+  "accepted_classes": [
+    "sqli",
+    "bola",
+    "idor",
+    "ssrf",
+    "auth_bypass",
+    "rce"
+  ],
+  "rejected_classes": [
+    "username_enumeration",
+    "self_xss",
+    "clickjacking",
+    "open_redirect_without_impact"
+  ],
+  "required_sections": [
+    "Summary",
+    "Reproduction steps",
+    "Demonstrated impact",
+    "Evidence"
+  ],
+  "notes": [
+    "One root cause per report.",
+    "Impact must be measured, not asserted."
+  ],
+  "scope_notes": [
+    "Only assets listed in the program scope are eligible."
+  ],
+  "risk_notes": [
+    "No denial-of-service, destructive testing, or real-user data."
+  ],
+  "chaining_conditions": [
+    "A low-impact primitive is eligible only when it chains to account takeover or mass data exposure."
+  ]
+}

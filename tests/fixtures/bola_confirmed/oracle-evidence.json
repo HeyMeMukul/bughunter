@@ -1,0 +1,22 @@
+{
+  "attacker_session_valid": true,
+  "victim": {
+    "controlled": true,
+    "owner_id": "victim-1",
+    "marker": "victim-invoice-8842"
+  },
+  "own_object": {
+    "status": 200,
+    "owner_id": "attacker-1",
+    "marker": "attacker-invoice-1001"
+  },
+  "victim_object": {
+    "status": 200,
+    "owner_id": "victim-1",
+    "body": "victim-invoice-8842 owner=victim-1"
+  },
+  "nonexistent_object": {
+    "status": 404
+  },
+  "data_minimized": true
+}

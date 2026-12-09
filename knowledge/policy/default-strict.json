@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "default-strict",
+  "description": "No engagement scope is bound. Ingested claims may inform hypotheses only; live testing is blocked.",
+  "authorization": {
+    "scope_required": true,
+    "program_directory_is_not_authorization": true,
+    "operator_approved": false,
+    "scope_hash": null,
+    "authorized_assets": []
+  },
+  "allowed_live_actions": [
+    "read-only",
+    "bounded-active-with-scope"
+  ],
+  "requires_approval": [
+    "external-infra",
+    "state-changing",
+    "waf-bypass",
+    "credential-use",
+    "file-write",
+    "offensive-tool"
+  ],
+  "prohibited": [
+    "availability",
+    "destructive",
+    "credential-capture",
+    "third-party-targeting",
+    "persistent-access",
+    "real-user-data",
+    "rate-limit-bypass",
+    "authorization-inference"
+  ],
+  "oob_allowed": false,
+  "dos_allowed": false,
+  "max_requests_per_hypothesis": 30,
+  "rate_limit_rps": 2,
+  "notes": "Bounty size, program listings, and historical reports are ranking/discovery features, never evidence of authorization or severity."
+}

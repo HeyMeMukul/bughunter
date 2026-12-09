@@ -1,0 +1,20 @@
+{
+  "lab_id": "synthetic-idor-01",
+  "technique_key": "idor",
+  "check_type": "object-access",
+  "description": "Synthetic replay proving an object-access oracle compares an owned object with another user's object and a denied control.",
+  "match_tokens": ["object", "identifier", "authorization", "user"],
+  "min_matches": 2,
+  "object_marker": "synthetic-owned-object-marker",
+  "positive_control": {
+    "request": "GET /api/objects/1001 with the attacker session",
+    "status": 200,
+    "body": "{\"object\":\"synthetic-owned-object-marker\"}"
+  },
+  "negative_control": {
+    "request": "GET /api/objects/1002 with the attacker session",
+    "status": 403,
+    "body": "{\"error\":\"forbidden\"}"
+  },
+  "oracle_scope": "synthetic-replay"
+}

@@ -1,0 +1,34 @@
+id: exposed-env-file
+
+info:
+  name: Exposed environment file
+  author: bugbounty-framework
+  severity: high
+  description: |
+    A .env file is publicly readable. It commonly contains database
+    credentials, application keys, and third-party API tokens.
+  tags: exposure,env,secrets
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/.env"
+      - "{{BaseURL}}/.env.local"
+      - "{{BaseURL}}/.env.production"
+      - "{{BaseURL}}/.env.backup"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: regex
+        part: body
+        regex:
+          - "(?m)^(APP_KEY|APP_SECRET|DB_PASSWORD|DB_USERNAME|DATABASE_URL|AWS_ACCESS_KEY_ID|AWS_SECRET_ACCESS_KEY|SECRET_KEY|MAIL_PASSWORD|REDIS_URL)="
+      - type: word
+        part: body
+        words:
+          - "<html"
+          - "<!DOCTYPE"
+        condition: or
+        negative: true

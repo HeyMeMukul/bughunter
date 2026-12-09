@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a reproducible defect in Bughunter
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Do **not** include API keys, cookies, target data or client evidence.
+        For a vulnerability in Bughunter itself, use the private security advisory link in SECURITY.md instead.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `cat VERSION` or the release tag.
+      placeholder: "4.7.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: harness
+    attributes:
+      label: Harness
+      options:
+        - opencode
+        - Claude Code
+        - Codex CLI
+        - Gemini CLI
+        - Cursor
+        - Aider / AGENTS.md
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and Python
+      placeholder: "Ubuntu 24.04, Python 3.12"
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command that failed
+      description: The exact command, with secrets removed.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error output
+      description: Redact tokens, cookies and target names.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: preflight
+    attributes:
+      label: Preflight output
+      description: `./setup.sh --preflight`, redacted.
+      render: shell
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you already tried
+      placeholder: "Docker group refresh, re-ran install.sh, ..."
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I removed credentials, cookies and target data from this report.
+          required: true
+        - label: This is a framework defect, not a vulnerability in a third-party target.
+          required: true

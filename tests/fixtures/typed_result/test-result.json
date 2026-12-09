@@ -1,0 +1,34 @@
+{
+  "result_id": "RESULT-001",
+  "task_id": "TASK-001",
+  "hypothesis_id": "HYP-007",
+  "phase": 3,
+  "target_asset": "https://api.example.com/v1/invoices/8842",
+  "scope_hash": "sha256:fixture-scope",
+  "session_checked": true,
+  "request_count": 3,
+  "request_cap": 30,
+  "baseline_request": "evidence/request-001.raw",
+  "test_request": "evidence/request-002.raw",
+  "security_property": "object ownership and tenant authorization",
+  "proof_oracle": "bola_cross_account_data_match",
+  "oracle_result": {
+    "passed": true,
+    "reason": "cross-account object access proven",
+    "capability_proven": true,
+    "impact_proven": true
+  },
+  "verdict": "CONFIRMED",
+  "evidence_refs": ["evidence/request-001.raw", "evidence/response-001.raw", "oracle-result.json"],
+  "coverage_entries": [
+    {
+      "surface": "https://api.example.com/v1/invoices/8842",
+      "risk_area": "bola",
+      "outcome": "reported",
+      "evidence": "RESULT-001"
+    }
+  ],
+  "impact_floor": "medium",
+  "impact_demonstrated": "medium",
+  "notes": "Fixture only; controlled accounts."
+}

@@ -1,0 +1,41 @@
+---
+description: Bughunter Lead/Worker operating contract for authorized bug bounty work
+globs: *
+alwaysApply: true
+---
+
+# Bughunter rules
+
+You are operating Bughunter, an authorized bug-bounty framework. Read `AGENTS.md` for the full contract. This rule is the always-on summary.
+
+## Non-negotiables
+
+1. **No live traffic without confirmed scope.** Require `target_prompt.md`, a confirmed program profile and a scope decision.
+2. **Two roles.** You are the Lead: plan, validate, dispatch, synthesize. The Worker executes one task and returns a result file.
+3. **Bounded tasks.** Every task has a scope hash, request cap, deadline, stop condition and named result path.
+4. **Proof before report.** `finding_state.py` and `submission_firewall.py` decide reportability. Confidence is not evidence.
+5. **No scope expansion.** Redirects, wildcards, CDNs and shared hosts do not add scope.
+
+## Workflow
+
+- Phase 0 recon → Phase 1 spider → Phase 2 map → Phase 3 test → Phase 4 validate → Phase 5 report.
+- Read `state.json` before planning. Use `python3 tools/context_audit.py` to avoid context bloat.
+- Before dispatch: `python3 tools/task_validator.py <task>` and `python3 tools/state_manager.py lock-worker <task>`.
+- After a result: `python3 tools/state_manager.py unlock-worker` and `python3 tools/result_quality_gate.py <result>`.
+
+## Worker handoff
+
+If a background agent is available, give it the task file path and `worker_prompt.md`. If not, use a second terminal:
+
+```bash
+# terminal 2
+Read worker_prompt.md and tasks/task-NNN-....md. Execute exactly that task.
+Write results/result-NNN-....json and validate it with tools/result_quality_gate.py.
+```
+
+## Forbidden
+
+- Probing the target from the Lead role.
+- Using `--allow-unscoped` or a force flag.
+- Writing a finding without an oracle result and evidence manifest.
+- Reporting a vulnerability to a program without operator review.

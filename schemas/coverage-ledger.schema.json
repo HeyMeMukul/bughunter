@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bughunter.local/schemas/coverage-ledger.schema.json",
+  "title": "Risk-Class Coverage Ledger",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "program": { "type": "string" },
+    "assets": { "type": "array", "items": { "type": "object" } },
+    "risk_classes": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "default": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "mandatory_risk_classes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "entries": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": { "$ref": "#/$defs/coverageEntry" }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind", "risk_area"],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": ["unrecorded_risk_class", "needs_follow_up", "missing_evidence", "missing_reason"]
+          },
+          "asset_id": { "type": "string" },
+          "surface": { "type": "string" },
+          "risk_area": { "type": "string" }
+        }
+      }
+    },
+    "unexamined": { "type": "array", "items": { "type": "string" } },
+    "completeness": {
+      "type": "object",
+      "required": ["complete", "state", "caveat"],
+      "properties": {
+        "complete": { "type": "boolean" },
+        "state": {
+          "type": "string",
+          "enum": ["complete", "in_progress", "paused", "timeout", "budget", "aborted"]
+        },
+        "caveat": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "coverageEntry": {
+      "type": "object",
+      "required": ["surface", "risk_area", "outcome"],
+      "properties": {
+        "asset_id": { "type": "string", "maxLength": 64 },
+        "surface": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "risk_area": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "outcome": {
+          "type": "string",
+          "enum": ["reported", "no_issue_found", "ruled_out", "not_applicable", "needs_follow_up"]
+        },
+        "evidence": { "type": "string", "maxLength": 500 },
+        "reason": { "type": "string", "maxLength": 500 },
+        "worker": { "type": "string", "maxLength": 80 },
+        "task_id": { "type": "string", "maxLength": 80 },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "history": {
+          "type": "array",
+          "maxItems": 50,
+          "items": { "type": "object" }
+        }
+      }
+    }
+  }
+}

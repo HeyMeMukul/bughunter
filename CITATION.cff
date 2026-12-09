@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Bughunter in research or a client engagement, cite this repository."
+title: Bughunter
+abstract: "Open-source AI security testing framework with Lead/Worker agents, scope gates, proof oracles, immutable evidence and a report firewall."
+type: software
+authors:
+  - family-names: Joshi
+    given-names: Mukul
+    website: "https://github.com/HeyMeMukul"
+license: MIT
+repository-code: "https://github.com/HeyMeMukul/bughunter"
+url: "https://heymemukul.github.io/bughunter-site/"
+version: 4.7.0
+date-released: 2026-12-09
+keywords:
+  - security-testing
+  - penetration-testing
+  - ai-agents
+  - bug-bounty
+  - vulnerability-research

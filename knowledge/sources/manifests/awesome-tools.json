@@ -1,0 +1,56 @@
+{
+  "commit": "41b1b9b3ea6f47398d2d073ae5c392d7c9ac0f33",
+  "file_count": 8,
+  "files": [
+    {
+      "bytes": 335,
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "8f0bb6b89fe29b606dd618fdb894c83315def62a751ca38261b4d9e406f7b230"
+    },
+    {
+      "bytes": 586,
+      "path": ".github/dependabot.yml",
+      "sha256": "c178f25033d40854e483e2f74b2a8da95315536f401667c24fe8893df61ef7a9"
+    },
+    {
+      "bytes": 975,
+      "path": ".github/workflows/security-zizmor.yml",
+      "sha256": "bf7d02b954f7aac2fbefe42d30fae12e780cd3d2ca25eb1b91293598da226068"
+    },
+    {
+      "bytes": 5111,
+      "path": ".github/workflows/stargazers.yml",
+      "sha256": "d509148e2a1185fe49a3f36f81fc6e4575f306cd52b50c320ec47d91571af2e2"
+    },
+    {
+      "bytes": 61663,
+      "path": "README.md",
+      "sha256": "01933c2f12afaf44e03ff438f3eeda8c148faaa5653723342196898818de876b"
+    },
+    {
+      "bytes": 3231,
+      "path": "code-of-conduct.md",
+      "sha256": "cc7ce8a0f63f919c9c891af69c633677c6e9d12d2a172f1618ce903e41d4212c"
+    },
+    {
+      "bytes": 862,
+      "path": "contributing.md",
+      "sha256": "e70db58f2df7fe77e7dfae5fcce0bf4165a326d554a62a66a33518a70871e45a"
+    },
+    {
+      "bytes": 15,
+      "path": "requirements.txt",
+      "sha256": "896db75a949921a427fda2430469091df1cfb92506898807c4cf2ad954472b7d"
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_or_terms_checked": true,
+  "repository": "vavkamil/awesome-bugbounty-tools",
+  "retrieved_at": "2026-11-06",
+  "schema_version": "1.0.0",
+  "source_id": "awesome-tools",
+  "terms_note": "CC0-1.0 repository license. Tool listing is not a capability or safety review.",
+  "tree_sha256": "329e15d0d98fde666be337501ab4d9fd1a4e53e9f369646072d4298486b92a31"
+}

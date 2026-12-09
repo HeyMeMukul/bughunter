@@ -1,0 +1,36 @@
+{
+  "commit": "d63f5f44b41cc2dae0872fa50e211140838e2c87",
+  "file_count": 4,
+  "files": [
+    {
+      "bytes": 345,
+      "path": ".github/workflows/link-checker.yml",
+      "sha256": "c48f787d9e800297119e684a72e2f6a1df8d0040638590c388fc7919a409660e"
+    },
+    {
+      "bytes": 26928,
+      "path": "README.md",
+      "sha256": "925ca80726937c1262f17a38e2b127ad4d31bfc606939af8977afe4e7cb3c325"
+    },
+    {
+      "bytes": 2396,
+      "path": "code-of-conduct.md",
+      "sha256": "8094e2341b49c13892dd851cd2006707ec681f732e68386615857aad9fc99fa7"
+    },
+    {
+      "bytes": 1373,
+      "path": "contributing.md",
+      "sha256": "6a878507b8bad3faaf2e93893a9a73e0ca91f3e2b5a1b8dc61267685cc2eb549"
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_or_terms_checked": true,
+  "repository": "djadmin/awesome-bug-bounty",
+  "retrieved_at": "2026-11-06",
+  "schema_version": "1.0.0",
+  "source_id": "awesome-programs",
+  "terms_note": "CC0-1.0 repository license. Program entries are discovery leads only and may be stale; never authorization.",
+  "tree_sha256": "661f6ef391664f2b17a90a49c39f4a320d96d10ce471c6593af8cf1c47439c35"
+}

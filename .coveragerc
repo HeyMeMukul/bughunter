@@ -1,0 +1,18 @@
+[run]
+branch = True
+source = tools
+relative_files = True
+
+[report]
+# Point 4 gate: only the pipeline modules exercised by the lab, scope, and
+# prompt-injection tests. Legacy tools are measured by their own tests, not here.
+include =
+    tools/scope_guard.py
+    tools/target_prompt_builder.py
+    tools/oracles/*.py
+fail_under = 70
+show_missing = True
+skip_empty = True
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:

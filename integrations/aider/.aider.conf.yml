@@ -1,0 +1,16 @@
+# Aider configuration for Bughunter
+# Copy to the repository root as .aider.conf.yml
+
+read:
+  - CONVENTIONS.md
+  - AGENTS.md
+
+auto-commits: false
+dirty-commits: false
+attribute-author: false
+
+# Keep the model explicit; change to whatever you use.
+# model: sonnet
+
+# Do not let Aider touch engagement artifacts.
+gitignore: true

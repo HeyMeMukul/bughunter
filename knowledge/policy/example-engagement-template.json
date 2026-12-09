@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "example-engagement-template",
+  "description": "Template only. Copy per engagement, fill from target_prompt.md, and obtain operator approval. Do not treat this file as authorization.",
+  "authorization": {
+    "scope_required": true,
+    "program_directory_is_not_authorization": true,
+    "operator_approved": false,
+    "scope_hash": null,
+    "authorized_assets": []
+  },
+  "allowed_live_actions": [
+    "read-only",
+    "bounded-active-with-scope"
+  ],
+  "requires_approval": [
+    "external-infra",
+    "state-changing",
+    "waf-bypass",
+    "credential-use",
+    "file-write",
+    "offensive-tool"
+  ],
+  "prohibited": [
+    "availability",
+    "destructive",
+    "credential-capture",
+    "third-party-targeting",
+    "persistent-access",
+    "real-user-data",
+    "rate-limit-bypass",
+    "authorization-inference"
+  ],
+  "oob_allowed": false,
+  "dos_allowed": false,
+  "max_requests_per_hypothesis": 30,
+  "rate_limit_rps": 2
+}

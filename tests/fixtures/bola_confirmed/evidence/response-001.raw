@@ -1,0 +1,5 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+Set-Cookie: [REDACTED_COOKIE]
+
+{"invoice_id":8842,"owner":"victim-1","marker":"victim-invoice-8842","amount":"10.00"}

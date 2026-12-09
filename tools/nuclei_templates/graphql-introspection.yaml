@@ -1,0 +1,34 @@
+id: graphql-introspection-enabled
+
+info:
+  name: GraphQL introspection enabled
+  author: bugbounty-framework
+  severity: info
+  description: |
+    The GraphQL endpoint answers an introspection query. A schema can reveal
+    hidden mutations, object relationships, and authorization assumptions.
+  tags: graphql,introspection,api
+
+http:
+  - method: POST
+    path:
+      - "{{BaseURL}}/graphql"
+      - "{{BaseURL}}/api/graphql"
+      - "{{BaseURL}}/v1/graphql"
+    headers:
+      Content-Type: application/json
+    body: '{"query":"{__schema{queryType{name}}}"}'
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: word
+        part: body
+        words:
+          - "__schema"
+      - type: word
+        part: body
+        words:
+          - "errors"
+        negative: true

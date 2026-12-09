@@ -1,0 +1,31 @@
+id: exposed-api-specification
+
+info:
+  name: Exposed OpenAPI / Swagger specification
+  author: bugbounty-framework
+  severity: info
+  description: |
+    An API specification is publicly readable. It can reveal undocumented
+    endpoints, parameters, authentication schemes, and internal hostnames.
+  tags: exposure,swagger,openapi,api
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/swagger.json"
+      - "{{BaseURL}}/openapi.json"
+      - "{{BaseURL}}/api-docs"
+      - "{{BaseURL}}/v3/api-docs"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: regex
+        part: body
+        regex:
+          - "(?i)\"(openapi|swagger)\"\\s*:"
+      - type: regex
+        part: body
+        regex:
+          - "(?i)\"paths\"\\s*:"

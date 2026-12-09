@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "result_type": "leaks",
+  "target": "https://app.example.com",
+  "program": "Acme",
+  "started_at": "2026-11-23T12:00:00Z",
+  "completed_at": "2026-11-23T12:05:00Z",
+  "scope_decision_ids": [
+    "scope-0123456789abcdef"
+  ],
+  "counts": {
+    "endpoints": 2,
+    "params": 3,
+    "secrets_masked": 1,
+    "historical_urls": 4,
+    "git_files": 0
+  },
+  "artifacts": [],
+  "leads": [
+    {
+      "kind": "endpoint",
+      "value": "/api/v1/users",
+      "source": "engagement/recon/js/endpoints.txt",
+      "confidence": "medium"
+    },
+    {
+      "kind": "parameter",
+      "value": "account_id",
+      "source": "engagement/recon/js/params_priority.txt",
+      "confidence": "high"
+    }
+  ],
+  "warnings": [
+    "No .git/HEAD at the probed paths; other paths were not tested."
+  ]
+}

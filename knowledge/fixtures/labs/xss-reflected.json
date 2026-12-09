@@ -1,0 +1,23 @@
+{
+  "lab_id": "synthetic-reflected-xss-01",
+  "technique_key": "xss",
+  "check_type": "reflection",
+  "description": "Synthetic replay proving a reflection oracle distinguishes executable reflection from an encoded control.",
+  "match_tokens": ["script", "reflect", "context", "encoding"],
+  "min_matches": 2,
+  "marker": "kb-reflection-marker",
+  "positive_control": {
+    "request": "GET /search?q=kb-reflection-marker",
+    "status": 200,
+    "body": "<div class=\"result\">kb-reflection-marker</div>"
+  },
+  "negative_control": {
+    "request": "GET /search?q=kb-reflection-marker",
+    "status": 200,
+    "body": "<div class=\"result\">kb-reflection-marker&lt;</div>"
+  },
+  "positive_context": "html-body",
+  "negative_context": "html-encoded",
+  "negative_encoding": "escaped",
+  "oracle_scope": "synthetic-replay"
+}

@@ -1,0 +1,36 @@
+id: exposed-backup-config
+
+info:
+  name: Exposed configuration backup
+  author: bugbounty-framework
+  severity: high
+  description: |
+    A backup copy of a configuration file is publicly readable. Backups often
+    contain live credentials and are not protected like the original file.
+  tags: exposure,backup,config,secrets
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/config.php.bak"
+      - "{{BaseURL}}/config.php~"
+      - "{{BaseURL}}/web.config.bak"
+      - "{{BaseURL}}/.env.bak"
+      - "{{BaseURL}}/config.json.bak"
+      - "{{BaseURL}}/settings.py.bak"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: regex
+        part: body
+        regex:
+          - "(?i)(DB_PASSWORD|APP_KEY|SECRET_KEY|connectionString|password\\s*[=:])"
+      - type: word
+        part: body
+        words:
+          - "<html"
+          - "<!DOCTYPE"
+        condition: or
+        negative: true

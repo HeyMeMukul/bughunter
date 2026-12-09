@@ -1,0 +1,1391 @@
+{
+  "repos": {
+    "trufflesecurity/trufflehog": {
+      "full_name": "trufflesecurity/trufflehog",
+      "description": "Find, verify, and analyze leaked credentials",
+      "html_url": "https://github.com/trufflesecurity/trufflehog",
+      "stargazers_count": 29591,
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-11-23T11:27:24Z",
+      "updated_at": "2026-11-23T15:25:50Z",
+      "default_branch": "main",
+      "topics": [
+        "credentials",
+        "devsecops",
+        "dynamic-analysis",
+        "precommit",
+        "scanning",
+        "secret",
+        "secret-management",
+        "secrets",
+        "security",
+        "security-tools",
+        "trufflehog",
+        "verification"
+      ]
+    },
+    "tillson/git-hound": {
+      "full_name": "tillson/git-hound",
+      "description": "Fast GitHub recon tool. Scans for leaked secrets across all of GitHub, not just known repos and orgs. Support for GitHub dorks.",
+      "html_url": "https://github.com/tillson/git-hound",
+      "stargazers_count": 1475,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-02-10T00:32:15Z",
+      "updated_at": "2026-11-19T21:28:06Z",
+      "default_branch": "main",
+      "topics": [
+        "bugbounty",
+        "credentials",
+        "devsecops",
+        "leaks",
+        "osint",
+        "recon",
+        "scanning",
+        "secret",
+        "secret-management",
+        "secrets",
+        "security",
+        "security-tools"
+      ]
+    },
+    "streaak/keyhacks": {
+      "full_name": "streaak/keyhacks",
+      "description": "Keyhacks is a repository which shows quick ways in which API keys leaked by a bug bounty program can be checked to see if they're valid.",
+      "html_url": "https://github.com/streaak/keyhacks",
+      "stargazers_count": 6390,
+      "language": null,
+      "license": null,
+      "archived": false,
+      "pushed_at": "2026-08-07T07:14:53Z",
+      "updated_at": "2026-11-23T01:32:56Z",
+      "default_branch": "master",
+      "topics": []
+    },
+    "ImAyrix/fallparams": {
+      "full_name": "ImAyrix/fallparams",
+      "description": "Find All Parameters - Tool to crawl pages, find potential parameters and generate a custom target parameter wordlist ",
+      "html_url": "https://github.com/ImAyrix/fallparams",
+      "stargazers_count": 444,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2024-08-25T06:10:09Z",
+      "updated_at": "2026-11-19T23:09:46Z",
+      "default_branch": "master",
+      "topics": [
+        "bug-bounty-hunters",
+        "bugbounty",
+        "penetration-testing",
+        "pentest",
+        "ssrf",
+        "web-application-security",
+        "web-security",
+        "wordlist",
+        "wordlist-generator",
+        "xss"
+      ]
+    },
+    "BishopFox/jsluice": {
+      "full_name": "BishopFox/jsluice",
+      "description": "Extract URLs, paths, secrets, and other interesting bits from JavaScript",
+      "html_url": "https://github.com/BishopFox/jsluice",
+      "stargazers_count": 1978,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2024-05-22T02:26:53Z",
+      "updated_at": "2026-11-23T09:26:54Z",
+      "default_branch": "main",
+      "topics": [
+        "javascript",
+        "security"
+      ]
+    },
+    "GerbenJavado/LinkFinder": {
+      "full_name": "GerbenJavado/LinkFinder",
+      "description": "A python script that finds endpoints in JavaScript files",
+      "html_url": "https://github.com/GerbenJavado/LinkFinder",
+      "stargazers_count": 4479,
+      "language": "Python",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2024-04-13T09:53:27Z",
+      "updated_at": "2026-11-23T09:26:56Z",
+      "default_branch": "master",
+      "topics": [
+        "endpoints",
+        "infosec"
+      ]
+    },
+    "internetwache/GitTools": {
+      "full_name": "internetwache/GitTools",
+      "description": "A repository with 3 tools for pwn'ing websites with .git repositories available",
+      "html_url": "https://github.com/internetwache/GitTools",
+      "stargazers_count": 4191,
+      "language": "Shell",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-09-29T22:16:21Z",
+      "updated_at": "2026-11-22T11:44:45Z",
+      "default_branch": "master",
+      "topics": []
+    },
+    "arthaud/git-dumper": {
+      "full_name": "arthaud/git-dumper",
+      "description": "A tool to dump a git repository from a website",
+      "html_url": "https://github.com/arthaud/git-dumper",
+      "stargazers_count": 2708,
+      "language": "Python",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-09-06T10:08:51Z",
+      "updated_at": "2026-11-19T20:24:26Z",
+      "default_branch": "master",
+      "topics": [
+        "git",
+        "security",
+        "web"
+      ]
+    },
+    "R-s0n/ars0n-framework-v2": {
+      "full_name": "R-s0n/ars0n-framework-v2",
+      "description": "AI Native Bug Bounty Hunting Framework Designed to Help Beginners Compete w/ the Pros",
+      "html_url": "https://github.com/R-s0n/ars0n-framework-v2",
+      "stargazers_count": 887,
+      "language": "Go",
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-11-23T06:40:37Z",
+      "updated_at": "2026-11-23T14:51:27Z",
+      "default_branch": "main",
+      "topics": []
+    },
+    "six2dez/reconftw": {
+      "full_name": "six2dez/reconftw",
+      "description": "reconFTW is a tool designed to perform automated recon on a target domain by running the best set of tools to perform scanning and finding out vulnerabilities",
+      "html_url": "https://github.com/six2dez/reconftw",
+      "stargazers_count": 8407,
+      "language": "Shell",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-02T11:45:32Z",
+      "updated_at": "2026-11-23T14:51:33Z",
+      "default_branch": "main",
+      "topics": [
+        "bug-bounty",
+        "bugbounty",
+        "bugbounty-tool",
+        "dns",
+        "hacking",
+        "nuclei",
+        "osint",
+        "penetration-testing",
+        "pentest",
+        "pentest-tool",
+        "pentesting",
+        "recon",
+        "reconnaissance",
+        "scanner",
+        "security",
+        "security-tools",
+        "subdomain",
+        "subdomain-enumeration",
+        "vulnerabilities"
+      ]
+    },
+    "blacklanternsecurity/bbot": {
+      "full_name": "blacklanternsecurity/bbot",
+      "description": "The recursive internet scanner for hackers. \ud83e\udde1",
+      "html_url": "https://github.com/blacklanternsecurity/bbot",
+      "stargazers_count": 11184,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-11-23T01:46:07Z",
+      "updated_at": "2026-11-23T12:03:28Z",
+      "default_branch": "stable",
+      "topics": [
+        "asm",
+        "attack-surface-management",
+        "automation",
+        "bugbounty",
+        "cli",
+        "easm",
+        "hacking",
+        "neo4j",
+        "osint",
+        "osint-framework",
+        "pentesting",
+        "python",
+        "recon",
+        "recursion",
+        "scanner",
+        "subdomain-enumeration",
+        "subdomain-scanner",
+        "subdomains",
+        "threat-intelligence",
+        "threatintel"
+      ]
+    },
+    "j3ssie/osmedeus": {
+      "full_name": "j3ssie/osmedeus",
+      "description": "A Modern Orchestration Engine for Security",
+      "html_url": "https://github.com/j3ssie/osmedeus",
+      "stargazers_count": 6668,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-23T14:52:03Z",
+      "updated_at": "2026-11-23T13:12:24Z",
+      "default_branch": "main",
+      "topics": [
+        "agentic-ai",
+        "attack-surface-management",
+        "bugbounty",
+        "go",
+        "hacking",
+        "hacking-tool",
+        "hacktoberfest",
+        "llm",
+        "osint",
+        "penetration-testing",
+        "pentesting",
+        "reconnaissance",
+        "security",
+        "security-tools",
+        "workflow-engine",
+        "workflows"
+      ]
+    },
+    "yogeshojha/rengine": {
+      "full_name": "yogeshojha/rengine",
+      "description": "reNgine is an automated reconnaissance framework for web applications with a focus on highly configurable streamlined recon process via Engines, recon data correlation and organization, continuous monitoring, backed by a database, and simple yet intuitive User Interface. reNgine makes it easy for penetration testers to gather reconnaissance with minimal configuration and with the help of reNgine's correlation, it just makes recon effortless.",
+      "html_url": "https://github.com/yogeshojha/rengine",
+      "stargazers_count": 8959,
+      "language": "HTML",
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-11-20T23:48:56Z",
+      "updated_at": "2026-11-23T09:26:12Z",
+      "default_branch": "master",
+      "topics": [
+        "bug-bounty",
+        "bugbounty",
+        "hacking",
+        "information-gathering",
+        "infosec",
+        "osint",
+        "penetration-testing",
+        "pentesting",
+        "recon",
+        "recon-engine",
+        "reconnaissance",
+        "rengine",
+        "scanner",
+        "scanner-web",
+        "scanning",
+        "security-tools"
+      ]
+    },
+    "projectdiscovery/nuclei": {
+      "full_name": "projectdiscovery/nuclei",
+      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+      "html_url": "https://github.com/projectdiscovery/nuclei",
+      "stargazers_count": 33225,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-23T16:26:38Z",
+      "updated_at": "2026-11-23T15:35:41Z",
+      "default_branch": "dev",
+      "topics": [
+        "attack-surface",
+        "cve-scanner",
+        "dast",
+        "hacktoberfest",
+        "nuclei-engine",
+        "security",
+        "security-scanner",
+        "subdomain-takeover",
+        "vulnerability-assessment",
+        "vulnerability-detection",
+        "vulnerability-scanner"
+      ]
+    },
+    "projectdiscovery/nuclei-templates": {
+      "full_name": "projectdiscovery/nuclei-templates",
+      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+      "html_url": "https://github.com/projectdiscovery/nuclei-templates",
+      "stargazers_count": 13394,
+      "language": "JavaScript",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-23T15:44:07Z",
+      "updated_at": "2026-11-23T16:42:17Z",
+      "default_branch": "main",
+      "topics": [
+        "bugbounty",
+        "exploit-development",
+        "exploits",
+        "fingerprint",
+        "hacktoberfest",
+        "nuclei",
+        "nuclei-checks",
+        "nuclei-templates",
+        "security",
+        "vulnerability-detection"
+      ]
+    },
+    "projectdiscovery/subfinder": {
+      "full_name": "projectdiscovery/subfinder",
+      "description": "Fast passive subdomain enumeration tool.",
+      "html_url": "https://github.com/projectdiscovery/subfinder",
+      "stargazers_count": 14851,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-23T16:27:54Z",
+      "updated_at": "2026-11-23T14:51:35Z",
+      "default_branch": "dev",
+      "topics": [
+        "bugbounty",
+        "hacking",
+        "hacktoberfest",
+        "osint",
+        "reconnaissance",
+        "subdomain-enumeration",
+        "subdomains"
+      ]
+    },
+    "projectdiscovery/httpx": {
+      "full_name": "projectdiscovery/httpx",
+      "description": "httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library.",
+      "html_url": "https://github.com/projectdiscovery/httpx",
+      "stargazers_count": 10646,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-23T16:22:07Z",
+      "updated_at": "2026-11-23T15:13:45Z",
+      "default_branch": "dev",
+      "topics": [
+        "bugbounty",
+        "cli",
+        "cybersecurity",
+        "hacktoberfest",
+        "http",
+        "lib",
+        "osint",
+        "pentest-tool",
+        "pipeline",
+        "ssl-certificate"
+      ]
+    },
+    "projectdiscovery/katana": {
+      "full_name": "projectdiscovery/katana",
+      "description": "A next-generation crawling and spidering framework.",
+      "html_url": "https://github.com/projectdiscovery/katana",
+      "stargazers_count": 17889,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-23T12:27:56Z",
+      "updated_at": "2026-11-23T14:52:03Z",
+      "default_branch": "dev",
+      "topics": [
+        "cli",
+        "crawler",
+        "gocrawler",
+        "hacktoberfest",
+        "headless",
+        "spider-framework",
+        "web-spider"
+      ]
+    },
+    "lc/gau": {
+      "full_name": "lc/gau",
+      "description": "Fetch known URLs from AlienVault's Open Threat Exchange, the Wayback Machine, and Common Crawl.",
+      "html_url": "https://github.com/lc/gau",
+      "stargazers_count": 5181,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-10-12T18:36:10Z",
+      "updated_at": "2026-11-23T10:43:02Z",
+      "default_branch": "master",
+      "topics": [
+        "alienvault",
+        "gau",
+        "hacktoberfest",
+        "security",
+        "wayback-machine"
+      ]
+    },
+    "ffuf/ffuf": {
+      "full_name": "ffuf/ffuf",
+      "description": "Fast web fuzzer written in Go",
+      "html_url": "https://github.com/ffuf/ffuf",
+      "stargazers_count": 17106,
+      "language": "Go",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-09-26T08:58:08Z",
+      "updated_at": "2026-11-23T14:13:00Z",
+      "default_branch": "master",
+      "topics": [
+        "fuzzer",
+        "infosec",
+        "pentesting",
+        "web"
+      ]
+    },
+    "hahwul/dalfox": {
+      "full_name": "hahwul/dalfox",
+      "description": "\ud83c\udf19\ud83e\udd8a Dalfox is a powerful open-source XSS scanner and utility focused on automation.",
+      "html_url": "https://github.com/hahwul/dalfox",
+      "stargazers_count": 5395,
+      "language": "Rust",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-23T16:41:05Z",
+      "updated_at": "2026-11-23T14:11:56Z",
+      "default_branch": "main",
+      "topics": [
+        "bugbounty",
+        "bugbounty-tool",
+        "devsecops",
+        "hacktoberfest",
+        "rust",
+        "security",
+        "xss",
+        "xss-scanner"
+      ]
+    },
+    "reddelexc/hackerone-reports": {
+      "full_name": "reddelexc/hackerone-reports",
+      "description": "Top disclosed reports from HackerOne",
+      "html_url": "https://github.com/reddelexc/hackerone-reports",
+      "stargazers_count": 6764,
+      "language": "Python",
+      "license": null,
+      "archived": false,
+      "pushed_at": "2026-11-07T14:41:21Z",
+      "updated_at": "2026-11-23T14:51:30Z",
+      "default_branch": "master",
+      "topics": [
+        "bugbounty",
+        "csrf",
+        "hackerone",
+        "idor",
+        "rce",
+        "reports",
+        "security",
+        "sql-injection",
+        "ssrf",
+        "writeups",
+        "xss",
+        "xxe"
+      ]
+    },
+    "swisskyrepo/PayloadsAllTheThings": {
+      "full_name": "swisskyrepo/PayloadsAllTheThings",
+      "description": "A list of useful payloads and bypass for Web Application Security and Pentest/CTF",
+      "html_url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+      "stargazers_count": 82880,
+      "language": "Python",
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-10-30T15:58:03Z",
+      "updated_at": "2026-11-23T15:17:49Z",
+      "default_branch": "master",
+      "topics": [
+        "bounty",
+        "bugbounty",
+        "bypass",
+        "cheatsheet",
+        "enumeration",
+        "hacking",
+        "hacktoberfest",
+        "methodology",
+        "payload",
+        "payloads",
+        "penetration-testing",
+        "pentest",
+        "privilege-escalation",
+        "redteam",
+        "security",
+        "vulnerability",
+        "web-application"
+      ]
+    },
+    "The-XSS-Rat/SecurityTesting": {
+      "full_name": "The-XSS-Rat/SecurityTesting",
+      "description": null,
+      "html_url": "https://github.com/The-XSS-Rat/SecurityTesting",
+      "stargazers_count": 1757,
+      "language": "Python",
+      "license": null,
+      "archived": false,
+      "pushed_at": "2026-03-07T08:14:23Z",
+      "updated_at": "2026-11-22T17:25:45Z",
+      "default_branch": "master",
+      "topics": []
+    },
+    "KathanP19/HowToHunt": {
+      "full_name": "KathanP19/HowToHunt",
+      "description": "Collection of methodology and test case for various web vulnerabilities.",
+      "html_url": "https://github.com/KathanP19/HowToHunt",
+      "stargazers_count": 7396,
+      "language": null,
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-10-22T01:21:08Z",
+      "updated_at": "2026-11-23T15:30:04Z",
+      "default_branch": "master",
+      "topics": [
+        "bugbounty",
+        "bugbountytips",
+        "bughunting-methodology",
+        "tutorials",
+        "vulnerability"
+      ]
+    },
+    "daffainfo/AllAboutBugBounty": {
+      "full_name": "daffainfo/AllAboutBugBounty",
+      "description": "All about bug bounty (bypasses, payloads, and etc)",
+      "html_url": "https://github.com/daffainfo/AllAboutBugBounty",
+      "stargazers_count": 6978,
+      "language": null,
+      "license": null,
+      "archived": false,
+      "pushed_at": "2023-09-08T12:00:58Z",
+      "updated_at": "2026-11-23T09:24:28Z",
+      "default_branch": "master",
+      "topics": [
+        "bug",
+        "bugbounty",
+        "bugbountytips",
+        "bypass",
+        "hacking",
+        "infosec",
+        "payload",
+        "payloads",
+        "penetration-testing",
+        "pentest",
+        "reconnaissance",
+        "security",
+        "vulnerability"
+      ]
+    }
+  },
+  "topics": {
+    "bugbounty": [
+      {
+        "full_name": "swisskyrepo/PayloadsAllTheThings",
+        "description": "A list of useful payloads and bypass for Web Application Security and Pentest/CTF",
+        "stars": 82880,
+        "language": "Python",
+        "pushed_at": "2026-10-30T15:58:03Z",
+        "archived": false
+      },
+      {
+        "full_name": "elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "stars": 19227,
+        "language": "Python",
+        "pushed_at": "2026-11-23T15:45:22Z",
+        "archived": false
+      },
+      {
+        "full_name": "maurosoria/dirsearch",
+        "description": "Web path scanner",
+        "stars": 15115,
+        "language": "Python",
+        "pushed_at": "2026-11-05T09:46:11Z",
+        "archived": false
+      },
+      {
+        "full_name": "projectdiscovery/subfinder",
+        "description": "Fast passive subdomain enumeration tool.",
+        "stars": 14851,
+        "language": "Go",
+        "pushed_at": "2026-11-23T16:27:54Z",
+        "archived": false
+      },
+      {
+        "full_name": "projectdiscovery/nuclei-templates",
+        "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+        "stars": 13394,
+        "language": "JavaScript",
+        "pushed_at": "2026-11-23T15:44:07Z",
+        "archived": false
+      },
+      {
+        "full_name": "dstotijn/hetty",
+        "description": "An HTTP toolkit for security research.",
+        "stars": 12554,
+        "language": "Go",
+        "pushed_at": "2026-07-21T20:10:42Z",
+        "archived": false
+      },
+      {
+        "full_name": "nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters",
+        "description": "A list of resources for those interested in getting started in bug bounties",
+        "stars": 12361,
+        "language": null,
+        "pushed_at": "2024-07-23T17:01:39Z",
+        "archived": false
+      },
+      {
+        "full_name": "edoardottt/awesome-hacker-search-engines",
+        "description": "A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more",
+        "stars": 11550,
+        "language": "Shell",
+        "pushed_at": "2026-11-13T14:15:33Z",
+        "archived": false
+      },
+      {
+        "full_name": "blacklanternsecurity/bbot",
+        "description": "The recursive internet scanner for hackers. \ud83e\udde1",
+        "stars": 11184,
+        "language": "Python",
+        "pushed_at": "2026-11-23T01:46:07Z",
+        "archived": false
+      },
+      {
+        "full_name": "projectdiscovery/httpx",
+        "description": "httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library.",
+        "stars": 10646,
+        "language": "Go",
+        "pushed_at": "2026-11-23T16:22:07Z",
+        "archived": false
+      },
+      {
+        "full_name": "OWASP/wstg",
+        "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
+        "stars": 10404,
+        "language": "CSS",
+        "pushed_at": "2026-11-23T13:53:42Z",
+        "archived": false
+      },
+      {
+        "full_name": "shmilylty/OneForAll",
+        "description": "OneForAll\u662f\u4e00\u6b3e\u529f\u80fd\u5f3a\u5927\u7684\u5b50\u57df\u6536\u96c6\u5de5\u5177",
+        "stars": 10159,
+        "language": "Python",
+        "pushed_at": "2026-11-02T02:50:04Z",
+        "archived": false
+      },
+      {
+        "full_name": "yogeshojha/rengine",
+        "description": "reNgine is an automated reconnaissance framework for web applications with a focus on highly configurable streamlined recon process via Engines, recon data correlation and organization, continuous monitoring, backed by a database, and simple yet intuitive User Interface. reNgine makes it easy for penetration testers to gather reconnaissance with minimal configuration and with the help of reNgine's correlation, it just makes recon effortless.",
+        "stars": 8959,
+        "language": "HTML",
+        "pushed_at": "2026-11-20T23:48:56Z",
+        "archived": false
+      },
+      {
+        "full_name": "six2dez/reconftw",
+        "description": "reconFTW is a tool designed to perform automated recon on a target domain by running the best set of tools to perform scanning and finding out vulnerabilities",
+        "stars": 8407,
+        "language": "Shell",
+        "pushed_at": "2026-11-02T11:45:32Z",
+        "archived": false
+      },
+      {
+        "full_name": "KathanP19/HowToHunt",
+        "description": "Collection of methodology and test case for various web vulnerabilities.",
+        "stars": 7396,
+        "language": null,
+        "pushed_at": "2026-10-22T01:21:08Z",
+        "archived": false
+      },
+      {
+        "full_name": "daffainfo/AllAboutBugBounty",
+        "description": "All about bug bounty (bypasses, payloads, and etc)",
+        "stars": 6978,
+        "language": null,
+        "pushed_at": "2023-09-08T12:00:58Z",
+        "archived": false
+      },
+      {
+        "full_name": "ihebski/DefaultCreds-cheat-sheet",
+        "description": "One place for all the default credentials to assist the Blue/Red teamers identifying devices with default password \ud83d\udee1\ufe0f",
+        "stars": 6831,
+        "language": "Python",
+        "pushed_at": "2026-09-27T22:05:58Z",
+        "archived": false
+      },
+      {
+        "full_name": "reddelexc/hackerone-reports",
+        "description": "Top disclosed reports from HackerOne",
+        "stars": 6764,
+        "language": "Python",
+        "pushed_at": "2026-11-07T14:41:21Z",
+        "archived": false
+      },
+      {
+        "full_name": "j3ssie/osmedeus",
+        "description": "A Modern Orchestration Engine for Security",
+        "stars": 6668,
+        "language": "Go",
+        "pushed_at": "2026-11-23T14:52:03Z",
+        "archived": false
+      },
+      {
+        "full_name": "EdOverflow/bugbounty-cheatsheet",
+        "description": "A list of interesting payloads, tips and tricks for bug bounty hunters.",
+        "stars": 6600,
+        "language": null,
+        "pushed_at": "2023-09-14T05:50:48Z",
+        "archived": false
+      },
+      {
+        "full_name": "vavkamil/awesome-bugbounty-tools",
+        "description": "A curated list of various bug bounty tools",
+        "stars": 6498,
+        "language": null,
+        "pushed_at": "2026-11-23T08:09:06Z",
+        "archived": false
+      },
+      {
+        "full_name": "dwisiswant0/apkleaks",
+        "description": "Scanning APK file for URIs, endpoints & secrets.",
+        "stars": 6399,
+        "language": "Python",
+        "pushed_at": "2025-08-20T21:55:15Z",
+        "archived": false
+      },
+      {
+        "full_name": "GhostTroops/scan4all",
+        "description": "Official repository  vuls Scan: 15000+PoCs; 23 kinds of application password crack; 7000+Web fingerprints; 146 protocols and 90000+ rules Port scanning; Fuzz, HW, awesome BugBounty( \u0361\u00b0 \u035c\u0296 \u0361\u00b0)...",
+        "stars": 6209,
+        "language": "Go",
+        "pushed_at": "2026-11-21T04:09:32Z",
+        "archived": false
+      },
+      {
+        "full_name": "devanshbatham/Awesome-Bugbounty-Writeups",
+        "description": "A curated list of bugbounty writeups (Bug type wise) , inspired from https://github.com/ngalongc/bug-bounty-reference",
+        "stars": 6200,
+        "language": "Python",
+        "pushed_at": "2023-08-06T16:41:11Z",
+        "archived": false
+      },
+      {
+        "full_name": "commixproject/commix",
+        "description": "Automated \u0391ll-in-One OS command injection exploitation tool.",
+        "stars": 5915,
+        "language": "Python",
+        "pushed_at": "2026-11-23T05:49:15Z",
+        "archived": false
+      },
+      {
+        "full_name": "EdOverflow/can-i-take-over-xyz",
+        "description": "\"Can I take over XYZ?\" \u2014 a list of services and how to claim (sub)domains with dangling DNS records.",
+        "stars": 5849,
+        "language": "Python",
+        "pushed_at": "2025-02-08T01:51:50Z",
+        "archived": false
+      },
+      {
+        "full_name": "hahwul/dalfox",
+        "description": "\ud83c\udf19\ud83e\udd8a Dalfox is a powerful open-source XSS scanner and utility focused on automation.",
+        "stars": 5395,
+        "language": "Rust",
+        "pushed_at": "2026-11-23T16:41:05Z",
+        "archived": false
+      },
+      {
+        "full_name": "hakluke/hakrawler",
+        "description": "Simple, fast web crawler designed for easy, quick discovery of endpoints and assets within a web application",
+        "stars": 5174,
+        "language": "Go",
+        "pushed_at": "2026-08-05T04:05:39Z",
+        "archived": false
+      },
+      {
+        "full_name": "hahwul/WebHackersWeapons",
+        "description": "\u2694\ufe0f Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting",
+        "stars": 5172,
+        "language": "Ruby",
+        "pushed_at": "2026-09-07T12:15:33Z",
+        "archived": false
+      },
+      {
+        "full_name": "projectdiscovery/interactsh",
+        "description": "An OOB interaction gathering server and client library",
+        "stars": 4657,
+        "language": "Go",
+        "pushed_at": "2026-11-21T17:49:26Z",
+        "archived": false
+      },
+      {
+        "full_name": "jonaslejon/malicious-pdf",
+        "description": "\ud83d\udc80 Generate malicious PDF test files for testing phone-home callbacks, SSRF, XSS, NTLM credential theft, and data exfiltration in PDF viewers, converters, and web applications. Can be used with Burp Collaborator or Interact.sh",
+        "stars": 4539,
+        "language": "Python",
+        "pushed_at": "2026-10-17T19:24:04Z",
+        "archived": false
+      },
+      {
+        "full_name": "guelfoweb/knockpy",
+        "description": "Knock Subdomain Scan",
+        "stars": 4210,
+        "language": "Python",
+        "pushed_at": "2026-02-19T11:17:32Z",
+        "archived": false
+      },
+      {
+        "full_name": "1N3/IntruderPayloads",
+        "description": "A collection of Burpsuite Intruder payloads, BurpBounty payloads, fuzz lists, malicious file uploads and web pentesting methodologies and checklists.",
+        "stars": 4000,
+        "language": "BlitzBasic",
+        "pushed_at": "2021-09-27T01:47:05Z",
+        "archived": false
+      },
+      {
+        "full_name": "antonio-morales/Fuzzing101",
+        "description": "An step by step fuzzing tutorial. A GitHub Security Lab initiative ",
+        "stars": 3937,
+        "language": null,
+        "pushed_at": "2026-06-16T09:38:26Z",
+        "archived": false
+      },
+      {
+        "full_name": "edoardottt/cariddi",
+        "description": "Take a list of domains, crawl urls and scan for endpoints, secrets, api keys, file extensions, tokens and more",
+        "stars": 3847,
+        "language": "Go",
+        "pushed_at": "2026-11-19T14:32:42Z",
+        "archived": false
+      },
+      {
+        "full_name": "Findomain/Findomain",
+        "description": "The fastest and complete solution for domain recognition. Supports screenshoting, port scan, HTTP check, data import from other tools, subdomain monitoring, alerts via Discord, Slack and Telegram, multiple API Keys for sources and much more.",
+        "stars": 3835,
+        "language": "Rust",
+        "pushed_at": "2026-11-20T23:12:51Z",
+        "archived": false
+      },
+      {
+        "full_name": "Az0x7/vulnerability-Checklist",
+        "description": "This repository contain a lot of web and api vulnerability checklist , a lot of vulnerability ideas and tips from twitter",
+        "stars": 3666,
+        "language": null,
+        "pushed_at": "2024-02-10T18:51:57Z",
+        "archived": false
+      },
+      {
+        "full_name": "vaib25vicky/awesome-mobile-security",
+        "description": "An effort to build a single place for all useful android and iOS security related stuff. All references and tools belong to their respective owners. I'm just maintaining it.",
+        "stars": 3583,
+        "language": null,
+        "pushed_at": "2024-03-01T10:39:44Z",
+        "archived": false
+      },
+      {
+        "full_name": "opsdisk/pagodo",
+        "description": "pagodo (Passive Google Dork) - Automate Google Hacking Database scraping and searching",
+        "stars": 3416,
+        "language": "Python",
+        "pushed_at": "2026-11-01T19:12:42Z",
+        "archived": true
+      },
+      {
+        "full_name": "codingo/NoSQLMap",
+        "description": "Automated NoSQL database enumeration and web application exploitation tool.",
+        "stars": 3375,
+        "language": "Python",
+        "pushed_at": "2026-10-13T03:01:43Z",
+        "archived": false
+      },
+      {
+        "full_name": "gwen001/pentest-tools",
+        "description": "A collection of custom security tools for quick needs.",
+        "stars": 3355,
+        "language": "Python",
+        "pushed_at": "2026-10-18T11:24:13Z",
+        "archived": false
+      },
+      {
+        "full_name": "six2dez/OneListForAll",
+        "description": "Rockyou for web fuzzing",
+        "stars": 3298,
+        "language": "Go",
+        "pushed_at": "2026-09-22T07:03:37Z",
+        "archived": false
+      },
+      {
+        "full_name": "dwisiswant0/awesome-oneliner-bugbounty",
+        "description": "A collection of awesome one-liner scripts especially for bug bounty tips.",
+        "stars": 3217,
+        "language": null,
+        "pushed_at": "2024-07-29T09:56:09Z",
+        "archived": false
+      },
+      {
+        "full_name": "devanshbatham/ParamSpider",
+        "description": " Mining URLs from dark corners of Web Archives for bug hunting/fuzzing/further probing ",
+        "stars": 3214,
+        "language": "Python",
+        "pushed_at": "2026-03-07T16:16:48Z",
+        "archived": false
+      },
+      {
+        "full_name": "sa7mon/S3Scanner",
+        "description": "Scan for misconfigured S3 buckets across S3-compatible APIs!",
+        "stars": 3183,
+        "language": "Go",
+        "pushed_at": "2026-08-03T13:45:56Z",
+        "archived": false
+      },
+      {
+        "full_name": "projectdiscovery/uncover",
+        "description": "Quickly discover exposed hosts on the internet using multiple search engines.",
+        "stars": 3121,
+        "language": "Go",
+        "pushed_at": "2026-11-21T17:53:41Z",
+        "archived": false
+      },
+      {
+        "full_name": "jaeles-project/gospider",
+        "description": "Gospider - Fast web spider written in Go",
+        "stars": 3021,
+        "language": "Go",
+        "pushed_at": "2024-04-21T08:12:13Z",
+        "archived": false
+      },
+      {
+        "full_name": "Voorivex/pentest-guide",
+        "description": "Penetration tests guide based on OWASP including test cases, resources and examples.",
+        "stars": 2854,
+        "language": null,
+        "pushed_at": "2022-03-23T14:40:01Z",
+        "archived": false
+      },
+      {
+        "full_name": "gh0stkey/Web-Fuzzing-Box",
+        "description": "Web Fuzzing Box - Web \u6a21\u7cca\u6d4b\u8bd5\u5b57\u5178\u4e0e\u4e00\u4e9bPayloads",
+        "stars": 2809,
+        "language": "HTML",
+        "pushed_at": "2026-03-23T07:31:48Z",
+        "archived": false
+      },
+      {
+        "full_name": "Impact-I/reFlutter",
+        "description": "Flutter Reverse Engineering Framework",
+        "stars": 2808,
+        "language": "Python",
+        "pushed_at": "2026-10-24T13:07:14Z",
+        "archived": false
+      }
+    ],
+    "bug-bounty": [
+      {
+        "full_name": "Hack-with-Github/Awesome-Hacking",
+        "description": "A collection of various awesome lists for hackers, pentesters and security researchers",
+        "stars": 126342,
+        "language": null,
+        "pushed_at": "2026-10-27T01:45:58Z",
+        "archived": false
+      },
+      {
+        "full_name": "usestrix/strix",
+        "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
+        "stars": 77224,
+        "language": "Python",
+        "pushed_at": "2026-11-23T16:24:17Z",
+        "archived": false
+      },
+      {
+        "full_name": "elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "stars": 19227,
+        "language": "Python",
+        "pushed_at": "2026-11-23T15:45:22Z",
+        "archived": false
+      },
+      {
+        "full_name": "BaaRai/ARTEX",
+        "description": "ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0)",
+        "stars": 17291,
+        "language": "Go",
+        "pushed_at": "2026-11-23T14:26:51Z",
+        "archived": false
+      },
+      {
+        "full_name": "maurosoria/dirsearch",
+        "description": "Web path scanner",
+        "stars": 15115,
+        "language": "Python",
+        "pushed_at": "2026-11-05T09:46:11Z",
+        "archived": false
+      },
+      {
+        "full_name": "nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters",
+        "description": "A list of resources for those interested in getting started in bug bounties",
+        "stars": 12361,
+        "language": null,
+        "pushed_at": "2024-07-23T17:01:39Z",
+        "archived": false
+      },
+      {
+        "full_name": "yogeshojha/rengine",
+        "description": "reNgine is an automated reconnaissance framework for web applications with a focus on highly configurable streamlined recon process via Engines, recon data correlation and organization, continuous monitoring, backed by a database, and simple yet intuitive User Interface. reNgine makes it easy for penetration testers to gather reconnaissance with minimal configuration and with the help of reNgine's correlation, it just makes recon effortless.",
+        "stars": 8959,
+        "language": "HTML",
+        "pushed_at": "2026-11-20T23:48:56Z",
+        "archived": false
+      },
+      {
+        "full_name": "six2dez/reconftw",
+        "description": "reconFTW is a tool designed to perform automated recon on a target domain by running the best set of tools to perform scanning and finding out vulnerabilities",
+        "stars": 8407,
+        "language": "Shell",
+        "pushed_at": "2026-11-02T11:45:32Z",
+        "archived": false
+      },
+      {
+        "full_name": "LasCC/HackTools",
+        "description": "The all-in-one browser extension for offensive security professionals \ud83d\udee0",
+        "stars": 7128,
+        "language": "TypeScript",
+        "pushed_at": "2025-01-05T23:10:49Z",
+        "archived": false
+      },
+      {
+        "full_name": "awarexone/Agentic-Bug-Hunter",
+        "description": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
+        "stars": 6044,
+        "language": "Python",
+        "pushed_at": "2026-11-12T05:22:33Z",
+        "archived": false
+      },
+      {
+        "full_name": "Astrosp/Awesome-OSINT-List",
+        "description": "\ud83d\udce1 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI.",
+        "stars": 4692,
+        "language": "Shell",
+        "pushed_at": "2026-11-23T08:29:12Z",
+        "archived": false
+      },
+      {
+        "full_name": "zan8in/afrog",
+        "description": "A Security Tool for Bug Bounty, Pentest and Red Teaming.",
+        "stars": 4468,
+        "language": "Go",
+        "pushed_at": "2026-11-23T01:38:51Z",
+        "archived": false
+      },
+      {
+        "full_name": "skerkour/black-hat-rust",
+        "description": "Applied offensive security with Rust  - https://kerkour.com/black-hat-rust",
+        "stars": 4465,
+        "language": "Rust",
+        "pushed_at": "2025-10-01T11:29:33Z",
+        "archived": false
+      },
+      {
+        "full_name": "pry0cc/axiom",
+        "description": "The dynamic infrastructure framework for everybody! Distribute the workload of many different scanning tools with ease, including nmap, ffuf, masscan, nuclei, meg and many more!",
+        "stars": 4439,
+        "language": "Shell",
+        "pushed_at": "2024-09-30T17:18:52Z",
+        "archived": false
+      },
+      {
+        "full_name": "CyberStrikeus/CyberStrike",
+        "description": "Open-source AI-powered offensive security harness for automated penetration testing.",
+        "stars": 3697,
+        "language": "TypeScript",
+        "pushed_at": "2026-11-22T18:54:23Z",
+        "archived": false
+      },
+      {
+        "full_name": "samugit83/redamon",
+        "description": "Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.",
+        "stars": 3478,
+        "language": "Python",
+        "pushed_at": "2026-11-19T19:03:15Z",
+        "archived": false
+      },
+      {
+        "full_name": "Armur-Ai/Pentest-Swarm-AI",
+        "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+        "stars": 3292,
+        "language": "Go",
+        "pushed_at": "2026-11-23T15:50:27Z",
+        "archived": false
+      },
+      {
+        "full_name": "dwisiswant0/awesome-oneliner-bugbounty",
+        "description": "A collection of awesome one-liner scripts especially for bug bounty tips.",
+        "stars": 3217,
+        "language": null,
+        "pushed_at": "2024-07-29T09:56:09Z",
+        "archived": false
+      },
+      {
+        "full_name": "danieldurnea/FBI-tools",
+        "description": "\ud83d\udd75\ufe0f OSINT Tools for gathering information and actions forensics \ud83d\udd75\ufe0f ",
+        "stars": 2750,
+        "language": null,
+        "pushed_at": "2025-03-12T23:04:21Z",
+        "archived": false
+      },
+      {
+        "full_name": "Autumn-27/ScopeSentry",
+        "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
+        "stars": 2651,
+        "language": "Go",
+        "pushed_at": "2026-10-11T03:21:00Z",
+        "archived": false
+      },
+      {
+        "full_name": "kpcyrd/sn0int",
+        "description": "Semi-automatic OSINT framework and package manager",
+        "stars": 2570,
+        "language": "Rust",
+        "pushed_at": "2026-09-20T14:03:50Z",
+        "archived": false
+      },
+      {
+        "full_name": "0xSteph/pentest-ai-agents",
+        "description": "Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized penetration testing plan engagements, analyze recon, research exploits, build detections, audit STIGs, and write reports.",
+        "stars": 2488,
+        "language": "Shell",
+        "pushed_at": "2026-10-06T13:13:01Z",
+        "archived": false
+      },
+      {
+        "full_name": "Kritt-ai/open-kritt",
+        "description": "Open-source, self-hosted AI vulnerability research tool that orchestrates agents to find and validate security issues in code.",
+        "stars": 2440,
+        "language": "JavaScript",
+        "pushed_at": "2026-11-16T07:14:41Z",
+        "archived": false
+      },
+      {
+        "full_name": "inonshk/31-days-of-API-Security-Tips",
+        "description": "This challenge is Inon Shkedy's 31 days API Security Tips.",
+        "stars": 2239,
+        "language": null,
+        "pushed_at": "2022-04-20T07:58:47Z",
+        "archived": false
+      },
+      {
+        "full_name": "haccer/subjack",
+        "description": "DNS Takeover tool written in Go",
+        "stars": 2136,
+        "language": "Go",
+        "pushed_at": "2026-10-21T01:57:01Z",
+        "archived": false
+      },
+      {
+        "full_name": "tom0li/collection-document",
+        "description": "Collection of quality safety articles. Awesome articles.  ",
+        "stars": 2121,
+        "language": null,
+        "pushed_at": "2024-09-26T00:57:16Z",
+        "archived": false
+      },
+      {
+        "full_name": "xalgord/Massive-Web-Application-Penetration-Testing-Bug-Bounty-Notes",
+        "description": "A comprehensive guide for web application penetration testing and bug bounty hunting, covering methodologies, tools, and resources for identifying and exploiting vulnerabilities.",
+        "stars": 1994,
+        "language": null,
+        "pushed_at": "2025-09-11T10:41:53Z",
+        "archived": false
+      },
+      {
+        "full_name": "devploit/nomore403",
+        "description": "403/401 bypass tool: finds HTTP access-control bypasses via path, method, header and raw-request mutations. Baseline diff, auto-calibration, replayable curl evidence.",
+        "stars": 1926,
+        "language": "Go",
+        "pushed_at": "2026-10-30T21:18:06Z",
+        "archived": false
+      },
+      {
+        "full_name": "nsonaniya2010/SubDomainizer",
+        "description": "A tool to find subdomains and interesting things hidden inside, external Javascript files of page, folder, and Github.",
+        "stars": 1909,
+        "language": "Python",
+        "pushed_at": "2026-09-14T05:01:40Z",
+        "archived": false
+      },
+      {
+        "full_name": "j3ssie/metabigor",
+        "description": "OSINT power without API key hassle",
+        "stars": 1873,
+        "language": "Go",
+        "pushed_at": "2026-08-08T16:20:35Z",
+        "archived": false
+      },
+      {
+        "full_name": "0xSteph/pentest-ai",
+        "description": "Open-source AI pentester that proves every finding. Machine oracles re-run each exploit; verified bugs ship a proof capsule you can replay yourself.",
+        "stars": 1847,
+        "language": "Python",
+        "pushed_at": "2026-11-16T08:47:01Z",
+        "archived": false
+      },
+      {
+        "full_name": "wagiro/BurpBounty",
+        "description": "Burp Bounty (Scan Check Builder in BApp Store) is a extension of Burp Suite that allows you, in a quick and simple way, to improve the active and passive scanner by means of personalized rules through a very intuitive graphical interface.",
+        "stars": 1814,
+        "language": "Java",
+        "pushed_at": "2024-04-26T01:17:17Z",
+        "archived": false
+      },
+      {
+        "full_name": "0xPugal/One-Liners",
+        "description": "A collection of one-liners for bug bounty hunting.",
+        "stars": 1652,
+        "language": null,
+        "pushed_at": "2025-01-21T11:10:46Z",
+        "archived": false
+      },
+      {
+        "full_name": "trickest/inventory",
+        "description": "Asset inventory of over 800 public bug bounty programs.",
+        "stars": 1616,
+        "language": "Shell",
+        "pushed_at": "2025-02-14T20:23:58Z",
+        "archived": false
+      },
+      {
+        "full_name": "0xHJK/dumpall",
+        "description": "\u4e00\u6b3e\u4fe1\u606f\u6cc4\u6f0f\u5229\u7528\u5de5\u5177\uff0c\u9002\u7528\u4e8e.git/.svn/.DS_Store\u6cc4\u6f0f\u548c\u76ee\u5f55\u5217\u51fa",
+        "stars": 1575,
+        "language": "Python",
+        "pushed_at": "2022-12-27T15:37:11Z",
+        "archived": false
+      },
+      {
+        "full_name": "nikitastupin/clairvoyance",
+        "description": "Obtain GraphQL API schema even if the introspection is disabled",
+        "stars": 1561,
+        "language": "Python",
+        "pushed_at": "2025-12-05T10:50:30Z",
+        "archived": false
+      },
+      {
+        "full_name": "Cyber-Guy1/API-SecurityEmpire",
+        "description": "API Security Project aims to present unique attack & defense methods in API Security field",
+        "stars": 1443,
+        "language": null,
+        "pushed_at": "2024-03-05T15:56:37Z",
+        "archived": false
+      },
+      {
+        "full_name": "xalgorix/xalgorix",
+        "description": "Open-source AI penetration testing agent that exploit-verifies every finding. Autonomous 22-phase pentests of web apps & APIs with CVSS-scored PDF reports. Self-hosted, bring your own LLM, or run fully local with Ollama.",
+        "stars": 1407,
+        "language": "Go",
+        "pushed_at": "2026-11-23T04:52:59Z",
+        "archived": false
+      },
+      {
+        "full_name": "taielab/awesome-hacking-lists",
+        "description": "A curated collection of top-tier penetration testing tools and productivity utilities across multiple domains. Join us to explore, contribute, and enhance your hacking toolkit!",
+        "stars": 1404,
+        "language": null,
+        "pushed_at": "2025-12-04T06:55:03Z",
+        "archived": false
+      },
+      {
+        "full_name": "uphiago/recon-skills",
+        "description": "Recon & pentest skill pack. CORS, XSS, SQLi, SSRF, RCE, WordPress, MCP, cloud, subdomain takeover, and more. Field-tested. MIT. Full write-up at hiago.sh",
+        "stars": 1398,
+        "language": "Python",
+        "pushed_at": "2026-11-07T03:45:14Z",
+        "archived": false
+      },
+      {
+        "full_name": "H-mmer/pentest-agents",
+        "description": "Bug bounty agent framework for Claude Code, Codex, Gemini, Cursor, Windsurf, Copilot, and OpenClaw \u2014 48 agents, 26 commands, 19 CLI tools, 2 MCP servers, autonomous hunt loops, exploit chain builder.",
+        "stars": 1334,
+        "language": "Python",
+        "pushed_at": "2026-06-12T08:59:58Z",
+        "archived": false
+      },
+      {
+        "full_name": "Uniswap/v3-periphery",
+        "description": "\ud83e\udd84 \ud83e\udd84 \ud83e\udd84 Peripheral smart contracts for interacting with Uniswap v3",
+        "stars": 1332,
+        "language": "TypeScript",
+        "pushed_at": "2026-10-23T17:42:18Z",
+        "archived": false
+      },
+      {
+        "full_name": "h4r5h1t/webcopilot",
+        "description": "An automation tool that enumerates subdomains then filters out xss, sqli, open redirect, lfi, ssrf and rce parameters and then scans for vulnerabilities.",
+        "stars": 1311,
+        "language": "Shell",
+        "pushed_at": "2024-07-18T14:44:09Z",
+        "archived": false
+      },
+      {
+        "full_name": "lord-alfred/ipranges",
+        "description": "\ud83d\udd28 List all IP ranges from: Google (Cloud & GoogleBot), Bing (Bingbot), Amazon (AWS), Microsoft, Oracle (Cloud), GitHub, Facebook (Meta), OpenAI (GPTBot) and other with daily updates.",
+        "stars": 1205,
+        "language": "Shell",
+        "pushed_at": "2026-11-23T14:28:48Z",
+        "archived": false
+      },
+      {
+        "full_name": "vigolium/vigolium",
+        "description": "Vigolium - High-fidelity vulnerability scanner fusing agentic AI with native speed, modularity, and precision",
+        "stars": 1156,
+        "language": "Go",
+        "pushed_at": "2026-11-18T14:56:59Z",
+        "archived": false
+      },
+      {
+        "full_name": "disclose/diodb",
+        "description": "Open-source vulnerability disclosure and bug bounty program database",
+        "stars": 1083,
+        "language": "Python",
+        "pushed_at": "2026-11-09T02:52:32Z",
+        "archived": false
+      },
+      {
+        "full_name": "trickest/resolvers",
+        "description": "The most exhaustive list of reliable DNS resolvers.",
+        "stars": 1069,
+        "language": null,
+        "pushed_at": "2026-10-16T12:46:54Z",
+        "archived": false
+      },
+      {
+        "full_name": "Zyrexnn/Cybermes",
+        "description": "Autonomous Offensive Security, Bug Bounty & Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning skills, and multi-model LLM orchestration.",
+        "stars": 1061,
+        "language": "Python",
+        "pushed_at": "2026-11-16T14:02:41Z",
+        "archived": false
+      },
+      {
+        "full_name": "yassineaboukir/sublert",
+        "description": "Sublert is a security and reconnaissance tool which leverages certificate transparency to automatically monitor new subdomains deployed by specific organizations and issued TLS/SSL certificate.",
+        "stars": 1035,
+        "language": "Python",
+        "pushed_at": "2021-02-05T10:38:06Z",
+        "archived": false
+      },
+      {
+        "full_name": "reconmap/reconmap",
+        "description": "Reconmap is a collaboration-first security operations platform for infosec teams and MSSPs, enabling end\u2011to\u2011end engagement management, from reconnaissance through execution and reporting. With built-in command automation, output parsing, and AI\u2011assisted summaries, it delivers faster, more structured, and high\u2011quality security assessments.",
+        "stars": 1003,
+        "language": "TypeScript",
+        "pushed_at": "2026-11-22T21:23:18Z",
+        "archived": false
+      }
+    ]
+  }
+}

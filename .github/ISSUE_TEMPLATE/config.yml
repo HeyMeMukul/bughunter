@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://heymemukul.github.io/bughunter-site/docs.html
+    about: Installation, architecture, credentials and harness adapters.
+  - name: Security vulnerability
+    url: https://github.com/HeyMeMukul/bughunter/security/advisories/new
+    about: Report a vulnerability in Bughunter privately. Do not open a public issue.

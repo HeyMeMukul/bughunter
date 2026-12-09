@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bughunter.local/schemas/leaks-result.schema.json",
+  "title": "Source Leak Analysis Result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "result_type",
+    "target",
+    "program",
+    "started_at",
+    "completed_at",
+    "scope_decision_ids",
+    "counts",
+    "artifacts",
+    "leads",
+    "warnings"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "result_type": { "const": "leaks" },
+    "target": { "type": "string", "minLength": 1 },
+    "program": { "type": "string", "minLength": 1 },
+    "started_at": { "type": "string", "minLength": 10 },
+    "completed_at": { "type": "string", "minLength": 10 },
+    "scope_decision_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["endpoints", "params", "secrets_masked", "historical_urls", "git_files"],
+      "properties": {
+        "endpoints": { "type": "integer", "minimum": 0 },
+        "params": { "type": "integer", "minimum": 0 },
+        "secrets_masked": { "type": "integer", "minimum": 0 },
+        "historical_urls": { "type": "integer", "minimum": 0 },
+        "git_files": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "leads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "value", "source", "confidence"],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": ["endpoint", "parameter", "secret", "historical_url", "git_path", "git_remote"]
+          },
+          "value": { "type": "string", "minLength": 1 },
+          "source": { "type": "string", "minLength": 1 },
+          "confidence": { "type": "string", "enum": ["low", "medium", "high"] },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "operator_notes": { "type": "string" }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "program": "example",
+  "policy_fetched_at": "2026-11-06T00:00:00Z",
+  "policy_url": "https://example.invalid/program-policy",
+  "in_scope": [
+    "api.example.com",
+    "https://api.example.com/*"
+  ],
+  "out_of_scope": [
+    "staging.example.com",
+    "*.dev.example.com"
+  ],
+  "path_exclusions": [
+    "/internal/*",
+    "/admin/debug/*"
+  ],
+  "api_version_exclusions": [
+    "/v0/"
+  ],
+  "excluded_vulnerability_types": [
+    "self-xss",
+    "missing-security-header"
+  ],
+  "third_party_assets": [
+    "cdn.example.com"
+  ],
+  "minimum_severity": "low",
+  "known_issue_urls": [],
+  "known_patterns": [],
+  "accepted_patterns": [],
+  "rejected_patterns": [],
+  "triage_preferences": [],
+  "rate_limits": {
+    "requests_per_second": 2,
+    "max_requests_per_hypothesis": 30
+  },
+  "required_headers": [],
+  "outcomes": []
+}

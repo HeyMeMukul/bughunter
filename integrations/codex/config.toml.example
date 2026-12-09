@@ -1,0 +1,46 @@
+# ~/.codex/config.toml — Bughunter adapter
+# Copy to ~/.codex/config.toml, chmod 600, then edit.
+# Codex reads AGENTS.md from the repository root automatically.
+
+model = "gpt-5-codex"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+model_reasoning_effort = "high"
+
+# Keep the repo as the working root so relative paths in tasks resolve.
+# project_root = "/home/you/bughunter"
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["@playwright/mcp@0.0.86", "--caps", "core,pdf,vision,devtools,storage,network", "--viewport-size", "1280x900"]
+startup_timeout_sec = 30
+
+[mcp_servers.obscura]
+command = "python3"
+args = ["tools/obscura.py", "mcp", "--stealth"]
+
+[mcp_servers.burp]
+url = "http://127.0.0.1:9876/sse"
+
+[mcp_servers.github]
+command = "docker"
+args = ["run", "-i", "--rm", "-e", "GITHUB_PERSONAL_ACCESS_TOKEN", "ghcr.io/github/github-mcp-server:v2.3.0", "stdio", "--read-only", "--toolsets", "repos,code_security"]
+# If your Codex version does not expand ${VAR}, use env_vars or paste the value.
+env = { GITHUB_PERSONAL_ACCESS_TOKEN = "PASTE_OR_EXPORT" }
+
+[mcp_servers.brave-search]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-brave-search@0.6.2"]
+env = { BRAVE_API_KEY = "PASTE_OR_EXPORT" }
+
+[mcp_servers.hackerone]
+command = "python3"
+args = ["tools/mcp/hackerone_mcp.py"]
+
+[mcp_servers.memory]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-memory@2.2.1"]
+
+[mcp_servers.sequential-thinking]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-sequential-thinking@2.2.0"]

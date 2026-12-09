@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bughunter.local/schemas/oracle-result.schema.json",
+  "title": "Proof Oracle Result",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "oracle",
+    "passed",
+    "reason",
+    "capability_proven",
+    "impact_proven",
+    "checks"
+  ],
+  "properties": {
+    "oracle": { "type": "string", "minLength": 2 },
+    "version": { "type": "string" },
+    "passed": { "type": "boolean" },
+    "reason": { "type": "string" },
+    "classification": { "type": "string" },
+    "capability_proven": { "type": "boolean" },
+    "impact_proven": { "type": "boolean" },
+    "partial": { "type": "boolean" },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["check", "passed"],
+        "properties": {
+          "check": { "type": "string" },
+          "passed": { "type": "boolean" },
+          "detail": { "type": "string" }
+        }
+      }
+    },
+    "evidence_refs": { "type": "array", "items": { "type": "string" } },
+    "stop_conditions": { "type": "array", "items": { "type": "string" } },
+    "invalid_patterns": { "type": "array", "items": { "type": "string" } },
+    "details": { "type": "object" }
+  }
+}

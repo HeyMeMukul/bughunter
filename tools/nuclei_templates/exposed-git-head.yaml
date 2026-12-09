@@ -1,0 +1,31 @@
+id: exposed-git-head
+
+info:
+  name: Exposed .git/HEAD
+  author: bugbounty-framework
+  severity: high
+  description: |
+    A publicly readable .git/HEAD lets an attacker confirm that the Git
+    metadata directory is exposed and enumerate refs and objects.
+  tags: exposure,git,config
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/.git/HEAD"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: regex
+        part: body
+        regex:
+          - "(?m)^ref: refs/heads/[A-Za-z0-9._/-]+$"
+      - type: word
+        part: body
+        words:
+          - "<html"
+          - "<!DOCTYPE"
+        condition: or
+        negative: true
