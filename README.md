@@ -1,201 +1,174 @@
-# Bughunter
+<img src="docs/hero.svg" alt="Header card: the word bughunter in cream serif above the line 'A two-role security agent, with gates that can say no', on a charcoal field with concentric hairline arcs at the right edge" width="100%">
 
-Bughunter runs a coding agent as a two-role security testing team — a Lead that plans, a Worker that executes one bounded task — over ordinary Python and shell tools.
+<sub>Drawn at 1280×320 in the site palette. The test count on the card matches the measured table below.</sub>
 
-[![tests](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml/badge.svg)](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml) ![license](https://img.shields.io/badge/license-MIT-blue)
+[![test](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml/badge.svg)](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml) [![license](https://img.shields.io/badge/license-MIT-2a2a26)](LICENSE)
 
-## Why this exists
+**Bughunter runs a coding agent as a two-role security testing team** — a Lead that plans, a Worker that runs one bounded task, and a file on disk for every step between them. It is for someone who already holds written authorization for a program and wants the finding to survive triage, not a longer list of maybes.
 
-I kept watching single-agent testing fail the same three ways: raw HTTP ate the context window, scope drifted until something out of bounds got probed, and a 40-byte length difference became "a finding" because the model sounded sure.
+<img src="docs/shot-hero.jpg" alt="Cropped capture of the project site: the headline SECURITY TESTING OPERATOR in lime and cream over a charcoal grid, with a circular phase dial at right showing phases Recon, Spider, Map, Test, Validate, Report and Chain" width="720">
 
-So the roles are split and the parts that matter are enforced by code, not prompt text. The Lead never touches a target. The Worker never changes the plan. A hypothesis has to pass a vulnerability-specific oracle, a clean replay, and a fail-closed firewall before anything is called a finding. This is not a scanner — it finds nothing on its own; it is an operating procedure with gates, plus the tools that make the gates run.
+<sub>The site at 1440 wide, dial parked on phase 0. There is no UI in the framework itself — this is the pitch. Everything below is the procedure the code actually enforces.</sub>
 
-## How it works
+## Why the roles are split
 
-```
-operator
-  │  /prompt → /target          HackerOne policy + structured scope
-  ▼
-target_prompt.md                human-readable scope, operator-approved
-engagement/programs/<h>.json    machine profile for scope_guard.py
-  │
-  ▼
-Lead ── plan ─► tasks/task-NNN.md ─► task_validator.py ─► reserve slot
-  │                                                          │
-  │                                                          ▼
-  │                                                    Worker (one task)
-  │                                                    tools → evidence
-  │        results/result-NNN.json  ◄────────────────────────┘
-  ▼
-finding lifecycle → clean replay → submission firewall → report
-```
+Single-agent testing kept failing the same three ways: raw HTTP ate the context window, scope drifted until something out of bounds got probed, and a 40-byte length difference became a finding because the model sounded sure.
 
-The loop is files, not RPC: `state.json`, `tasks/task-*.md`, `results/result-*.json`. If it is not in those files, it did not happen.
+I split the roles because a model that grades its own work always finds something. The Lead never sends a request. The Worker never edits the plan. What separates a hunch from a finding is Python, not prose: a vulnerability-specific oracle, a clean replay in a fresh session, and a firewall that returns `BLOCK:` and stops.
 
-| Role | Does | Never does |
-|---|---|---|
-| **Lead** | Plans, dispatches, reads results, synthesizes chains, writes the report | Run `curl`, touch the browser, probe the target |
-| **Worker** | One bounded task, captures evidence, returns typed JSON | Change the plan or widen scope |
-
-### Phases
-
-Six phases, tracked through `current_focus` in `state.json`:
-
-1. **Recon** — subdomains, ports, tech, cloud, email. `tools/recon/master_recon.sh` orchestrates four scripts.
-2. **Spider** — routes, parameters, JS, source maps, historical URLs.
-3. **Map** — one profile per endpoint: auth model, parameters, object inventory, hypotheses.
-4. **Test** — one falsifiable hypothesis, one named oracle, OOB first where the class allows it.
-5. **Validate** — fresh session, replay from the captured request, evidence bundle.
-6. **Report** — Lead only, and only after the firewall passes.
-
-Chain synthesis (`M9`, `tools/chain_automation.py`) is not a phase. It reads mapping profiles and scores gadget combinations; its output is hypotheses, never findings.
-
-### The finding lifecycle
-
-`tools/finding_state.py` owns the transitions and refuses to advance without the evidence each state implies:
+## How a run moves
 
 ```text
-OBSERVED_ANOMALY → HYPOTHESIS → VULNERABILITY_PROOF_REQUIRED
-  ├─► INCONCLUSIVE (kept, never reported)   ├─► NEGATIVE (needs coverage evidence)
-  └─► CAPABILITY_CONFIRMED → IMPACT_DEMONSTRATED → SCOPE_VERIFIED
-      → NOVELTY_REVIEWED → CLEAN_REPLAY_PASSED → SUBMISSION_READY → SUBMITTED
+operator
+  |  /prompt  ->  /target <handle>
+  v
+engagement/programs/<handle>.json  scope_guard.py: rules, exclusions, 30-day age
+target_prompt.md                   the scope you read and approved
+  |
+  v
+LEAD   plans, never sends a request
+  |   tasks/task-001-<slug>.md
+  |   -> task_validator.py   sections present, files exist, hypothesis is new
+  |   -> state_manager.py    lock-worker reserves a slot in state.json
+  v
+WORKER   one task, one skill, cannot change the plan
+  |   engagement/tasks/task-001/artifacts/    tool output, screenshots
+  |   engagement/tasks/task-001/evidence/     raw request and response pairs
+  |   engagement/tasks/task-001/result.json   typed result, back to the Lead
+  v
+evidence/capture.py   ->  manifest.json       redact.py, hash_manifest.py
+  v
+oracles/<class>.py    ->  oracle-result.json  did the capability actually appear
+  v
+finding_state.py      ->  state.json          findings[]: 12 states, PoE 2 and 3 floors
+  v
+clean_replay.py       ->  replay-result.json  new session, same request, same bytes
+  v
+submission_firewall.py ->  receipt            34 named checks, PASS or BLOCK:<code>
+  v
+report_generator.py   ->  engagement/reports/FIND-001.report.md
 ```
 
-Proof of exploitation runs 0–4: static claim, observed anomaly, oracle-confirmed capability, cross-boundary impact, end-to-end chain with a clean replay. HTTP findings need PoE ≥ 2 to leave proof-required; `CLEAN_REPLAY_PASSED` needs ≥ 3.
+Files are the only channel: `state.json`, `tasks/task-*.md`, `engagement/tasks/<task-id>/result.json`. The Lead repeats the loop per task and rewrites shared state once per merge; Workers never touch `state.json`. If it is not in those files, it did not happen.
 
-## What is in the repo
+## Six phases, one state file
 
-58 skills under `skills/`, each `SKILL.md` plus a `SUMMARY.md` card. 117 Python and shell programs under `tools/`: recon, spider, oracles, evidence, gates, reporting. JSON Schema contracts under `schemas/`, phase rules under `phases/`, disclosed-report patterns under `knowledge/`, and adapters for Claude Code, Codex, Gemini, Cursor, and Aider under `integrations/`. `opencode.json` wires 8 MCP servers and 19 slash commands to one model.
+`phases/PHASE_ARCHITECTURE.md` defines phases 0–5. Its first paragraph still says "7-phase" — the seventh node on the site dial is `CHAIN`, which is `tools/chain_automation.py` scoring gadget combinations across phases. It emits hypotheses, never findings.
 
-## Quick start
+| Phase | Does | Lands in |
+|---|---|---|
+| 0 recon | subdomains, ports, tech, cloud, email | `engagement/recon/recon.json` |
+| 1 spider | routes, params, JS, source maps, history | `engagement/spider/sitemap.json` |
+| 2 map | one profile per endpoint: auth, params, objects, hypotheses | `engagement/mapping/<endpoint>.profile.yaml` |
+| 3 test | one falsifiable hypothesis, one named oracle, OOB first where it applies | `engagement/findings/<id>.<status>.md` |
+| 4 validate | fresh session, replay from the captured request, evidence bundle | `engagement/findings/<id>.validated.md` |
+| 5 report | Lead only, and only after the firewall passes | `engagement/reports/<finding>.report.md` |
 
-Linux, macOS, or WSL2; Python 3.11+, Node 20+, Chrome. Go is needed only for the ProjectDiscovery recon and spider tooling.
+The finding lifecycle lives in `tools/finding_state.py`: `OBSERVED_ANOMALY` → `HYPOTHESIS` → `VULNERABILITY_PROOF_REQUIRED`, then either `INCONCLUSIVE` or `NEGATIVE` (both kept, neither reported), or `CAPABILITY_CONFIRMED` → `IMPACT_DEMONSTRATED` → `SCOPE_VERIFIED` → `NOVELTY_REVIEWED` → `CLEAN_REPLAY_PASSED` → `SUBMISSION_READY` → `SUBMITTED`. Proof of exploitation runs 0–4. HTTP assets need PoE 2 to leave proof-required; `CLEAN_REPLAY_PASSED` needs 3.
+
+Beyond `tools/` and `phases/`:
+
+- `skills/` — 58 `SKILL.md` procedures, each with a `SUMMARY.md` card, so the Lead loads the index instead of the file.
+- `schemas/` — the JSON contracts every gate loads; `python3 tools/schema_check.py` validates them.
+- `knowledge/` — disclosed-report patterns and the gate policy at `knowledge/GATES.md`.
+- `integrations/` — the same Lead/Worker contract on Claude Code, Codex, Gemini CLI, Cursor and Aider.
+
+`opencode.json` wires 19 slash commands and 8 pinned MCP servers to one model.
+
+## Measured numbers
+
+Every row is a command, run on Ubuntu 24.04 with Python 3.12 against this tree.
+
+| | Value | Reproduce |
+|---|---:|---|
+| Release | `4.7.0` | `cat VERSION` |
+| Test modules | 65 | `find tests -name 'test_*.py' \| wc -l` |
+| Tests | 618 passed, 1 skipped | `python3 -m pytest -q` |
+| Skills with a card | 58 / 58 | `ls skills/*/SKILL.md \| wc -l` ; `python3 tools/skill_lint.py skills` |
+| Programs in `tools/` | 117 (99 `.py`, 18 `.sh`) | `find tools -type f \( -name '*.py' -o -name '*.sh' \) \| wc -l` |
+| JSON contracts | 8 validated, 0 errors | `python3 tools/schema_check.py` |
+| Firewall checks, BOLA fixture | 34, status `PASS` | see below |
+| Suite checks, clean clone | 223 / 227 | `bash tools/test_suite.sh --strict` |
+| Slash commands / MCP servers | 19 / 8 | `python3 -c "import json;d=json.load(open('opencode.json'));print(len(d['command']),len(d['mcp']))"` |
+| Finding states | 12 | `python3 -c "import sys;sys.path.insert(0,'tools');import finding_state as f;print(len(f.STATES))"` |
+
+The firewall row, from the repo root:
 
 ```bash
-git clone https://github.com/HeyMeMukul/bughunter.git
-cd bughunter
+python3 tools/submission_firewall.py tests/fixtures/bola_confirmed/finding.json \
+  --report tests/fixtures/bola_confirmed/report.md \
+  --evidence-manifest tests/fixtures/bola_confirmed/evidence/manifest.json \
+  --base-dir tests/fixtures/bola_confirmed
+```
 
-./install.sh                        # user-space Go/Python tools; prints the system packages it will not install
-./setup.sh --init --no-browsers     # first run only: directories and state.json, no target traffic
+```json
+{"status": "PASS", "checks": 34, "poe_level": 3, "verification_status": "verified",
+ "quote_check": {"passed": true, "checked": 1, "matched": 1}, "blocks": [],
+ "evidence_hash": "2bf696b0ef24185d24424804e54a05ad59e68bb296afb9521cf75e2ce6261c83"}
+```
 
-cp config/creds.example.sh engagement/.creds.sh
+Four failing suite checks on a clean clone are all `state.json` checks: the file is gitignored and does not exist until `./setup.sh --init` writes it. That is expected, not a broken checkout. The module holds 38 distinct check names; the fixture exercises 34 of them.
+
+## Run it
+
+| | |
+|---|---|
+| **Fresh install** | `git clone …/bughunter && cd bughunter && ./install.sh && ./setup.sh --init` |
+| **Resume** | `./setup.sh --resume && opencode` |
+| **Tests** | `python3 -m pytest -q` |
+
+`./install.sh` installs into your user environment and never runs `sudo`; where a system package is missing it prints the command for your platform ([`docs/INSTALL.md`](docs/INSTALL.md)). `--init` is what creates `engagement/` and `state.json`, so the credential file comes after it, not before:
+
+```bash
+cp config/creds.example.sh engagement/.creds.sh   # engagement/ exists by now
 chmod 600 engagement/.creds.sh
-$EDITOR engagement/.creds.sh        # H1_API_USERNAME, H1_API_TOKEN, GITHUB_PERSONAL_ACCESS_TOKEN, BRAVE_API_KEY
+
+# H1 username and token, GitHub PAT, Brave key
+$EDITOR engagement/.creds.sh
 source engagement/.creds.sh
 
-python3 tools/preflight.py --quick  # same checks minus MCP connections
-./setup.sh --preflight              # full check, meaningful only inside opencode
-```
+# config, permissions, binaries; skips the MCP connection check
+python3 tools/preflight.py --quick
 
-Then start the harness and the two browser sessions you will log into by hand (9222 attacker, 9223 victim):
-
-```bash
+# relaunch the two Chrome sessions, 9222 and 9223
 ./setup.sh --resume
-opencode
 ```
 
-Inside the session, run `/prompt`. It ranks visible HackerOne programs with `program_discovery.py`, waits for you to pick a handle, fetches the policy bundle, and shows every in-scope asset, exclusion, and `[OPERATOR CONFIRM]` item before writing `target_prompt.md`. It never auto-selects a program and never starts recon before you approve the scope. With a known handle, `/target <handle>` skips discovery.
+`./setup.sh --preflight` is the same check plus `opencode mcp list`. It validates the machine you are sitting at, under a shell where `opencode` is on `PATH` — it says nothing about a fresh clone. Run it before `--init` and it warns that `state.json` is missing, because it is.
 
-`docs/INSTALL.md` has per-platform package commands; `docs/CREDENTIALS.md` lists every key with its least-privilege scope.
+Then log in to the left window (9222) as the attacker account and the right (9223) as the victim, start `opencode`, and run `/prompt`. It ranks visible HackerOne programs with `program_discovery.py`, waits for you to pick a handle, fetches the policy, and shows every in-scope asset, exclusion and `[OPERATOR CONFIRM]` item before writing `target_prompt.md`. `/target <handle>` skips discovery. Nothing is probed until you approve the scope.
 
-## What the output looks like
+## What this is not
 
-A scope decision from `tools/scope_guard.py` (exit 0 = allowed, 1 = denied):
+- **This is not a scanner.** It ships no signature set and cannot start itself. There is no `bughunter` command, no daemon and no scheduler — only slash commands in a harness and a set of gates.
+- **Not an isolation layer.** `engagement/tasks/<id>/` is a directory convention, not a sandbox. Workers share your user, browser profiles, credentials and network egress, and a write outside the workspace still lands in your repo.
+- **Not an authorization.** MIT does not grant permission to test anything. `scope_guard.py` can refuse a URL your profile excludes; it cannot grant you one your profile allows.
+- **Not a parallel job runner.** `parallel_workers: 2` is two reservations in `state.json`. `state_manager.py` cannot spawn a process. If your client runs slash commands serially, the work is serial.
+- **Not a report writer working from memory.** Markdown is a rendering of finding JSON. A report with no evidence bundle, no matching quote, or a failed oracle is blocked, not softened.
+- **Not a duplicate detector.** `novelty_review.py` builds the dossier and records a human attestation that the known-issue and hacktivity searches were done; it cannot see private duplicates or a triager's history with the program.
 
-```json
-{
-  "in_scope": true,
-  "host": "api.example.com",
-  "matched_rules": [{"scope": "in", "rule": "api.example.com"}],
-  "reasons": [],
-  "decision_id": "scope-5b5c9ac3715f8144",
-  "policy_fetched_at": "2026-12-09T18:59:42Z"
-}
-```
+## What the gates enforce
 
-A finding is JSON; Markdown is only a rendering of it:
+- `scope_guard.py` normalises percent-encoding and dot segments before matching, rejects a policy older than 30 days, and honours a wildcard only when the profile carries an explicit `wildcard_acknowledged` entry.
+- Every network tool takes `--profile engagement/programs/<handle>.json`. Seven shell runners refuse to run without it — `path_fuzzer.sh`, `param_discover.sh`, `nuclei_runner.sh`, `spider.sh`, `spider_comprehension.sh`, `waf_detect.sh`, `sqlmap_runner.sh`. `--allow-unscoped` is a lab escape hatch that has to be recorded in the task file.
+- `oob_policy.py` reads callback restrictions out of the program policy; `interactsh_launcher.sh` refuses `start` and `generate` without `--allow-oob` or an approved operator artifact.
+- `operator_gate.py` holds the actions that need a human: victim-account changes, payments, credential validation, OOB, submission. `operator_ping.sh` keeps beeping until the gate is answered.
+- The firewall runs ~30 named checks across schema, oracle, evidence, proof, scope, novelty, report, review and approval, and returns a receipt carrying the evidence and report hashes. `--override` takes an audited operator artifact and still cannot pass a broken proof quote or a below-floor PoE.
+- `git config core.hooksPath .githooks` installs a pre-commit hook that blocks staged engagement paths and secret patterns. Live work belongs in a separate private clone ([`docs/PRIVATE_WORKSPACES.md`](docs/PRIVATE_WORKSPACES.md)).
 
-```json
-{
-  "finding_id": "FIND-001",
-  "lifecycle": {"state": "CLEAN_REPLAY_PASSED"},
-  "evidence": {
-    "proof_oracle": "bola_cross_account_data_match",
-    "clean_replay_passed": true,
-    "evidence_hash": "2bf696b0ef24185d24424804e54a05ad59e68bb296afb9521cf75e2ce6261c83"
-  },
-  "impact": {"demonstrated_severity": "medium", "claimed_severity": "medium"},
-  "proof": {
-    "poe_level": 3, "verification_status": "verified",
-    "quotes": [{"text": "\"marker\":\"victim-invoice-8842\"", "source": "response-001.raw"}],
-    "quote_check": {"passed": true, "checked": 1, "matched": 1}
-  }
-}
-```
+## Limits
 
-The generated report leads with what was demonstrated and reproduces the request with secrets redacted:
+From [`docs/ARCHITECTURE_LIMITS.md`](docs/ARCHITECTURE_LIMITS.md), plus what broke while I was verifying this file:
 
-```markdown
-**Demonstrated severity:** medium
-**Root cause:** `authz.object.invoice.read.missing_tenant_check`
-
-## Reproduction steps
-1. Authenticate as the attacker account.
-2. Request the attacker's own invoice and record the 200 response.
-3. Request the controlled victim invoice 8842 with the attacker session.
-4. Observe the victim marker in the 200 response.
-
-## Proof strength
-- **PoE level**: 3
-- **Evidence quotes**: 1/1 matched
-- **Counterevidence**: Own-tenant and nonexistent-invoice controls returned as expected.
-```
-
-The firewall receipt is the last word. On the bundled BOLA fixture it runs 34 named checks and returns `{"status": "PASS", "poe_level": 3, "verification_status": "verified", "quote_check": {"passed": true, "checked": 1, "matched": 1}, "blocks": []}`. A failed gate returns `BLOCK:` codes and stops. There is no `--force`; a narrow `--override` takes an audited operator artifact and still cannot bypass proof-strength or quote-check blocks.
-
-## Configuration
-
-- **Program profile** — `engagement/programs/<handle>.json`: in-scope and out-of-scope rules, path and API-version exclusions, excluded vuln classes, third-party assets, rate limits, known issues, accepted and rejected patterns. `tools/target_prompt_builder.py` writes it; `scope_guard.py` reads it.
-- **Credentials** — `engagement/.creds.sh`, mode 0600, never committed. HackerOne and GitHub tokens are required by the HackerOne and GitHub MCPs; Brave is optional and only enables dorking. `preflight.py` enforces the file mode.
-- **Model and MCPs** — `opencode.json` uses one model for Lead, Worker, and `/status` (`opencode-go/deepseek-v4.1-flash#max`); MCP versions are pinned and `preflight.py` rejects `@latest`.
-- **Workers** — `parallel_workers: 1` by default, 2 for independent read-only tasks. A slot is a reservation, not a process.
-- **Knowledge policy** — `knowledge/GATES.md` and `knowledge/policy/default-strict.json`. Source text is data; matching a historical report is not proof that a target is vulnerable.
-
-## Scope and safety
-
-Authorization is yours. The framework enforces scope; it cannot grant permission, and the MIT license does not grant permission to test anything.
-
-- `scope_guard.py` normalises percent-encoding and dot segments before matching, rejects policies older than 30 days, and applies a wildcard rule only when the profile carries an explicit `wildcard_acknowledged` entry.
-- Every network tool takes `--profile engagement/programs/<handle>.json`. The shell runners (`path_fuzzer.sh`, `param_discover.sh`, `nuclei_runner.sh`, both spider scripts, `waf_detect.sh`, `sqlmap_runner.sh`) refuse to run without it; `--allow-unscoped` is a lab-only escape hatch that has to be recorded in the task file.
-- `oob_policy.py` scans program policy for callback restrictions and requires `--allow-oob` or an approved operator artifact. `interactsh_launcher.sh` refuses `start` and `generate` without a passing decision.
-- Operator gates (`tools/operator_gate.py`) cover victim-account changes, payments, credential validation, OOB, and submission. `operator_ping.sh` keeps beeping until a gate is answered.
-- `git config core.hooksPath .githooks` enables a pre-commit hook that blocks staged engagement paths and secret patterns. Keep live work in a separate private clone — see `docs/PRIVATE_WORKSPACES.md`.
-
-## Limitations
-
-From `docs/ARCHITECTURE_LIMITS.md` and `OPERATOR_GUIDE.md`, plus what I hit while verifying this README:
-
-- **Slots are bookkeeping.** `state_manager.py` records reservations; it cannot start a Worker. If your client runs slash commands serially, "parallel" tasks are serial.
-- **Workspaces are directories, not sandboxes.** Browser profiles, cookies, credentials, and `state.json` stay shared. A Worker that writes outside its workspace still writes to your repo.
-- **The Lead's context is real.** The full `/resume` reading list measures ~47.8k estimated tokens against a suggested 32k ceiling. Start from `state.json` and one phase index.
-- **`scope_guard.py` guards tools that call it.** Direct Playwright MCP calls are prompt-gated, not intercepted in code.
-- **Heuristics stay heuristics.** `js_analyzer.py` is regex-based (`jsluice` optional) and misses obfuscated code; `git_exposure.py` reports pack files without unpacking them.
-- **HackerOne API limits.** Program scoring cannot see competition volume, response times, or private duplicates. A score is a shortlist aid, not authorization.
-- **External tools are optional and uneven.** `gitleaks` and `sqlmap` may be absent; `tool_matrix.py --pipeline` prints what is installed and what is missing.
-- **The repo ships without an engagement.** `state.json` is gitignored, so `./tools/test_suite.sh --strict` reports four `state.json` failures until you run `./setup.sh --init --no-browsers`.
-
-## Tests
-
-```bash
-python3 -m pytest -q                  # 618 passed, 1 skipped (Ubuntu 24.04, Python 3.12)
-python3 tools/schema_check.py         # 8 validated, 0 errors
-python3 tools/skill_lint.py skills    # 58/58
-bash -n setup.sh && find tools -name '*.sh' -print0 | xargs -0 -n1 bash -n
-python3 tools/kb/cli.py verify --json
-```
-
-CI runs the same set on Python 3.11 for every push to `main` and every pull request.
+- **Slots are bookkeeping.** `state_manager.py` records reservations and expiry; it cannot start a Worker.
+- **The Lead's context is real.** `python3 tools/context_audit.py --json` puts the `/resume` reading list at 46,008 estimated tokens against a 32,000 ceiling, and all 58 skills at 159,755. Start from `state.json` and one phase index.
+- **`scope_guard.py` guards the tools that call it.** A direct Playwright MCP call is gated by prompt text, not intercepted in code.
+- **Heuristics stay heuristics.** `js_analyzer.py` is regex-based unless `jsluice` is present; `git_exposure.py` reports pack files without unpacking them.
+- **HackerOne scoring is a shortlist aid.** `program_score.py` cannot see competition volume, response times, or private duplicates.
+- **External tools are uneven.** `gitleaks` and `sqlmap` may be absent; `python3 tools/tool_matrix.py --pipeline` prints what is installed and what is missing.
 
 ## License
 
-MIT. Authorized testing only: test systems you own or have written permission to test, and follow the program's scope, rate limits, and disclosure rules. See `LICENSE`, `SECURITY.md`, and `CONTRIBUTING.md`.
+MIT — see [`LICENSE`](LICENSE), and [`SECURITY.md`](SECURITY.md) for disclosure. Authorized testing only: test systems you own or have written permission to test, and follow the program's scope, rate limits and disclosure rules.
+
+Built by Mukul Joshi — [cyb3rfy.me](https://cyb3rfy.me)
