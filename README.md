@@ -13,6 +13,8 @@
 **Site:** https://heymemukul.github.io/bughunter-site/  
 **Docs:** https://heymemukul.github.io/bughunter-site/docs.html
 
+![Bughunter — SECURITY TESTING OPERATOR](docs/assets/hero.png)
+
 ---
 
 ## Why Bughunter
