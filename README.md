@@ -1,6 +1,8 @@
-<img src="docs/hero.svg" alt="Header card: the word bughunter in cream serif above the line 'A two-role security agent, with gates that can say no', on a charcoal field with concentric hairline arcs at the right edge" width="100%">
+# Bughunter
 
-<sub>Drawn at 1280×320 in the site palette. The test count on the card matches the measured table below.</sub>
+> Lead / Worker security testing. Scope gates, proof oracles, a clean replay and a report firewall that has to pass before a finding becomes a report. MIT licensed.
+
+[![tests](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml/badge.svg)](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml) [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![site](https://img.shields.io/badge/site-live-blue)](https://heymemukul.github.io/bughunter-site/)
 
 [![test](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml/badge.svg)](https://github.com/HeyMeMukul/bughunter/actions/workflows/test.yml) [![license](https://img.shields.io/badge/license-MIT-2a2a26)](LICENSE)
 
